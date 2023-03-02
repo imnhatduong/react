@@ -1,13 +1,19 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 
-import App from './App';
+// Style.
+import '~/assets/styles/index.scss';
 
-// styles
-import './index.css';
+import App from './App';
+import { ColorModeProvider } from '~/store/providers/colorMode';
+import { BrowserRouter } from 'react-router-dom';
 
 ReactDOM.createRoot(document.getElementById('root')!).render(
   <React.StrictMode>
-    <App />
+    <ColorModeProvider>
+      <BrowserRouter>
+        <App />
+      </BrowserRouter>
+    </ColorModeProvider>
   </React.StrictMode>,
 );
