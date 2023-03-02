@@ -2,14 +2,11 @@
 import { Box, Grid } from '@mui/material';
 import { FunctionComponent, memo } from 'react';
 
-// Types
-import { IUser } from '~/types/user';
-
 // Components
-import { FilterEntries } from '@components/BoxControl/FilterEntries';
-import { FilterLocation } from '@components/BoxControl/FilterLocation';
-import { FilterName } from '@components/BoxControl/FilterName';
-import { FilterStatus } from '@components/BoxControl/FilterStatus';
+import { FilterEntries } from '@components/TableControl/FilterEntries';
+import { FilterLocation } from '@components/TableControl/FilterLocation';
+import { FilterName } from '@components/TableControl/FilterName';
+import { FilterStatus } from '@components/TableControl/FilterStatus';
 
 interface IProps {
   // number entries at select
@@ -20,18 +17,17 @@ interface IProps {
   onChangeRowsPerPage: (rowsPerPage: number, page: number) => void;
   onFilteredStatus: (status: string) => void;
   onFilteredLocation: (location: string) => void;
-  rows: IUser[];
-  onRows: (rows: IUser[]) => void;
+  onHandleSearch: (name: string) => void;
 }
 
-export const BoxControl: FunctionComponent<IProps> = memo(
+export const TableControl: FunctionComponent<IProps> = memo(
   ({
     entries,
     onSelectEntries,
     onChangeRowsPerPage,
     onFilteredStatus,
     onFilteredLocation,
-    onRows,
+    onHandleSearch,
   }: IProps) => {
     return (
       <Box
@@ -55,7 +51,7 @@ export const BoxControl: FunctionComponent<IProps> = memo(
             <FilterLocation onFilteredLocation={onFilteredLocation} />
           </Grid>
           <Grid item={true} xs={4}>
-            <FilterName onRows={onRows} />
+            <FilterName onHandleSearch={onHandleSearch} />
           </Grid>
         </Grid>
       </Box>
@@ -63,4 +59,4 @@ export const BoxControl: FunctionComponent<IProps> = memo(
   },
 );
 
-BoxControl.displayName = 'BoxControl';
+TableControl.displayName = 'TableControl';
