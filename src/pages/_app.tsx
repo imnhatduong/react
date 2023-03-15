@@ -3,6 +3,7 @@ import React from 'react'
 import { AppProps } from 'next/app'
 import { ChakraProvider } from '@chakra-ui/react'
 
+// Styles
 import ChakraTheme from '~/styles/chakra-theme'
 
 const App = ({ Component, pageProps }: AppProps) => (

@@ -4,7 +4,10 @@ import { NextPage } from 'next'
 import Head from 'next/head'
 import { Flex } from '@chakra-ui/react'
 
+// Layouts
 import MainHeading from '~/Layouts/Main/Main'
+
+// Configs
 import { APP_NAME } from '~/config/index'
 
 const Home: NextPage = () => (
