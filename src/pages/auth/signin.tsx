@@ -56,13 +56,13 @@ const SignIn = () => {
           <BagIcon
             width={{ base: '25px', md: '33px', lg: '33px' }}
             height={{ base: '27px', md: '38px', lg: '38px' }}
-            fill='none'
+            fill='black'
           />
           <BrandIcon
             width={{ base: '63px', md: '88px', lg: '88px' }}
             height={{ base: '15px', md: '20px', lg: '20px' }}
             viewBox='0 0 63 15'
-            fill='none'
+            fill='black'
           />
         </HStack>
         <Heading
@@ -73,7 +73,7 @@ const SignIn = () => {
         >
           Furniture Marketplace
         </Heading>
-        <Slider dataSlider={SlideData} timerChange={3000} />
+        <Slider slides={SlideData} timerChange={3000} />
       </Stack>
       <Stack
         width='full'
