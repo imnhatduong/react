@@ -1,19 +1,22 @@
 // Libs
 import React, { Fragment, useEffect, useState } from 'react'
 import { Box, Flex, HStack } from '@chakra-ui/react'
+import { StaticImageData } from 'next/image'
 
 // Components
 import SliderItem from '~/components/Slider/SliderItem'
 
-// Types
-import { TSlide } from '~/types/data'
+type TSlide = {
+  id: number
+  image: StaticImageData
+}
 
 interface IProps {
-  dataSlider: TSlide[]
+  slides: TSlide[]
   timerChange: number
 }
 
-const Slider = ({ dataSlider, timerChange }: IProps) => {
+const Slider = ({ slides, timerChange }: IProps) => {
   const [currentSlide, setCurrentSlide] = useState(1)
 
   const setSlide = (slide: number) => {
@@ -24,14 +27,14 @@ const Slider = ({ dataSlider, timerChange }: IProps) => {
     const interval = setInterval(() => {
       let nextSlide = currentSlide + 1
 
-      if (nextSlide === dataSlider.length) {
+      if (nextSlide === slides.length) {
         nextSlide = 0
       }
 
       setCurrentSlide(nextSlide)
     }, timerChange)
     return () => clearInterval(interval)
-  }, [currentSlide, dataSlider.length, timerChange])
+  }, [currentSlide, slides.length, timerChange])
 
   const sliderStyle = {
     transition: 'all .5s',
@@ -42,7 +45,7 @@ const Slider = ({ dataSlider, timerChange }: IProps) => {
     <Flex flexDirection='column' w='full' alignItems='center' style={{ marginTop: 0 }}>
       <Flex w='full' pos='relative' overflow='hidden' borderRadius='5'>
         <Flex w='full' {...sliderStyle}>
-          {dataSlider.map((slide) => (
+          {slides.map((slide) => (
             <Fragment key={slide.id}>
               <SliderItem slide={slide} />
             </Fragment>
@@ -54,7 +57,7 @@ const Slider = ({ dataSlider, timerChange }: IProps) => {
         w={{ base: 'full', md: '40%', lg: '40%' }}
         p={{ base: '5', md: '37px', lg: '37px' }}
       >
-        {dataSlider.map((slide, index) => (
+        {slides.map((slide, index) => (
           <Box
             key={slide.id}
             cursor='pointer'
