@@ -1,6 +1,11 @@
 // Libs
 import React, { Fragment, memo } from 'react'
-import { List as ChakraList, ListItem as ChakraListItem } from '@chakra-ui/react'
+import {
+  List as ChakraList,
+  ListItem as ChakraListItem,
+  ListItemProps,
+  ListProps,
+} from '@chakra-ui/react'
 
 type TList = {
   id: number
@@ -9,13 +14,15 @@ type TList = {
 
 interface IProps {
   items: TList[]
+  listProps?: ListProps
+  itemProps?: ListItemProps
 }
 
-const List = memo(({ items }: IProps) => (
-  <ChakraList>
+const List = memo(({ items, listProps, itemProps }: IProps) => (
+  <ChakraList {...listProps}>
     {items.map((list) => (
       <Fragment key={list.id}>
-        <ChakraListItem>{list.name}</ChakraListItem>
+        <ChakraListItem {...itemProps}>{list.name}</ChakraListItem>
       </Fragment>
     ))}
   </ChakraList>
