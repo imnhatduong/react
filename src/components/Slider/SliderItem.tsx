@@ -2,16 +2,19 @@
 import React, { FunctionComponent, memo } from 'react'
 import Image from 'next/legacy/image'
 import { Box } from '@chakra-ui/react'
+import { StaticImageData } from 'next/image'
 
-// Types
-import { TSlide } from '~/types/data'
+type TSlide = {
+  id: number
+  image: StaticImageData
+}
 
 interface IProps {
   slide: TSlide
 }
 
 const SliderItem: FunctionComponent<IProps> = memo(({ slide }: IProps) => (
-  <Box key={`slide-${slide.id}`} boxSize='full' flex='none'>
+  <Box key={slide.id} boxSize='full' flex='none'>
     <Image
       alt='Pictures of slide'
       src={slide.image}

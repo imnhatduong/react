@@ -39,6 +39,10 @@ export const Header = () => {
 
   const handleSearch = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault()
+  }
+
+  const handleSearchInMobileScreen = (event: FormEvent<HTMLFormElement>) => {
+    event.preventDefault()
     setToggleSearch(!toggleSearchForm)
   }
 
@@ -46,7 +50,7 @@ export const Header = () => {
     <Flex
       flexDir='column'
       width='full'
-      p={{ base: '15px 20px', md: '30px 100px', lg: '30px 100px' }}
+      p={['15px 20px', '30px 100px', '30px 100px']}
       bgColor='white'
       color='black'
     >
@@ -61,26 +65,21 @@ export const Header = () => {
         >
           <HStack alignItems='end' py='7px' display={toggleSearchForm ? 'none' : 'flex'}>
             <BagIcon
-              width={{ base: '25px', md: '33px', lg: '33px' }}
-              height={{ base: '27px', md: '38px', lg: '38px' }}
+              width={['25px', '33px', '33px']}
+              height={['27px', '38px', '38px']}
               fill='black'
             />
             <BrandIcon
-              width={{ base: '63px', md: '88px', lg: '88px' }}
-              height={{ base: '14px', md: '20px', lg: '20px' }}
+              width={['63px', '88px', '88px']}
+              height={['14px', '20px', '20px']}
               viewBox='0 0 63 15'
               fill='black'
             />
           </HStack>
           <Stack
             width='full'
-            px={{ base: '0', md: '50px', lg: '50px' }}
-            display={[
-              `${!toggleSearchForm && 'none'}`,
-              `${!toggleSearchForm && 'none'}`,
-              'flex',
-              'flex',
-            ]}
+            px={['0', '50px', '50px']}
+            display={['none', 'none', 'flex', 'flex']}
             style={{ marginTop: 0 }}
           >
             <form style={{ marginTop: 0 }} onSubmit={handleSearch}>
@@ -91,13 +90,49 @@ export const Header = () => {
                     borderRadius='10px'
                     borderColor='black'
                     placeholder='Search here'
-                    fontSize={{ base: '16px', md: '20px', lg: '20px' }}
-                    height={{ base: '46px', md: '60px', lg: '60px' }}
-                    pl={{ base: '15px', md: '25px', lg: '25px' }}
+                    fontSize={['16px', '20px', '20px']}
+                    height={['46px', '60px', '60px']}
+                    pl={['15px', '25px', '25px']}
                   />
                   <InputRightElement
-                    height={{ base: '46px', md: '60px', lg: '60px' }}
-                    paddingRight={{ base: '15px', md: '25px', lg: '25px' }}
+                    height={['46px', '60px', '60px']}
+                    paddingRight={['15px', '25px', '25px']}
+                  >
+                    <IconButton
+                      variant='ghost'
+                      colorScheme='teal'
+                      aria-label='Search'
+                      icon={
+                        <SearchIcon width='18px' height='18px' viewBox='0 0 18 18' fill='black' />
+                      }
+                      type='submit'
+                    />
+                  </InputRightElement>
+                </InputGroup>
+              </FormControl>
+            </form>
+          </Stack>
+          <Stack
+            width='full'
+            px={['0', '50px', '50px']}
+            display={toggleSearchForm ? 'flex' : 'none'}
+            style={{ marginTop: 0 }}
+          >
+            <form style={{ marginTop: 0 }} onSubmit={handleSearchInMobileScreen}>
+              <FormControl>
+                <InputGroup>
+                  <Input
+                    type='text'
+                    borderRadius='10px'
+                    borderColor='black'
+                    placeholder='Search here'
+                    fontSize={['16px', '20px', '20px']}
+                    height={['46px', '60px', '60px']}
+                    pl={['15px', '25px', '25px']}
+                  />
+                  <InputRightElement
+                    height={['46px', '60px', '60px']}
+                    paddingRight={['15px', '25px', '25px']}
                   >
                     <IconButton
                       variant='ghost'
@@ -178,8 +213,8 @@ export const Header = () => {
                   width='full'
                   variant='solid'
                   colorScheme='white'
-                  height={{ base: '52px', md: '60px', lg: '60px' }}
-                  fontSize={{ base: '16px', md: '20px', lg: '20px' }}
+                  height={['52px', '60px', '60px']}
+                  fontSize={['16px', '20px', '20px']}
                   padding='0'
                 >
                   Sign Up
@@ -199,8 +234,8 @@ export const Header = () => {
                   minWidth='123px'
                   variant='solid'
                   colorScheme='blackAlpha'
-                  height={{ base: '52px', md: '60px', lg: '60px' }}
-                  fontSize={{ base: '16px', md: '20px', lg: '20px' }}
+                  height={['52px', '60px', '60px']}
+                  fontSize={['16px', '20px', '20px']}
                 >
                   Login
                 </Button>
@@ -228,6 +263,7 @@ export const Header = () => {
         flexDir='column'
         borderTop='1px solid black'
         p={5}
+        zIndex='4'
       >
         <VStack w='full'>
           <NextLink href='/' passHref>
@@ -264,9 +300,9 @@ export const Header = () => {
               borderRadius='10px'
               width='full'
               variant='solid'
-              colorScheme='blackAlpha'
-              height={{ base: '52px', md: '66px', lg: '66px' }}
-              fontSize={{ base: '16px', md: '20px', lg: '20px' }}
+              bgColor='blue.50'
+              height={['52px', '66px', '66px']}
+              fontSize={['16px', '20px', '20px']}
             >
               Login
             </Button>

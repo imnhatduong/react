@@ -53,15 +53,15 @@ const Slider = ({ slides, timerChange }: IProps) => {
         </Flex>
       </Flex>
       <HStack
-        justifyContent={{ base: 'center', md: 'space-evenly', lg: 'space-evenly' }}
-        w={{ base: 'full', md: '40%', lg: '40%' }}
-        p={{ base: '5', md: '37px', lg: '37px' }}
+        justifyContent={['center', 'space-evenly', 'space-evenly']}
+        w={['full', '40%', '40%']}
+        p={['5', '37px', '37px']}
       >
         {slides.map((slide, index) => (
           <Box
             key={slide.id}
             cursor='pointer'
-            boxSize={{ base: '8px', md: '15px', lg: '15px' }}
+            boxSize={['8px', '15px', '15px']}
             bg={currentSlide === index ? 'blackAlpha.800' : 'blackAlpha.500'}
             rounded='50%'
             display='inline-block'

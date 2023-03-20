@@ -36,7 +36,7 @@ const SignIn = () => {
 
   return (
     <Flex
-      flexDirection={{ base: 'column', md: 'column', lg: 'row' }}
+      flexDirection={['column', 'column', 'row']}
       width='full'
       height='100vh'
       backgroundColor='white'
@@ -46,30 +46,30 @@ const SignIn = () => {
         width='full'
         flexDir='column'
         p='5'
-        pl={{ base: '5', md: '100px', lg: '100px' }}
-        pr={{ base: '5', md: '77px', lg: '77px' }}
+        pl={['5', '100px', '100px']}
+        pr={['5', '77px', '77px']}
         bgColor='blue.50'
         height='100vh'
         justifyContent='center'
       >
         <HStack alignItems='end' pt='5px'>
           <BagIcon
-            width={{ base: '25px', md: '33px', lg: '33px' }}
-            height={{ base: '27px', md: '38px', lg: '38px' }}
+            width={['25px', '33px', '33px']}
+            height={['27px', '38px', '38px']}
             fill='black'
           />
           <BrandIcon
-            width={{ base: '63px', md: '88px', lg: '88px' }}
-            height={{ base: '15px', md: '20px', lg: '20px' }}
+            width={['63px', '88px', '88px']}
+            height={['15px', '20px', '20px']}
             viewBox='0 0 63 15'
             fill='black'
           />
         </HStack>
         <Heading
           color='teal.400'
-          fontSize={{ base: '22', md: '40', lg: '40' }}
+          fontSize={['22', '40', '40']}
           fontWeight='extrabold'
-          py={{ base: '5', md: '50px', lg: '50px' }}
+          py={['5', '50px', '50px']}
         >
           Furniture Marketplace
         </Heading>
@@ -81,14 +81,14 @@ const SignIn = () => {
         height='100vh'
         justifyContent='center'
         p='5'
-        pl={{ base: '5', md: '90px', lg: '90px' }}
-        pr={{ base: '5', md: '90px', lg: '230px' }}
+        pl={['5', '90px', '90px']}
+        pr={['5', '90px', '230px']}
       >
         <Heading
           color='teal.400'
-          fontSize={{ base: '22', md: '40', lg: '40' }}
+          fontSize={['22', '40', '40']}
           fontWeight='extrabold'
-          pb={{ base: '5', md: '50px', lg: '50px' }}
+          pb={['5', '50px', '50px']}
         >
           Login to Shop Bag
         </Heading>
@@ -97,35 +97,35 @@ const SignIn = () => {
             <InputGroup>
               <InputLeftElement
                 pointerEvents='none'
-                height={{ base: '52px', md: '66px', lg: '66px' }}
-                pl={{ base: '20px', md: '30px', lg: '30px' }}
+                height={['52px', '66px', '66px']}
+                pl={['20px', '30px', '30px']}
               >
                 <UserIcon
-                  width={{ base: '16px', md: '24px', lg: '24px' }}
-                  height={{ base: '16px', md: '24px', lg: '24px' }}
+                  width={['16px', '24px', '24px']}
+                  height={['16px', '24px', '24px']}
                   viewBox='0 0 16 16'
                 />
               </InputLeftElement>
               <Input
                 type='text'
                 placeholder='Username'
-                fontSize={{ base: '16px', md: '20px', lg: '20px' }}
+                fontSize={['16px', '20px', '20px']}
                 borderRadius='10px'
-                height={{ base: '52px', md: '66px', lg: '66px' }}
-                pl={{ base: '56px', md: '64px', lg: '64px' }}
+                height={['52px', '66px', '66px']}
+                pl={['56px', '64px', '64px']}
               />
             </InputGroup>
           </FormControl>
-          <FormControl py='15px' pb={{ base: '15px', md: '30px', lg: '30px' }}>
+          <FormControl py='15px' pb={['15px', '30px', '30px']}>
             <InputGroup>
               <InputLeftElement
                 pointerEvents='none'
-                height={{ base: '52px', md: '66px', lg: '66px' }}
-                pl={{ base: '20px', md: '30px', lg: '30px' }}
+                height={['52px', '66px', '66px']}
+                pl={['20px', '30px', '30px']}
               >
                 <ClockIcon
-                  width={{ base: '16px', md: '24px', lg: '24px' }}
-                  height={{ base: '16px', md: '24px', lg: '24px' }}
+                  width={['16px', '24px', '24px']}
+                  height={['16px', '24px', '24px']}
                   viewBox='0 0 16 21'
                 />
               </InputLeftElement>
@@ -133,13 +133,13 @@ const SignIn = () => {
                 type={showPassword ? 'text' : 'password'}
                 borderRadius='10px'
                 placeholder='Password'
-                fontSize={{ base: '16px', md: '20px', lg: '20px' }}
-                height={{ base: '52px', md: '66px', lg: '66px' }}
-                pl={{ base: '56px', md: '64px', lg: '64px' }}
+                fontSize={['16px', '20px', '20px']}
+                height={['52px', '66px', '66px']}
+                pl={['56px', '64px', '64px']}
               />
               <InputRightElement
-                height={{ base: '52px', md: '66px', lg: '66px' }}
-                paddingRight={{ base: '20px', md: '25px', lg: '25px' }}
+                height={['52px', '66px', '66px']}
+                paddingRight={['20px', '25px', '25px']}
               >
                 <IconButton
                   variant='ghost'
@@ -149,9 +149,9 @@ const SignIn = () => {
                   onClick={handleShowClick}
                   icon={
                     showPassword ? (
-                      <ViewIcon width={{ base: '22px', md: '24px', lg: '24px' }} />
+                      <ViewIcon width={['22px', '24px', '24px']} />
                     ) : (
-                      <ViewOffIcon width={{ base: '22px', md: '24px', lg: '24px' }} />
+                      <ViewOffIcon width={['22px', '24px', '24px']} />
                     )
                   }
                 />
@@ -165,34 +165,34 @@ const SignIn = () => {
             variant='solid'
             colorScheme='blackAlpha'
             width='full'
-            height={{ base: '52px', md: '66px', lg: '66px' }}
-            fontSize={{ base: '16px', md: '20px', lg: '20px' }}
+            height={['52px', '66px', '66px']}
+            fontSize={['16px', '20px', '20px']}
           >
             Login
           </Button>
         </form>
         <Stack width='full' flexDir='row' alignItems='center' pt='15px'>
-          <Text fontWeight='regular' fontSize={{ base: '16px', md: '20px', lg: '20px' }}>
+          <Text fontWeight='regular' fontSize={['16px', '20px', '20px']}>
             Didn’t Have Account?
           </Text>
           <Link href='/auth/signin' style={{ marginTop: '0', paddingLeft: '4px' }}>
-            <Text fontWeight='semibold' fontSize={{ base: '16px', md: '20px', lg: '20px' }}>
+            <Text fontWeight='semibold' fontSize={['16px', '20px', '20px']}>
               Register
             </Text>
           </Link>
         </Stack>
         <Stack
           width='full'
-          flexDir={{ base: 'column', md: 'row', lg: 'row' }}
-          pt={{ base: '25px', md: '45px', lg: '45px' }}
-          // pb={{ base: '0', md: '232px', lg: '232px' }}
+          flexDir={['column', 'row', 'row']}
+          pt={['25px', '45px', '45px']}
+          // pb={['0','232px','232px' }}
         >
-          <ButtonGroup width='full' flexDir={{ base: 'column', md: 'row', lg: 'row' }} spacing={0}>
+          <ButtonGroup width='full' flexDir={['column', 'row', 'row']} spacing={0}>
             <Button
               leftIcon={
                 <GoogleIcon
-                  width={{ base: '16px', md: '24px', lg: '24px' }}
-                  height={{ base: '16px', md: '24px', lg: '24px' }}
+                  width={['16px', '24px', '24px']}
+                  height={['16px', '24px', '24px']}
                   viewBox='0 0 16 16'
                   fill='none'
                 />
@@ -202,14 +202,14 @@ const SignIn = () => {
               size='lg'
               width='full'
               borderRadius='10px'
-              mb={{ base: '15px', md: '0', lg: '0' }}
-              mr={{ base: '0', md: '16px', lg: '16px' }}
-              height={{ base: '52px', md: '66px', lg: '66px' }}
+              mb={['15px', '0', '0']}
+              mr={['0', '16px', '16px']}
+              height={['52px', '66px', '66px']}
             >
               <Text
-                fontSize={{ base: '16px', md: '20px', lg: '20px' }}
+                fontSize={['16px', '20px', '20px']}
                 fontWeight='semibold'
-                pl={{ base: '2px', md: '15px', lg: '15px' }}
+                pl={['2px', '15px', '15px']}
               >
                 Google
               </Text>
@@ -217,8 +217,8 @@ const SignIn = () => {
             <Button
               leftIcon={
                 <FacebookIcon
-                  width={{ base: '8px', md: '13px', lg: '13px' }}
-                  height={{ base: '16px', md: '25px', lg: '25px' }}
+                  width={['8px', '13px', '13px']}
+                  height={['16px', '25px', '25px']}
                   viewBox='0 0 8 16'
                   fill='none'
                 />
@@ -228,12 +228,12 @@ const SignIn = () => {
               size='lg'
               width='full'
               borderRadius='10px'
-              height={{ base: '52px', md: '66px', lg: '66px' }}
+              height={['52px', '66px', '66px']}
             >
               <Text
-                fontSize={{ base: '16px', md: '20px', lg: '20px' }}
+                fontSize={['16px', '20px', '20px']}
                 fontWeight='semibold'
-                pl={{ base: '2px', md: '15px', lg: '15px' }}
+                pl={['2px', '15px', '15px']}
               >
                 Facebook
               </Text>
