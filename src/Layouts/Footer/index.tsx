@@ -15,31 +15,31 @@ import { AboutUsList, CommunityList, ContactUsList, HelpAndSupportList } from '~
 
 const Footer = () => (
   <Flex
-    flexDir={{ base: 'column', md: 'row', lg: 'row' }}
+    flexDir={['column', 'row', 'row']}
     width='full'
-    p={{ base: '30px 20px', md: '45px 100px', lg: '45px 100px' }}
+    p={['30px 20px', '45px 100px', '45px 100px']}
     bgColor='black'
     color='white'
     flexWrap='wrap'
-    fontSize={{ base: '14px', md: '16px', lg: '16px' }}
+    fontSize={['14px', '16px', '16px']}
     fontWeight='400'
   >
     <Stack
       display='flex'
-      flexDir={{ base: 'column', md: 'row', lg: 'row' }}
+      flexDir={['column', 'row', 'row']}
       // justifyContent='space-between'
       width='full'
     >
       <Stack>
         <HStack alignItems='end'>
           <BagIcon
-            width={{ base: '25px', md: '33px', lg: '33px' }}
-            height={{ base: '27px', md: '38px', lg: '38px' }}
+            width={['25px', '33px', '33px']}
+            height={['27px', '38px', '38px']}
             fill='white'
           />
           <BrandIcon
-            width={{ base: '63px', md: '88px', lg: '88px' }}
-            height={{ base: '15px', md: '20px', lg: '20px' }}
+            width={['63px', '88px', '88px']}
+            height={['15px', '20px', '20px']}
             viewBox='0 0 63 15'
             fill='white'
           />
@@ -48,7 +48,7 @@ const Footer = () => (
           style={{ margin: 0 }}
           pt='25px'
           fontWeight='400'
-          maxWidth={{ base: 'full', md: '313px', lg: '313px' }}
+          maxWidth={['full', '313px', '313px']}
         >
           We are the best furniture platform. We are already working on thousands of future home
           projects. Trust us, you will surely be satisfied
@@ -56,75 +56,59 @@ const Footer = () => (
       </Stack>
       <SimpleGrid
         style={{ margin: 0 }}
-        columns={{ base: 2, md: 4, lg: 4 }}
-        spacingX={{ base: '10px', md: '20px', lg: '25px' }}
+        columns={[2, 4, 4]}
+        spacingX={['10px', '20px', '25px']}
         spacingY='20px'
-        pt={{ base: '15px', md: '5px', lg: '5px' }}
-        pl={{ base: '0px', md: '30px', lg: '120px' }}
+        pt={['15px', '5px', '5px']}
+        pl={['0px', '30px', '120px']}
       >
         <Stack>
-          <Text
-            pb={{ base: '15px', md: '30px', lg: '30px' }}
-            fontSize={{ base: '16px', md: '18px', lg: '18px' }}
-            fontWeight='800'
-          >
+          <Text pb={['15px', '30px', '30px']} fontSize={['16px', '18px', '18px']} fontWeight='800'>
             Community
           </Text>
           <List
             listProps={{
-              fontSize: { base: '14px', md: '16px', lg: '16px' },
-              spacing: { base: '10px', md: '15px', lg: '15px' },
+              fontSize: ['14px', '16px', '16px'],
+              spacing: ['10px', '15px', '15px'],
               fontWeight: '400',
             }}
             items={CommunityList}
           />
         </Stack>
         <Stack>
-          <Text
-            pb={{ base: '15px', md: '30px', lg: '30px' }}
-            fontSize={{ base: '16px', md: '18px', lg: '18px' }}
-            fontWeight='800'
-          >
+          <Text pb={['15px', '30px', '30px']} fontSize={['16px', '18px', '18px']} fontWeight='800'>
             About Us
           </Text>
           <List
             listProps={{
-              fontSize: { base: '14px', md: '16px', lg: '16px' },
-              spacing: { base: '10px', md: '15px', lg: '15px' },
+              fontSize: ['14px', '16px', '16px'],
+              spacing: ['10px', '15px', '15px'],
               fontWeight: '400',
             }}
             items={AboutUsList}
           />
         </Stack>
         <Stack>
-          <Text
-            pb={{ base: '15px', md: '30px', lg: '30px' }}
-            fontSize={{ base: '16px', md: '18px', lg: '18px' }}
-            fontWeight='800'
-          >
+          <Text pb={['15px', '30px', '30px']} fontSize={['16px', '18px', '18px']} fontWeight='800'>
             Help & Support
           </Text>
           <List
             listProps={{
-              fontSize: { base: '14px', md: '16px', lg: '16px' },
-              spacing: { base: '10px', md: '15px', lg: '15px' },
+              fontSize: ['14px', '16px', '16px'],
+              spacing: ['10px', '15px', '15px'],
               fontWeight: '400',
             }}
             items={HelpAndSupportList}
           />
         </Stack>
-        <Stack pl={{ base: '0px', md: '0px', lg: '35px' }}>
-          <Text
-            pb={{ base: '15px', md: '30px', lg: '30px' }}
-            fontSize={{ base: '16px', md: '18px', lg: '18px' }}
-            fontWeight='800'
-          >
+        <Stack pl={['0px', '0px', '35px']}>
+          <Text pb={['15px', '30px', '30px']} fontSize={['16px', '18px', '18px']} fontWeight='800'>
             Contact Us
           </Text>
           <List
             listProps={{
-              fontSize: { base: '14px', md: '16px', lg: '16px' },
-              spacing: { base: '10px', md: '15px', lg: '15px' },
+              fontSize: ['14px', '16px', '16px'],
+              spacing: ['10px', '15px', '15px'],
               fontWeight: '400',
             }}
             items={ContactUsList}
@@ -140,15 +124,15 @@ const Footer = () => (
     <Stack
       w='full'
       style={{ margin: 0 }}
-      pt={{ base: '30px', md: '60px', lg: '60px' }}
-      flexDir={{ base: 'column', md: 'row', lg: 'row' }}
+      pt={['30px', '60px', '60px']}
+      flexDir={['column', 'row', 'row']}
       justifyContent='space-between'
       alignItems='flex-end'
     >
       <SimpleGrid
         width='full'
         display={['grid', 'grid', 'none', 'none']}
-        columns={{ base: 2, md: 4, lg: 4 }}
+        columns={[2, 4, 4]}
         spacingX='10px'
         spacingY='20px'
       >
@@ -157,16 +141,12 @@ const Footer = () => (
         <Text>Privacy Policy</Text>
         <Text>Partners & Affiliates</Text>
       </SimpleGrid>
-      <Text
-        style={{ margin: 0 }}
-        pt={{ base: '30px', md: 0, lg: 0 }}
-        w={{ base: 'full', md: 'auto', lg: 'auto' }}
-      >
+      <Text style={{ margin: 0 }} pt={['30px', 0, 0]} w={['full', 'auto', 'auto']}>
         2019 © Test - All right reserved
       </Text>
       <SimpleGrid
         display={['none', 'none', 'flex', 'flex']}
-        columns={{ base: 2, md: 4, lg: 4 }}
+        columns={[2, 4, 4]}
         spacingX='35px'
         spacingY='20px'
       >

@@ -1,11 +1,15 @@
 // Libs
 import React from 'react'
-import { Heading } from '@chakra-ui/react'
+
+// Components
+import Hero from '~/components/Sections/Hero'
+import BestSellingProduct from '~/components/Sections/BestSellingProduct'
 
 const Main = () => (
-  <Heading as='h1' size='xl' bgColor='blue.200' width='full'>
-    Hello
-  </Heading>
+  <>
+    <Hero />
+    <BestSellingProduct />
+  </>
 )
 
 export default Main
