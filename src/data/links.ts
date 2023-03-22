@@ -1,4 +1,4 @@
-export const CommunityList = [
+export const CommunityLinks = [
   {
     id: 1,
     name: 'Job Board',
@@ -21,7 +21,7 @@ export const CommunityList = [
   },
 ]
 
-export const AboutUsList = [
+export const AboutUsLinks = [
   {
     id: 1,
     name: 'Career',
@@ -44,7 +44,7 @@ export const AboutUsList = [
   },
 ]
 
-export const HelpAndSupportList = [
+export const HelpAndSupportLinks = [
   {
     id: 1,
     name: 'Job Search',
@@ -67,7 +67,7 @@ export const HelpAndSupportList = [
   },
 ]
 
-export const ContactUsList = [
+export const ContactUsLinks = [
   {
     id: 1,
     name: 'Hello@shopbag.com',

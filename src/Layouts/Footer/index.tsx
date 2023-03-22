@@ -11,18 +11,19 @@ import TwitterOutlineIcon from '~/components/Icons/TwitterOutlineIcon'
 import LikedInOutlineIcon from '~/components/Icons/LikedInOutlineIcon'
 
 // Data
-import { AboutUsList, CommunityList, ContactUsList, HelpAndSupportList } from '~/data/listData'
+import { AboutUsLinks, CommunityLinks, ContactUsLinks, HelpAndSupportLinks } from '~/data/links'
 
 const Footer = () => (
   <Flex
     flexDir={['column', 'row', 'row']}
     width='full'
+    mt={['25px', '50px', '50px']}
     p={['30px 20px', '45px 100px', '45px 100px']}
     bgColor='black'
     color='white'
     flexWrap='wrap'
-    fontSize={['14px', '16px', '16px']}
-    fontWeight='400'
+    fontSize={['2xs', 'sm', 'sm']}
+    fontWeight='light'
   >
     <Stack
       display='flex'
@@ -47,7 +48,7 @@ const Footer = () => (
         <Text
           style={{ margin: 0 }}
           pt='25px'
-          fontWeight='400'
+          fontWeight='light'
           maxWidth={['full', '313px', '313px']}
         >
           We are the best furniture platform. We are already working on thousands of future home
@@ -63,7 +64,7 @@ const Footer = () => (
         pl={['0px', '30px', '120px']}
       >
         <Stack>
-          <Text pb={['15px', '30px', '30px']} fontSize={['16px', '18px', '18px']} fontWeight='800'>
+          <Text pb={['15px', '30px', '30px']} variant='small' fontWeight='extraBold'>
             Community
           </Text>
           <List
@@ -72,11 +73,11 @@ const Footer = () => (
               spacing: ['10px', '15px', '15px'],
               fontWeight: '400',
             }}
-            items={CommunityList}
+            items={CommunityLinks}
           />
         </Stack>
         <Stack>
-          <Text pb={['15px', '30px', '30px']} fontSize={['16px', '18px', '18px']} fontWeight='800'>
+          <Text pb={['15px', '30px', '30px']} variant='small' fontWeight='extraBold'>
             About Us
           </Text>
           <List
@@ -85,11 +86,11 @@ const Footer = () => (
               spacing: ['10px', '15px', '15px'],
               fontWeight: '400',
             }}
-            items={AboutUsList}
+            items={AboutUsLinks}
           />
         </Stack>
         <Stack>
-          <Text pb={['15px', '30px', '30px']} fontSize={['16px', '18px', '18px']} fontWeight='800'>
+          <Text pb={['15px', '30px', '30px']} variant='small' fontWeight='extraBold'>
             Help & Support
           </Text>
           <List
@@ -98,11 +99,11 @@ const Footer = () => (
               spacing: ['10px', '15px', '15px'],
               fontWeight: '400',
             }}
-            items={HelpAndSupportList}
+            items={HelpAndSupportLinks}
           />
         </Stack>
         <Stack pl={['0px', '0px', '35px']}>
-          <Text pb={['15px', '30px', '30px']} fontSize={['16px', '18px', '18px']} fontWeight='800'>
+          <Text pb={['15px', '30px', '30px']} variant='small' fontWeight='extraBold'>
             Contact Us
           </Text>
           <List
@@ -111,7 +112,7 @@ const Footer = () => (
               spacing: ['10px', '15px', '15px'],
               fontWeight: '400',
             }}
-            items={ContactUsList}
+            items={ContactUsLinks}
           />
           <HStack style={{ margin: 0 }} pt='15px' spacing='15px'>
             <FacebookOutlineIcon width='20px' height='20px' viewBox='0 0 20 20' fill='white' />

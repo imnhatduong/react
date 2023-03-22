@@ -4,7 +4,6 @@ import {
   Box,
   Card as ChakraCard,
   CardBody,
-  CardFooter,
   CardHeader,
   Flex,
   Heading,
@@ -39,11 +38,12 @@ type TProduct = {
 
 interface IProps {
   item: TProduct
+  variant?: 'small' | 'medium' | 'large'
 }
 
 const RATING = 5
 
-const ProductCard = ({ item }: IProps) => {
+const ProductCard = ({ item, variant }: IProps) => {
   // valid sales percent
   const validSalesPercent = item.salePercent > 0 && item.salePercent <= 100
 
@@ -90,7 +90,7 @@ const ProductCard = ({ item }: IProps) => {
       </CardHeader>
       <CardBody p={['10px 0 5px 0', '15px 0 10px 0', '15px 0 10px 0']}>
         <Box>
-          <Heading as='h4' noOfLines={1} fontSize={['16px', '23px', '23px']} fontWeight='700'>
+          <Heading as='h4' fontSize={['sm', '2lg', '2lg']} fontWeight='bold'>
             {item.name}
           </Heading>
           <Box display='flex' pt={['5px', '10px', '10px']} alignItems='center'>
@@ -108,27 +108,27 @@ const ProductCard = ({ item }: IProps) => {
                   />
                 </Fragment>
               ))}
-            <Text ml='2' color='gray.600' fontSize={['14px', '16px', '16px']} fontWeight='400'>
+            <Text ml='2' color='gray.600' textStyle='small' fontWeight='light'>
               ({item.sellCount} Sell)
             </Text>
           </Box>
+          <Flex flexDir='row' alignItems='center' textStyle={variant || 'large'} w='full'>
+            <Text fontWeight='extraBold' mr='10px' noOfLines={1}>
+              ${salePrice}
+            </Text>
+            {validSalesPercent && (
+              <>
+                <Text as='del' mr='3px' noOfLines={1}>
+                  ${item.price}
+                </Text>
+                <Text color='red' noOfLines={1}>
+                  -{item.salePercent}%
+                </Text>
+              </>
+            )}
+          </Flex>
         </Box>
       </CardBody>
-      <CardFooter p={0}>
-        <Flex flexDir='row' alignItems='center' fontSize={['18px', '25px', '25px']}>
-          <Text fontWeight='800' mr='10px'>
-            ${salePrice}
-          </Text>
-          {validSalesPercent && (
-            <>
-              <Text as='del' mr='10px'>
-                ${item.price}
-              </Text>
-              <Text color='red'> -{item.salePercent}%</Text>
-            </>
-          )}
-        </Flex>
-      </CardFooter>
     </ChakraCard>
   )
 }

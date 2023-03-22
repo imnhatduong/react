@@ -7,23 +7,23 @@ import { StaticImageData } from 'next/image'
 type TSlide = {
   id: number
   image: StaticImageData
+  imageAlt: string
+  content: {
+    title: string
+    description: string
+  }
 }
 
 interface IProps {
   slide: TSlide
+  height: string | string[]
 }
 
-const SliderItem: FunctionComponent<IProps> = memo(({ slide }: IProps) => (
-  <Box key={slide.id} boxSize='full' flex='none'>
-    <Image
-      alt='Pictures of slide'
-      src={slide.image}
-      sizes='100vw'
-      width='320'
-      height='200'
-      layout='responsive'
-      priority
-    />
+const SliderItem: FunctionComponent<IProps> = memo(({ slide, height = '150px' }: IProps) => (
+  <Box boxSize='full' flex='none'>
+    <Box w='full' position='relative' height={height}>
+      <Image alt={slide.imageAlt} src={slide.image} sizes='100vw' layout='fill' priority />
+    </Box>
   </Box>
 ))
 
