@@ -72,18 +72,18 @@ const CARD = [
 ]
 
 const BestSellingProduct = () => (
-  <Flex w='full' flexDir='column' p={['30px 20px', '50px 100px', '50px 100px']}>
+  <Flex w='full' flexDir='column' p={['25px 20px', '50px 100px', '50px 100px']}>
     <Stack
       flexDir='row'
       justifyContent='space-between'
       alignItems='center'
       mb={['20px', '50px', '50px']}
     >
-      <Heading as='h3' fontSize={['22px', '40px', '40px']} fontWeight='800'>
+      <Heading as='h3' variant='large' fontWeight='extraBold'>
         Best Seller
       </Heading>
       <NextLink href='/' passHref>
-        <Text fontSize={['14px', '20px', '20px']} fontWeight='600'>
+        <Text fontSize={['2xs', 'md', 'md']} fontWeight='regular'>
           See All
         </Text>
       </NextLink>

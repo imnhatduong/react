@@ -13,12 +13,20 @@ const Layout = dynamic(() => import('~/Layouts'), {
   loading: () => <Loading />,
 })
 
-const App = ({ Component, pageProps }: AppProps) => (
-  <ChakraProvider theme={ChakraTheme}>
-    <Layout title={APP_NAME}>
-      <Component {...pageProps} />
-    </Layout>
-  </ChakraProvider>
-)
+const App = ({ Component, pageProps, ...appProps }: AppProps) => {
+  const isLayoutNeeded = ['/auth/signin'].includes(appProps.router.pathname)
+
+  return (
+    <ChakraProvider theme={ChakraTheme}>
+      {!isLayoutNeeded ? (
+        <Layout title={APP_NAME}>
+          <Component {...pageProps} />
+        </Layout>
+      ) : (
+        <Component {...pageProps} />
+      )}
+    </ChakraProvider>
+  )
+}
 
 export default App

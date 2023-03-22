@@ -27,7 +27,7 @@ import UserIcon from '~/components/Icons/UserIcon'
 import ClockIcon from '~/components/Icons/ClockIcon'
 import GoogleIcon from '~/components/Icons/GoogleIcon'
 import FacebookIcon from '~/components/Icons/FacebookIcon'
-import { SlideData } from '~/data/slideData'
+import { SlideData } from '~/data/slider'
 
 const SignIn = () => {
   const [showPassword, setShowPassword] = useState(false)
@@ -65,15 +65,15 @@ const SignIn = () => {
             fill='black'
           />
         </HStack>
-        <Heading
-          color='teal.400'
-          fontSize={['22', '40', '40']}
-          fontWeight='extrabold'
-          py={['5', '50px', '50px']}
-        >
+        <Heading color='teal.400' variant='large' fontWeight='extraBold' py={['5', '50px', '50px']}>
           Furniture Marketplace
         </Heading>
-        <Slider slides={SlideData} timerChange={3000} />
+        <Slider
+          slides={SlideData}
+          timerChange={3000}
+          heightSlider={['200px', '547px', '547px']}
+          sxControl={{ boxSize: ['8px', '15px', '15px'] }}
+        />
       </Stack>
       <Stack
         width='full'
@@ -84,12 +84,7 @@ const SignIn = () => {
         pl={['5', '90px', '90px']}
         pr={['5', '90px', '230px']}
       >
-        <Heading
-          color='teal.400'
-          fontSize={['22', '40', '40']}
-          fontWeight='extrabold'
-          pb={['5', '50px', '50px']}
-        >
+        <Heading color='teal.400' variant='large' fontWeight='extraBold' pb={['5', '50px', '50px']}>
           Login to Shop Bag
         </Heading>
         <form style={{ marginTop: 0 }}>
@@ -109,7 +104,7 @@ const SignIn = () => {
               <Input
                 type='text'
                 placeholder='Username'
-                fontSize={['16px', '20px', '20px']}
+                variant='medium'
                 borderRadius='10px'
                 height={['52px', '66px', '66px']}
                 pl={['56px', '64px', '64px']}
@@ -133,7 +128,7 @@ const SignIn = () => {
                 type={showPassword ? 'text' : 'password'}
                 borderRadius='10px'
                 placeholder='Password'
-                fontSize={['16px', '20px', '20px']}
+                variant='medium'
                 height={['52px', '66px', '66px']}
                 pl={['56px', '64px', '64px']}
               />
@@ -166,17 +161,17 @@ const SignIn = () => {
             colorScheme='blackAlpha'
             width='full'
             height={['52px', '66px', '66px']}
-            fontSize={['16px', '20px', '20px']}
+            fontSize={['sm', 'md', 'md']}
           >
             Login
           </Button>
         </form>
         <Stack width='full' flexDir='row' alignItems='center' pt='15px'>
-          <Text fontWeight='regular' fontSize={['16px', '20px', '20px']}>
+          <Text fontWeight='regular' variant='medium'>
             Didn’t Have Account?
           </Text>
           <Link href='/auth/signin' style={{ marginTop: '0', paddingLeft: '4px' }}>
-            <Text fontWeight='semibold' fontSize={['16px', '20px', '20px']}>
+            <Text fontWeight='regular' variant='medium'>
               Register
             </Text>
           </Link>
@@ -206,11 +201,7 @@ const SignIn = () => {
               mr={['0', '16px', '16px']}
               height={['52px', '66px', '66px']}
             >
-              <Text
-                fontSize={['16px', '20px', '20px']}
-                fontWeight='semibold'
-                pl={['2px', '15px', '15px']}
-              >
+              <Text variant='medium' fontWeight='regular' pl={['2px', '15px', '15px']}>
                 Google
               </Text>
             </Button>
@@ -230,11 +221,7 @@ const SignIn = () => {
               borderRadius='10px'
               height={['52px', '66px', '66px']}
             >
-              <Text
-                fontSize={['16px', '20px', '20px']}
-                fontWeight='semibold'
-                pl={['2px', '15px', '15px']}
-              >
+              <Text variant='medium' fontWeight='regular' pl={['2px', '15px', '15px']}>
                 Facebook
               </Text>
             </Button>

@@ -16,6 +16,7 @@ const Hero = () => (
     height={['629px', '780px', '780px']}
     flexDir={['column', 'row', 'row']}
     position='relative'
+    mb='25px'
   >
     <Stack
       w='full'
@@ -24,7 +25,13 @@ const Hero = () => (
       width={['full', '50%', '50%']}
       zIndex='3'
     >
-      <Image alt='Pictures of slide' src={BG_HERO} sizes='100vw' layout='fill' priority />
+      <Image
+        alt='Pictures of furniture sofa with background'
+        src={BG_HERO}
+        sizes='100vw'
+        layout='fill'
+        priority
+      />
     </Stack>
     <Stack
       style={{
@@ -78,9 +85,9 @@ const Hero = () => (
       zIndex='3'
     >
       <Heading
-        fontSize={['22px', '50px', '50px']}
+        fontSize={['lg', '2xl', '2xl']}
         lineHeight={['30px', '68px', '68px']}
-        fontWeight='800'
+        fontWeight='extraBold'
         w='full'
       >
         Crafting Better Experience For Your Family
@@ -91,8 +98,8 @@ const Hero = () => (
         }}
         pt={['15px', '25px', '25px']}
         pb={['5px', '20px', '20px']}
-        fontSize={['16px', '20px', '20px']}
-        fontWeight='400'
+        fontSize={['sm', 'md', 'md']}
+        fontWeight='light'
       >
         We are the best furniture platform. We are already working on thousands of future home
         projects. Trust us, you will surely be satisfied
@@ -104,8 +111,8 @@ const Hero = () => (
         w='full'
         flexDir={['column', 'row', 'row']}
         maxW={['full', '454px', '454px']}
-        fontSize='16px'
-        fontWeight='600'
+        fontSize='sm'
+        fontWeight='regular'
         py='20px'
       >
         <NextLink
@@ -124,7 +131,7 @@ const Hero = () => (
             variant='outline'
             bgColor='black'
             height={['52px', '60px', '60px']}
-            fontSize={['16px', '20px', '20px']}
+            fontSize={['sm', 'md', 'md']}
             padding='0'
             mb='15px'
           >
@@ -147,7 +154,7 @@ const Hero = () => (
             variant='outline'
             colorScheme='white'
             height={['52px', '60px', '60px']}
-            fontSize={['16px', '20px', '20px']}
+            fontSize={['sm', 'md', 'md']}
             padding='0'
           >
             Interior Designer

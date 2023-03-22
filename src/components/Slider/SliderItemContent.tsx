@@ -1,0 +1,72 @@
+// Libs
+import React, { FunctionComponent, memo } from 'react'
+import NextLink from 'next/link'
+import { Box, Button, Heading, SystemStyleObject, Text } from '@chakra-ui/react'
+import { StaticImageData } from 'next/image'
+import ArrowForwardIcon from '../Icons/ArrowForwardIcon'
+
+type TSlide = {
+  id: number
+  image: StaticImageData
+  imageAlt: string
+  content: {
+    title: string
+    description: string
+  }
+}
+
+interface IProps {
+  slide: TSlide
+  height: string | string[]
+  sxContent?: SystemStyleObject
+  pathLink?: string
+  nameLink?: string
+}
+
+const SliderItemContent: FunctionComponent<IProps> = memo(
+  ({ slide, height = '150px', sxContent, pathLink, nameLink }: IProps) => (
+    <Box boxSize='full' flex='none'>
+      <Box w='full' position='relative' height={height} sx={sxContent}>
+        <Heading fontSize={['2md', 'xl', 'xl']} fontWeight='extraBold'>
+          {slide.content.title}
+        </Heading>
+        <Text
+          pt={['15px', '30px', '30px']}
+          noOfLines={5}
+          lineHeight={['25px', '32px', '32px']}
+          variant='medium'
+          fontWeight='light'
+        >
+          {slide.content.description}
+        </Text>
+        {pathLink && (
+          <NextLink href={pathLink} passHref>
+            <Button
+              rightIcon={
+                <ArrowForwardIcon
+                  width={['18px', '20px', '20px']}
+                  height={['18px', '20px', '20px']}
+                  viewBox='0 0 14 10'
+                  fill='white'
+                  ml='10px'
+                />
+              }
+              p={0}
+              pt='25px'
+              colorScheme='white'
+              variant='ghost'
+              fontSize={['sm', 'md', 'md']}
+              fontWeight='regular'
+            >
+              {nameLink || 'Read More'}
+            </Button>
+          </NextLink>
+        )}
+      </Box>
+    </Box>
+  ),
+)
+
+SliderItemContent.displayName = 'SliderItemContent'
+
+export default SliderItemContent
