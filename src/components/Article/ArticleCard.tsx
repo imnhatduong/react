@@ -1,7 +1,6 @@
 // Libs
 import React from 'react'
 import {
-  Box,
   Button,
   Card as ChakraCard,
   CardBody,
@@ -10,11 +9,12 @@ import {
   Text,
   VStack,
 } from '@chakra-ui/react'
-import Image, { StaticImageData } from 'next/legacy/image'
+import { StaticImageData } from 'next/legacy/image'
 import NextLink from 'next/link'
 
 // Components
 import ArrowForwardIcon from '~/components/Icons/ArrowForwardIcon'
+import Image from '../Common/Image'
 
 type TArticle = {
   id: number
@@ -33,15 +33,12 @@ interface IProps {
 const ArticleCard = ({ item, pathLink, nameLink }: IProps) => (
   <ChakraCard boxShadow='none'>
     <CardHeader p={0} flexDir='row'>
-      <Box
-        overflow='hidden'
-        borderRadius='5px'
-        w='full'
+      <Image
+        alt={item.imageAlt}
+        src={item.image}
+        variant='radius'
         height={['150px', '250px', '250px']}
-        position='relative'
-      >
-        <Image alt={item.imageAlt} src={item.image} sizes='100vw' layout='fill' priority />
-      </Box>
+      />
     </CardHeader>
     <CardBody p='15px 0 5px 0'>
       <VStack style={{ margin: 0 }} w='full' alignItems='flex-start'>

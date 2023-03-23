@@ -17,7 +17,6 @@ const Footer = () => (
   <Flex
     flexDir={['column', 'row', 'row']}
     width='full'
-    mt={['25px', '50px', '50px']}
     p={['30px 20px', '45px 100px', '45px 100px']}
     bgColor='black'
     color='white'

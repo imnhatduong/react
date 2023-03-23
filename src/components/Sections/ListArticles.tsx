@@ -9,7 +9,7 @@ import ArticleCard from '~/components/Article/ArticleCard'
 import { ARTICLES } from '~/data/article'
 
 const ListArticles = () => (
-  <Flex w='full' flexDir='column' p={['25px 20px', '50px 100px', '50px 100px']}>
+  <Flex w='full' flexDir='column' p={['50px 20px', '50px 100px', '50px 100px']}>
     <Stack
       flexDir='row'
       justifyContent='flex-start'
@@ -27,7 +27,7 @@ const ListArticles = () => (
     >
       {ARTICLES.map((item) => (
         <Fragment key={item.id}>
-          <ArticleCard item={item} pathLink='/' />
+          <ArticleCard item={item} pathLink={`/gallery/${item.id}`} />
         </Fragment>
       ))}
     </SimpleGrid>

@@ -10,11 +10,12 @@ import {
   IconButton,
   Text,
 } from '@chakra-ui/react'
-import Image, { StaticImageData } from 'next/legacy/image'
+import { StaticImageData } from 'next/legacy/image'
 
 // Components
 import HeartIcon from '~/components/Icons/HeartIcon'
 import StarIcon from '~/components/Icons/StarIcon'
+import Image from '../Common/Image'
 
 type TProduct = {
   id: number
@@ -77,16 +78,12 @@ const ProductCard = ({ item, variant }: IProps) => {
             />
           </IconButton>
         </Box>
-        <Box
-          overflow='hidden'
-          borderRadius='5px'
-          w='full'
+        <Image
+          alt={item.imageAlt}
+          src={item.images.image}
           height={['150', '300', '300']}
-          position='relative'
-          zIndex='1'
-        >
-          <Image alt={item.imageAlt} src={item.images.image} sizes='100vw' layout='fill' priority />
-        </Box>
+          variant='radius'
+        />
       </CardHeader>
       <CardBody p={['10px 0 5px 0', '15px 0 10px 0', '15px 0 10px 0']}>
         <Box>
