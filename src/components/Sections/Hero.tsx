@@ -30,6 +30,7 @@ const Hero = () => (
         src={BG_HERO}
         sizes='100vw'
         layout='fill'
+        objectFit='cover'
         priority
       />
     </Stack>
@@ -139,7 +140,7 @@ const Hero = () => (
           </Button>
         </NextLink>
         <NextLink
-          href='/'
+          href='/gallery'
           passHref
           style={{
             width: '100%',

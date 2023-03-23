@@ -22,7 +22,7 @@ const ContainerCardCategory = ({
 }: IProps) => (
   <Box sx={sxContainer}>
     <Box position='relative' zIndex='1' w='full' sx={sxWrapperImage}>
-      <Image src={srcImage} alt={imageAlt} sizes='100vw' layout='fill' priority />
+      <Image src={srcImage} alt={imageAlt} sizes='100vw' layout='fill' objectFit='cover' priority />
       <Flex position='absolute' zIndex='2' w='full' height='100%' sx={sxWrapperChildren}>
         {children}
       </Flex>
