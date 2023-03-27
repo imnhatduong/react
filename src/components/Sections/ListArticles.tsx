@@ -16,9 +16,7 @@ const ListArticles = () => (
       alignItems='center'
       mb={['20px', '50px', '50px']}
     >
-      <Heading as='h3' variant='large' fontWeight='extraBold'>
-        Articles
-      </Heading>
+      <Heading variant={['extraBoldMD', 'extraBoldXL']}>Articles</Heading>
     </Stack>
     <SimpleGrid
       columns={[1, 3, 3]}

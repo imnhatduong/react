@@ -1,6 +1,6 @@
 // Libs
 import React from 'react'
-import { Flex, HStack, SimpleGrid, Stack, Text } from '@chakra-ui/react'
+import { Box, Flex, HStack, SimpleGrid, Stack, Text } from '@chakra-ui/react'
 
 // Components
 import BagIcon from '~/components/Icons/BagIcon'
@@ -21,14 +21,14 @@ const Footer = () => (
     bgColor='black'
     color='white'
     flexWrap='wrap'
-    fontSize={['2xs', 'sm', 'sm']}
     fontWeight='light'
   >
     <Stack
       display='flex'
-      flexDir={['column', 'row', 'row']}
+      flexDir={['column', 'row']}
       // justifyContent='space-between'
       width='full'
+      justifyContent='space-between'
     >
       <Stack>
         <HStack alignItems='end'>
@@ -44,80 +44,50 @@ const Footer = () => (
             fill='white'
           />
         </HStack>
-        <Text
-          style={{ margin: 0 }}
-          pt='25px'
-          fontWeight='light'
-          maxWidth={['full', '313px', '313px']}
-        >
+        <Text pt='25px' size={['14', '16']} maxWidth={['full', '313px', '313px']}>
           We are the best furniture platform. We are already working on thousands of future home
           projects. Trust us, you will surely be satisfied
         </Text>
       </Stack>
       <SimpleGrid
         style={{ margin: 0 }}
-        columns={[2, 4, 4]}
-        spacingX={['10px', '20px', '25px']}
+        columns={[2, 4]}
+        spacingX={['10px', 0]}
         spacingY='20px'
-        pt={['15px', '5px', '5px']}
-        pl={['0px', '30px', '120px']}
+        pt={['15px', '5px']}
+        w={['full', '68%']}
+        justifyItems={['end', 'end']}
       >
-        <Stack>
-          <Text pb={['15px', '30px', '30px']} variant='small' fontWeight='extraBold'>
+        <Stack w='full'>
+          <Text pb={['15px', '30px']} size={['16', '18']} variant='large'>
             Community
           </Text>
-          <List
-            listProps={{
-              fontSize: ['14px', '16px', '16px'],
-              spacing: ['10px', '15px', '15px'],
-              fontWeight: '400',
-            }}
-            items={CommunityLinks}
-          />
+          <List items={CommunityLinks} />
         </Stack>
-        <Stack>
-          <Text pb={['15px', '30px', '30px']} variant='small' fontWeight='extraBold'>
+        <Stack w='full'>
+          <Text pb={['15px', '30px']} size={['16', '18']} variant='large'>
             About Us
           </Text>
-          <List
-            listProps={{
-              fontSize: ['14px', '16px', '16px'],
-              spacing: ['10px', '15px', '15px'],
-              fontWeight: '400',
-            }}
-            items={AboutUsLinks}
-          />
+          <List items={AboutUsLinks} />
         </Stack>
-        <Stack>
-          <Text pb={['15px', '30px', '30px']} variant='small' fontWeight='extraBold'>
+        <Stack w='full'>
+          <Text pb={['15px', '30px']} size={['16', '18']} variant='large'>
             Help & Support
           </Text>
-          <List
-            listProps={{
-              fontSize: ['14px', '16px', '16px'],
-              spacing: ['10px', '15px', '15px'],
-              fontWeight: '400',
-            }}
-            items={HelpAndSupportLinks}
-          />
+          <List items={HelpAndSupportLinks} />
         </Stack>
-        <Stack pl={['0px', '0px', '35px']}>
-          <Text pb={['15px', '30px', '30px']} variant='small' fontWeight='extraBold'>
-            Contact Us
-          </Text>
-          <List
-            listProps={{
-              fontSize: ['14px', '16px', '16px'],
-              spacing: ['10px', '15px', '15px'],
-              fontWeight: '400',
-            }}
-            items={ContactUsLinks}
-          />
-          <HStack style={{ margin: 0 }} pt='15px' spacing='15px'>
-            <FacebookOutlineIcon width='20px' height='20px' viewBox='0 0 20 20' fill='white' />
-            <TwitterOutlineIcon width='20px' height='20px' viewBox='0 0 20 20' fill='white' />
-            <LikedInOutlineIcon width='20px' height='20px' viewBox='0 0 20 20' fill='white' />
-          </HStack>
+        <Stack w='full'>
+          <Box pl={[0, '55px']}>
+            <Text pb={['15px', '30px']} size={['16', '18']} variant='large'>
+              Contact Us
+            </Text>
+            <List items={ContactUsLinks} />
+            <HStack style={{ margin: 0 }} pt='15px' spacing='15px'>
+              <FacebookOutlineIcon width='20px' height='20px' viewBox='0 0 20 20' fill='white' />
+              <TwitterOutlineIcon width='20px' height='20px' viewBox='0 0 20 20' fill='white' />
+              <LikedInOutlineIcon width='20px' height='20px' viewBox='0 0 20 20' fill='white' />
+            </HStack>
+          </Box>
         </Stack>
       </SimpleGrid>
     </Stack>
@@ -136,12 +106,12 @@ const Footer = () => (
         spacingX='10px'
         spacingY='20px'
       >
-        <Text>Term of Service</Text>
-        <Text>Sitemap</Text>
-        <Text>Privacy Policy</Text>
-        <Text>Partners & Affiliates</Text>
+        <Text size={['14', '16']}>Term of Service</Text>
+        <Text size={['14', '16']}>Sitemap</Text>
+        <Text size={['14', '16']}>Privacy Policy</Text>
+        <Text size={['14', '16']}>Partners & Affiliates</Text>
       </SimpleGrid>
-      <Text style={{ margin: 0 }} pt={['30px', 0, 0]} w={['full', 'auto', 'auto']}>
+      <Text size={['14', '16']} pt={['30px', 0, 0]} w={['full', 'auto', 'auto']}>
         2019 © Test - All right reserved
       </Text>
       <SimpleGrid
@@ -150,10 +120,10 @@ const Footer = () => (
         spacingX='35px'
         spacingY='20px'
       >
-        <Text>Term of Service</Text>
-        <Text>Privacy Policy</Text>
-        <Text>Partners & Affiliates</Text>
-        <Text>Sitemap</Text>
+        <Text size={['14', '16']}>Term of Service</Text>
+        <Text size={['14', '16']}>Privacy Policy</Text>
+        <Text size={['14', '16']}>Partners & Affiliates</Text>
+        <Text size={['14', '16']}>Sitemap</Text>
       </SimpleGrid>
     </Stack>
   </Flex>

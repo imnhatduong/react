@@ -1,10 +1,9 @@
-import { Box, Flex, Heading, SkeletonCircle, SkeletonText, Stack, useToast } from '@chakra-ui/react'
+import { Box, Flex, Heading, SkeletonCircle, SkeletonText, Stack } from '@chakra-ui/react'
 import { GetStaticPaths, GetStaticProps } from 'next'
 import { StaticImageData } from 'next/legacy/image'
 import React from 'react'
 import ArticleCardDetail from '~/components/Article/ArticleCardDetail'
 import { ARTICLES } from '~/data/article'
-
 
 type TArticle = {
   id: number
@@ -16,22 +15,9 @@ type TArticle = {
 
 type Props = {
   item?: TArticle
-  errors?: string
 }
 
-const ArticleDetail = ({ item, errors }: Props) => {
-  const toast = useToast()
-
-  if (errors) {
-    return toast({
-      title: 'Not found article',
-      description: errors,
-      status: 'error',
-      duration: 9000,
-      isClosable: true,
-    })
-  }
-
+const ArticleDetail = ({ item }: Props) => {
   if (!item) {
     return (
       <Box w='full' padding='6' boxShadow='lg' bg='white'>
@@ -49,9 +35,7 @@ const ArticleDetail = ({ item, errors }: Props) => {
         alignItems='center'
         pb={['30px', '50px', '50px']}
       >
-        <Heading as='h3' variant='large' fontWeight='extraBold'>
-          Article
-        </Heading>
+        <Heading variant={['extraBoldMD', 'extraBoldXL']}>Article</Heading>
       </Stack>
 
       <ArticleCardDetail item={item} />
@@ -74,13 +58,9 @@ export const getStaticPaths: GetStaticPaths = async () => {
 
 // This function gets called at build time on server-side.
 export const getStaticProps: GetStaticProps = async ({ params }) => {
-  try {
-    const id = params?.id
-    const item = ARTICLES.find((article) => article.id === Number(id))
-    // By returning { props: item }, the StaticPropsDetail component
-    // will receive `item` as a prop at build time
-    return { props: { item } }
-  } catch (err: any) {
-    return { props: { errors: err.message } }
-  }
+  const id = params?.id
+  const item = ARTICLES.find((article) => article.id === Number(id))
+  // By returning { props: item }, the StaticPropsDetail component
+  // will receive `item` as a prop at build time
+  return { props: { item } }
 }

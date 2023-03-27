@@ -35,16 +35,7 @@ const Navigation = memo(({ toggleMenu }: IProps) => (
             width: '100%',
           }}
         >
-          <Button
-            color='black'
-            borderRadius='10px'
-            width='full'
-            variant='solid'
-            colorScheme='white'
-            height={['52px', '60px', '60px']}
-            fontSize={['sm', 'md', 'md']}
-            padding='0'
-          >
+          <Button variant='ghost' size={['sm', 'md']}>
             Sign Up
           </Button>
         </NextLink>
@@ -55,16 +46,7 @@ const Navigation = memo(({ toggleMenu }: IProps) => (
             width: '100%',
           }}
         >
-          <Button
-            color='black'
-            borderRadius='10px'
-            width='full'
-            minWidth='123px'
-            variant='solid'
-            colorScheme='blackAlpha'
-            height={['52px', '60px', '60px']}
-            fontSize={['sm', 'md', 'md']}
-          >
+          <Button width='123px' size={['sm', 'md']}>
             Login
           </Button>
         </NextLink>

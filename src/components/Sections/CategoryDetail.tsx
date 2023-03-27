@@ -16,9 +16,7 @@ const CategoryDetail = () => (
       alignItems='center'
       mb={['20px', '50px', '50px']}
     >
-      <Heading as='h3' variant='large' fontWeight='extraBold'>
-        Category
-      </Heading>
+      <Heading variant={['extraBoldMD', 'extraBoldXL']}>Category</Heading>
     </Stack>
     <SimpleGrid w='full' columns={[2, 3, 3]} spacingY={['20px', '50px', '50px']} spacingX='20px'>
       {Object.values(CATEGORIES).map((category) =>

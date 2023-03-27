@@ -53,7 +53,11 @@ const Article = () => (
           />
         </Box>
       </Stack>
-      <HStack w={['full', '50%', '50%']} height={['50%', '100%', '100%']} alignItems='flex-end'>
+      <HStack
+        w={['full', '50%', '50%']}
+        height={['50%', '100%', '100%']}
+        alignItems={['flex-end', 'center']}
+      >
         <Slider
           slides={SlideData}
           timerChange={3000}

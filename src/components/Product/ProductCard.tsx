@@ -11,6 +11,7 @@ import {
   Text,
 } from '@chakra-ui/react'
 import { StaticImageData } from 'next/legacy/image'
+import NextLink from 'next/link'
 
 // Components
 import HeartIcon from '~/components/Icons/HeartIcon'
@@ -22,17 +23,17 @@ type TProduct = {
   name: string
   images: {
     image: StaticImageData
-    imageTop?: StaticImageData
-    imageLeft?: StaticImageData
-    imageBottom?: StaticImageData
-    imageRight?: StaticImageData
+    listImage?: StaticImageData[]
   }
   imageAlt: string
   description: string
-  details: string[]
+  details: {
+    id: number
+    content: string
+  }[]
   color: string
   price: number
-  salePercent: number
+  discount: number
   sellCount: number
   rating: number
 }
@@ -40,16 +41,17 @@ type TProduct = {
 interface IProps {
   item: TProduct
   variant?: 'small' | 'medium' | 'large'
+  height?: string | string[]
 }
 
 const RATING = 5
 
-const ProductCard = ({ item, variant }: IProps) => {
+const ProductCard = ({ item, variant = 'large', height = ['150', '300', '300'] }: IProps) => {
   // valid sales percent
-  const validSalesPercent = item.salePercent > 0 && item.salePercent <= 100
+  const validDiscount = item.discount > 0 && item.discount <= 100
 
   // calculator price
-  const salePrice = item.price - (item.price * item.salePercent) / 100
+  const salePrice = item.price - (item.price * item.discount) / 100
 
   return (
     <ChakraCard boxShadow='none'>
@@ -78,18 +80,15 @@ const ProductCard = ({ item, variant }: IProps) => {
             />
           </IconButton>
         </Box>
-        <Image
-          alt={item.imageAlt}
-          src={item.images.image}
-          height={['150', '300', '300']}
-          variant='radius'
-        />
+        <NextLink href={`product/${item.id}`} passHref>
+          <Image alt={item.imageAlt} src={item.images.image} height={height} variant='radius' />
+        </NextLink>
       </CardHeader>
       <CardBody p={['10px 0 5px 0', '15px 0 10px 0', '15px 0 10px 0']}>
         <Box>
-          <Heading as='h4' fontSize={['sm', '2lg', '2lg']} fontWeight='bold'>
-            {item.name}
-          </Heading>
+          <NextLink href={`product/${item.id}`} passHref>
+            <Heading variant={['sm', `${variant}`]}>{item.name}</Heading>
+          </NextLink>
           <Box display='flex' pt={['5px', '10px', '10px']} alignItems='center'>
             {Array(RATING)
               .fill('')
@@ -105,21 +104,36 @@ const ProductCard = ({ item, variant }: IProps) => {
                   />
                 </Fragment>
               ))}
-            <Text ml='2' color='gray.600' textStyle='small' fontWeight='light'>
+            <Text ml='2' size={['14', `${variant === 'medium' ? 14 : 16}`]} variant='grayScheme'>
               ({item.sellCount} Sell)
             </Text>
           </Box>
-          <Flex flexDir='row' alignItems='center' textStyle={variant || 'large'} w='full'>
-            <Text fontWeight='extraBold' mr='10px' noOfLines={1}>
+          <Flex flexDir='row' alignItems='center' w='full' gap={['5px', '10px']}>
+            <Text
+              mr='10px'
+              noOfLines={1}
+              size={[`${variant === 'medium' ? 16 : 18}`, `${variant === 'medium' ? 22 : 25}`]}
+              variant='large'
+            >
               ${salePrice}
             </Text>
-            {validSalesPercent && (
+            {validDiscount && (
               <>
-                <Text as='del' mr='3px' noOfLines={1}>
+                <Text
+                  as='del'
+                  mr='3px'
+                  noOfLines={1}
+                  size={[`${variant === 'medium' ? 16 : 18}`, `${variant === 'medium' ? 15 : 25}`]}
+                  variant='grayScheme'
+                >
                   ${item.price}
                 </Text>
-                <Text color='red' noOfLines={1}>
-                  -{item.salePercent}%
+                <Text
+                  variant='redScheme'
+                  noOfLines={1}
+                  size={[`${variant === 'medium' ? 16 : 18}`, `${variant === 'medium' ? 15 : 25}`]}
+                >
+                  -{item.discount}%
                 </Text>
               </>
             )}

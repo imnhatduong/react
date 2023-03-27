@@ -13,16 +13,16 @@ import BubblesIcon from '~/components/Icons/BubblesIcon'
 const Hero = () => (
   <Flex
     w='full'
-    height={['629px', '780px', '780px']}
-    flexDir={['column', 'row', 'row']}
+    height={['629px', '780px']}
+    flexDir={['column', 'row']}
     position='relative'
     mb='25px'
   >
     <Stack
       w='full'
       position='absolute'
-      height={['250px', '650px', '650px']}
-      width={['full', '50%', '50%']}
+      height={['250px', '650px']}
+      width={['full', '50%']}
       zIndex='3'
     >
       <Image
@@ -58,50 +58,37 @@ const Hero = () => (
     <Stack
       w='full'
       position='absolute'
-      height={['379px', '738px', '738px']}
-      width={['full', '978px', '978px']}
+      height={['379px', '738px']}
+      width={['full', '978px']}
       flexDir='column'
       p='20px'
-      mt={['250px', '0', '0']}
-      ml={['0', '462px', '462px']}
-      pl={['20px', '340px', '340px']}
-      pr={['20px', '100px', '100px']}
-      pt={['20px', '130px', '130px']}
+      mt={['250px', '0']}
+      ml={['0', '462px']}
+      pl={['20px', '340px']}
+      pr={['20px', '100px']}
+      pt={['20px', '130px']}
       bgColor='blue.50'
       zIndex='1'
     />
     <Stack
       w='full'
       position='absolute'
-      height={['379px', '738px', '738px']}
-      width={['full', '978px', '978px']}
+      height={['379px', '738px']}
+      width={['full', '978px']}
       flexDir='column'
       p='20px'
-      mt={['250px', '0', '0']}
-      ml={['0', '462px', '462px']}
-      pl={['20px', '340px', '340px']}
-      pr={['20px', '100px', '100px']}
-      pt={['20px', '130px', '130px']}
+      mt={['250px', '0']}
+      ml={['0', '462px']}
+      pl={['20px', '340px']}
+      pr={['20px', '100px']}
+      pt={['20px', '130px']}
       bgColor='transparent'
       zIndex='3'
     >
-      <Heading
-        fontSize={['lg', '2xl', '2xl']}
-        lineHeight={['30px', '68px', '68px']}
-        fontWeight='extraBold'
-        w='full'
-      >
+      <Heading lineHeight={['30px', '68px']} w='full' variant={['extraBoldMD', 'extraBold2XL']}>
         Crafting Better Experience For Your Family
       </Heading>
-      <Text
-        style={{
-          margin: '0',
-        }}
-        pt={['15px', '25px', '25px']}
-        pb={['5px', '20px', '20px']}
-        fontSize={['sm', 'md', 'md']}
-        fontWeight='light'
-      >
+      <Text size={['16', '20']} pt={['15px', '25px']} pb={['5px', '20px']}>
         We are the best furniture platform. We are already working on thousands of future home
         projects. Trust us, you will surely be satisfied
       </Text>
@@ -110,10 +97,8 @@ const Hero = () => (
           margin: '0',
         }}
         w='full'
-        flexDir={['column', 'row', 'row']}
-        maxW={['full', '454px', '454px']}
-        fontSize='sm'
-        fontWeight='regular'
+        flexDir={['column', 'row']}
+        maxW={['full', '454px']}
         py='20px'
       >
         <NextLink
@@ -126,14 +111,9 @@ const Hero = () => (
         >
           <Button
             color='white'
-            borderRadius='10px'
-            width='full'
-            maxW={['full', '193px', '193px']}
-            variant='outline'
+            maxW={['full', '193px']}
             bgColor='black'
-            height={['52px', '60px', '60px']}
-            fontSize={['sm', 'md', 'md']}
-            padding='0'
+            size={['sm', 'md']}
             mb='15px'
           >
             Go Shopping
@@ -147,17 +127,7 @@ const Hero = () => (
             margin: '0',
           }}
         >
-          <Button
-            color='black'
-            borderRadius='10px'
-            width='full'
-            minW={['full', '241px', '241px']}
-            variant='outline'
-            colorScheme='white'
-            height={['52px', '60px', '60px']}
-            fontSize={['sm', 'md', 'md']}
-            padding='0'
-          >
+          <Button color='black' minW={['full', '241px']} variant='outline' size={['sm', 'md']}>
             Interior Designer
           </Button>
         </NextLink>

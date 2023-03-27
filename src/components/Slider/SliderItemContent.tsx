@@ -27,15 +27,15 @@ const SliderItemContent: FunctionComponent<IProps> = memo(
   ({ slide, height = '150px', sxContent, pathLink, nameLink }: IProps) => (
     <Box boxSize='full' flex='none'>
       <Box w='full' position='relative' height={height} sx={sxContent}>
-        <Heading fontSize={['2md', 'xl', 'xl']} fontWeight='extraBold'>
+        <Heading variant={['extraBoldMD', 'extraBoldXL']} color='white'>
           {slide.content.title}
         </Heading>
         <Text
-          pt={['15px', '30px', '30px']}
+          pt={['15px', '30px']}
+          pb='25px'
           noOfLines={5}
-          lineHeight={['25px', '32px', '32px']}
-          variant='medium'
-          fontWeight='light'
+          lineHeight={['25px', '32px']}
+          size={['16', '20']}
         >
           {slide.content.description}
         </Text>
@@ -44,21 +44,20 @@ const SliderItemContent: FunctionComponent<IProps> = memo(
             <Button
               rightIcon={
                 <ArrowForwardIcon
-                  width={['18px', '20px', '20px']}
-                  height={['18px', '20px', '20px']}
+                  width={['18px', '20px']}
+                  height={['18px', '20px']}
                   viewBox='0 0 14 10'
                   fill='white'
                   ml='10px'
                 />
               }
-              p={0}
-              pt='25px'
-              colorScheme='white'
               variant='ghost'
-              fontSize={['sm', 'md', 'md']}
-              fontWeight='regular'
+              size={['sm', 'md']}
+              fontWeight='SemiBold'
             >
-              {nameLink || 'Read More'}
+              <Text size={['16', '20']} fontWeight='SemiBold'>
+                {nameLink || 'Read More'}
+              </Text>
             </Button>
           </NextLink>
         )}

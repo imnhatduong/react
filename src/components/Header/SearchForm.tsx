@@ -18,28 +18,24 @@ interface IProps {
 }
 
 const SearchForm = memo(({ onHandleSearchForm, displayScreen }: IProps) => (
-  <Stack width='full' px={['0', '50px', '50px']} display={displayScreen} style={{ marginTop: 0 }}>
+  <Stack width='full' px={['0', '50px']} display={displayScreen} style={{ marginTop: 0 }}>
     <form style={{ marginTop: 0 }} onSubmit={onHandleSearchForm}>
       <FormControl>
         <InputGroup>
           <Input
-            variant='outline'
+            variant='outlineGhost'
             type='text'
-            borderRadius='10px'
-            borderColor='black'
             placeholder='Search here'
-            fontSize={['sm', 'md', 'md']}
-            height={['46px', '60px', '60px']}
-            pl={['15px', '25px', '25px']}
+            size={['xs', '2md']}
+            px={['15px !important', '25px !important']}
           />
-          <InputRightElement
-            height={['46px', '60px', '60px']}
-            paddingRight={['15px', '25px', '25px']}
-          >
+          <InputRightElement height='100%' w='max-content'>
             <IconButton
+              w='max-content'
               variant='ghost'
               colorScheme='teal'
               aria-label='Search'
+              pr={['15px', '25px']}
               icon={<SearchIcon width='18px' height='18px' viewBox='0 0 18 18' fill='black' />}
               type='submit'
             />
