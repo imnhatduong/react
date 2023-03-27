@@ -27,7 +27,7 @@ const CARD = [
     details: ['High Quality Leathers', 'High Quality Paints', 'High Quality Woods', 'Cheaps Price'],
     color: 'green',
     price: 120,
-    salePercent: 0,
+    discount: 0,
     sellCount: 400,
     rating: 5,
   },
@@ -46,7 +46,7 @@ const CARD = [
     details: ['High Quality Leather', 'High Quality Paint', 'High Quality Wood', 'Cheap Price'],
     color: 'yellow',
     price: 699,
-    salePercent: 41,
+    discount: 41,
     sellCount: 400,
     rating: 5,
   },
@@ -65,7 +65,7 @@ const CARD = [
     details: ['High Quality Leather', 'High Quality Paint', 'High Quality Wood', 'Cheap Price'],
     color: 'grey',
     price: 820,
-    salePercent: 3,
+    discount: 3,
     sellCount: 400,
     rating: 5,
   },
@@ -79,11 +79,9 @@ const BestSellingProduct = () => (
       alignItems='center'
       mb={['20px', '50px', '50px']}
     >
-      <Heading as='h3' variant='large' fontWeight='extraBold'>
-        Best Seller
-      </Heading>
+      <Heading variant={['extraBoldMD', 'extraBoldXL']}>Best Seller</Heading>
       <NextLink href='/' passHref>
-        <Text fontSize={['2xs', 'md', 'md']} fontWeight='regular'>
+        <Text size={['14', '20']} fontWeight='SemiBold'>
           See All
         </Text>
       </NextLink>

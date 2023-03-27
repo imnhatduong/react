@@ -57,9 +57,7 @@ const Gallery = ({ allArticles }: IProps) => (
       alignItems='center'
       pb={['25px', '50px', '50px']}
     >
-      <Heading as='h3' variant='large' fontWeight='extraBold'>
-        Interior Designer
-      </Heading>
+      <Heading variant={['extraBoldMD', 'extraBoldXL']}>Interior Designer</Heading>
     </Stack>
     <Grid
       h='100vh'

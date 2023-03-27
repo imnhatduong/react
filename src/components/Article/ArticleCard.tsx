@@ -33,41 +33,34 @@ interface IProps {
 const ArticleCard = ({ item, pathLink, nameLink }: IProps) => (
   <ChakraCard boxShadow='none'>
     <CardHeader p={0} flexDir='row'>
-      <Image
-        alt={item.imageAlt}
-        src={item.image}
-        variant='radius'
-        height={['150px', '250px', '250px']}
-      />
+      <Image alt={item.imageAlt} src={item.image} variant='radius' height={['150px', '250px']} />
     </CardHeader>
-    <CardBody p='15px 0 5px 0'>
+    <CardBody p={0} pt='15px'>
       <VStack style={{ margin: 0 }} w='full' alignItems='flex-start'>
-        <Heading as='h4' fontSize={['2sm', 'lg', 'lg']} fontWeight='bold'>
-          {item.title}
-        </Heading>
-        <Text variant='small' fontWeight='light' noOfLines={2} color='gray.500'>
+        <Heading variant={['boldSM', 'boldMD']}>{item.title}</Heading>
+        <Text size={['16', '18']} noOfLines={2} variant='grayScheme' pt={['10px', '15px']}>
           {item.description}
         </Text>
         {pathLink && (
-          <NextLink href={pathLink} passHref>
+          <NextLink href={pathLink} passHref style={{ margin: 0 }}>
             <Button
               rightIcon={
                 <ArrowForwardIcon
-                  width={['16px', '20px', '20px']}
-                  height={['16px', '20px', '20px']}
+                  width={['16px', '20px']}
+                  height={['16px', '20px']}
                   viewBox='0 0 14 10'
                   fill='black'
                   ml='10px'
                 />
               }
-              p={0}
-              pt='15px'
-              colorScheme='white'
               variant='ghost'
-              fontSize={['sm', 'md', 'md']}
-              fontWeight='regular'
+              color='black'
+              mt='15px'
+              size={['sm', 'md']}
             >
-              {nameLink || 'Read More'}
+              <Text size={['16', '18']} variant='small'>
+                {nameLink || 'Read More'}
+              </Text>
             </Button>
           </NextLink>
         )}

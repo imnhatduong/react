@@ -17,11 +17,9 @@ const Product = () => (
       alignItems='center'
       mb={['20px', '50px', '50px']}
     >
-      <Heading as='h3' variant='large' fontWeight='extraBold'>
-        Product
-      </Heading>
+      <Heading variant={['extraBoldMD', 'extraBoldXL']}>Product</Heading>
       <NextLink href='/' passHref>
-        <Text fontSize={['2xs', 'md', 'md']} fontWeight='regular'>
+        <Text size={['14', '20']} fontWeight='SemiBold'>
           See All
         </Text>
       </NextLink>

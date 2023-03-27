@@ -41,5 +41,5 @@
     "**/*.jsx",
     "**/*.ts",
     "**/*.tsx"
-  ]
+, "src/components/Product/ProductDetail"  ]
 }

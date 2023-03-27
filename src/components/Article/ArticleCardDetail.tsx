@@ -24,20 +24,13 @@ const ArticleCardDetail = ({ item }: IProps) => (
       variant='radius'
     />
     <Heading
-      as='h4'
-      fontSize={['2sm', 'xl', 'xl']}
-      fontWeight='bold'
+      variant={['boldSM', 'boldXL']}
       py={['10px', '30px', '30px']}
       pt={['10px', '50px', '50px']}
     >
       {item.title}
     </Heading>
-    <Text
-      variant='medium'
-      fontWeight='light'
-      color='gray.500'
-      lineHeight={['25px', '32px', '32px']}
-    >
+    <Text size={['16', '20']} variant='grayScheme' lineHeight={['25px', '32px', '32px']}>
       {item.description}
     </Text>
   </Flex>

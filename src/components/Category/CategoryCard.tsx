@@ -2,7 +2,7 @@
 import React, { memo } from 'react'
 import { StaticImageData } from 'next/legacy/image'
 import NextLink from 'next/link'
-import { Text } from '@chakra-ui/react'
+import { Heading } from '@chakra-ui/react'
 
 // Components
 import CategoryCardContainer from '~/components/Category/ContainerCategoryCard'
@@ -17,7 +17,7 @@ interface IProps {
 const CategoryCard = memo(({ srcImage, imageAlt, name, pathLink }: IProps) => (
   <CategoryCardContainer
     sxContainer={{ w: 'full' }}
-    sxWrapperImage={{ w: 'full', height: ['200', '500', '500'] }}
+    sxWrapperImage={{ w: 'full', height: ['200', '500'] }}
     srcImage={srcImage}
     imageAlt={imageAlt}
     sxWrapperChildren={{
@@ -28,9 +28,9 @@ const CategoryCard = memo(({ srcImage, imageAlt, name, pathLink }: IProps) => (
     }}
   >
     <NextLink href={pathLink} passHref>
-      <Text fontSize={['md', 'xl', 'xl']} fontWeight='extraBold'>
+      <Heading size={['sm', 'xl']} color='white'>
         {name}
-      </Text>
+      </Heading>
     </NextLink>
   </CategoryCardContainer>
 ))

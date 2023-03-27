@@ -2,7 +2,7 @@
 import React, { memo } from 'react'
 import { StaticImageData } from 'next/legacy/image'
 import NextLink from 'next/link'
-import { Button, Text } from '@chakra-ui/react'
+import { Button, Heading } from '@chakra-ui/react'
 
 // Components
 import ContainerCategoryCard from '~/components/Category/ContainerCategoryCard'
@@ -37,17 +37,13 @@ const CategoryCardDetail = memo(({ srcImage, imageAlt, name, pathLink }: IProps)
     }}
   >
     <NextLink href={pathLink} passHref>
-      <Text fontSize={['2sm', 'xl', 'xl']} fontWeight='extraBold' pb={['10px', '30px', '30px']}>
+      <Heading variant={['extraBoldSM', 'extraBoldXL']} color='white' pb={['10px', '30px']}>
         {name}
-      </Text>
+      </Heading>
       <Button
         rightIcon={<ArrowForwardIcon width='14px' height='10px' viewBox='0 0 14 10' fill='white' />}
-        p={0}
-        height='min-content'
-        colorScheme='white'
         variant='ghost'
-        fontSize={['xs', 'md', 'md']}
-        fontWeight='regular'
+        size={['xs', 'md']}
       >
         Shop Now
       </Button>

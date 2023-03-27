@@ -8,6 +8,7 @@ import ChakraTheme from '~/styles/chakra-theme'
 import { APP_NAME } from '~/config'
 import dynamic from 'next/dynamic'
 import Loading from '~/components/Common/Loading'
+import '~/styles/styles.css'
 
 const Layout = dynamic(() => import('~/Layouts'), {
   loading: () => <Loading />,

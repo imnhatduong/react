@@ -33,15 +33,7 @@ const UserLinks = () => (
         width: '100%',
       }}
     >
-      <Button
-        color='black'
-        borderRadius='10px'
-        width='full'
-        variant='solid'
-        bgColor='blue.50'
-        height={['52px', '66px', '66px']}
-        fontSize={['sm', 'md', 'md']}
-      >
+      <Button color='black' width='full' bgColor='blue.50' size={['sm', 'lg']}>
         Login
       </Button>
     </NextLink>
