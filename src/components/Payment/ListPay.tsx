@@ -19,7 +19,7 @@ interface IProps {
 const ListPay = memo(({ items, getRadioProps }: IProps) => (
   <VStack style={{ margin: 0 }} w='full' alignItems='flex-start'>
     {items.map((item) => (
-      <HStack key={item.id}>
+      <HStack key={item.id} gap='10px'>
         <ItemRadioBox {...getRadioProps({ value: item.value })} />
         <Image
           src={item.image}
@@ -27,7 +27,7 @@ const ListPay = memo(({ items, getRadioProps }: IProps) => (
           width='100'
           height='50'
           layout='fixed'
-          objectFit='none'
+          objectFit='contain'
           priority
         />
       </HStack>
