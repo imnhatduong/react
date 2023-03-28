@@ -60,6 +60,9 @@ export default extendTheme({
         25: {
           fontSize: '25px',
         },
+        30: {
+          fontSize: '30px',
+        },
         40: {
           fontSize: '40px',
         },

@@ -20,6 +20,7 @@
         "node": true
     },
     "rules": {
+        "sonarjs/no-duplicate-string":["error", 5],
         "import/no-extraneous-dependencies": ["off"],
         "react/require-default-props": "off",
         "import/prefer-default-export": "off",
