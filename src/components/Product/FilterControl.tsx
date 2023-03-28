@@ -7,7 +7,7 @@ interface IProps {
 
 const FilterControl = memo(({ onHandleOpenFilter }: IProps) => (
   <Stack flexDir='row' justifyContent='space-between' alignItems='center' mb={['20px', '50px']}>
-    <Heading variant='extraBoldMD'>Product</Heading>
+    <Heading variant={['extraBoldMD', 'extraBoldXL']}>Product</Heading>
     <Button
       display={['flex', 'flex', 'none', 'none']}
       color='black'

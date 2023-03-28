@@ -1,4 +1,4 @@
-import { Box, Flex, Heading, SkeletonCircle, SkeletonText, VStack } from '@chakra-ui/react'
+import { Box, Flex, Heading, SkeletonCircle, SkeletonText, Stack, VStack } from '@chakra-ui/react'
 import { GetStaticPaths, GetStaticProps } from 'next'
 import { StaticImageData } from 'next/legacy/image'
 import React, { useCallback, useState } from 'react'
@@ -56,6 +56,14 @@ const ProductDetail = ({ item }: Props) => {
 
   return (
     <Flex w='full' flexDir='column' p={[0, '50px 100px', '50px 100px']}>
+      <Stack
+        flexDir='row'
+        justifyContent='flex-start'
+        alignItems='center'
+        pb={['30px', '50px', '50px']}
+      >
+        <Heading variant={['extraBoldMD', 'extraBoldXL']}>Product Detail</Heading>
+      </Stack>
       <Flex w='full' flexDir={['column', 'row', 'row']}>
         <ProductImage
           altImage={item.imageAlt}
@@ -78,13 +86,17 @@ const ProductDetail = ({ item }: Props) => {
             rating={item.rating}
           />
 
-          <SelectOptionContent color={item.color} />
+          <Box style={{ margin: 0 }} w='full' pt='15px'>
+            <SelectOptionContent color={item.color} />
+          </Box>
 
-          <ProductQuantity
-            quantity={quantity}
-            onHandleSubQuantity={handleSubQuantity}
-            onHandleSumQuantity={handleSumQuantity}
-          />
+          <Box style={{ margin: 0 }} w='full' pt={['15px', '25px']}>
+            <ProductQuantity
+              quantity={quantity}
+              onHandleSubQuantity={handleSubQuantity}
+              onHandleSumQuantity={handleSumQuantity}
+            />
+          </Box>
         </VStack>
       </Flex>
       <Flex

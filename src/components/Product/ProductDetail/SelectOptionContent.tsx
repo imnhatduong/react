@@ -4,11 +4,17 @@ import { colorOptions } from '~/data/options'
 
 interface IProps {
   color: string
+  disableLabel?: boolean
 }
 
-const SelectOptionContent = memo(({ color }: IProps) => (
-  <VStack w='full' alignItems='flex-start' style={{ margin: 0 }} pt='15px'>
-    <Text size={['16', '25']} variant='small' pb='15px'>
+const SelectOptionContent = memo(({ color, disableLabel = false }: IProps) => (
+  <VStack w='full' alignItems='flex-start' style={{ margin: 0 }}>
+    <Text
+      display={`${disableLabel ? 'none' : 'flex'}`}
+      size={['16', '25']}
+      variant='small'
+      pb={['10px', '15px']}
+    >
       Color
     </Text>
     <Box style={{ margin: 0 }} w='full'>
