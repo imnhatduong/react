@@ -2,7 +2,7 @@
 import React, { memo } from 'react'
 import { HStack, VStack } from '@chakra-ui/react'
 import Image, { StaticImageData } from 'next/legacy/image'
-import ItemRadioBox from './ItemRadioBox'
+import ItemRadioBox from '../Common/ItemRadioBox'
 
 type TListPay = {
   id: number
