@@ -1,4 +1,5 @@
 import { FormControl, FormLabel, Stack } from '@chakra-ui/react'
+import { useRouter } from 'next/router'
 import React from 'react'
 import { CATEGORIES } from '~/data/category'
 import { colorOptions } from '~/data/options'
@@ -22,7 +23,7 @@ const convertCategoryOption = (obj: Object): TOption[] =>
   Object.entries(obj).map(([item, itemValue], itemIndex) => ({
     id: itemIndex + 1,
     label: item,
-    value: item === 'ALL' ? 'All' : itemValue.NAME,
+    value: itemValue.NAME,
   }))
 
 const categoryOptions = Object.entries(CATEGORIES).map(([key], index) => {
@@ -45,17 +46,57 @@ export const priceOptions = [
   { id: 2, value: 2, label: 'Minimum Price' },
 ]
 
-const FilterProduct = () => (
-  <Stack style={{ margin: 0 }} w='full'>
-    <FormControl w='full'>
-      <FormLabel style={{ margin: 0 }}>Filter</FormLabel>
+export type QueryType = {
+  isReady: boolean
+  pathname: string
+  query: {
+    [queryName: string]: string | undefined
+  }
+}
 
-      <Dropdown name='Color' items={colorOptions} type='checkBox' />
-      <Dropdown name='Rating' items={ratingOptions} type='checkBox' />
-      <Dropdown name='Price' items={priceOptions} type='input' />
-      <Dropdown name='Category' nestedItems={categoryOptions} type='button' />
-    </FormControl>
-  </Stack>
-)
+const FilterProduct = (): JSX.Element => {
+  const {
+    isReady,
+    pathname,
+    query: { search, category },
+  } = useRouter() as QueryType
+
+  return (
+    <Stack style={{ margin: 0 }} w='full'>
+      <FormControl w='full'>
+        <FormLabel style={{ margin: 0 }}>Filter</FormLabel>
+
+        <Dropdown
+          name='Color'
+          items={colorOptions}
+          type='checkBox'
+          search={search}
+          selectedCategory={category}
+        />
+        <Dropdown
+          name='Rating'
+          items={ratingOptions}
+          type='checkBox'
+          search={search}
+          selectedCategory={category}
+        />
+        <Dropdown
+          name='Price'
+          items={priceOptions}
+          type='input'
+          search={search}
+          selectedCategory={category}
+        />
+        <Dropdown
+          name='Category'
+          nestedItems={categoryOptions}
+          type='button'
+          search={search}
+          selectedCategory={category}
+        />
+      </FormControl>
+    </Stack>
+  )
+}
 
 export default FilterProduct

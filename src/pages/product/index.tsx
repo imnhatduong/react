@@ -1,35 +1,36 @@
+// Libs
 import { Flex, Grid, GridItem } from '@chakra-ui/react'
-import { GetStaticProps } from 'next'
-import { StaticImageData } from 'next/legacy/image'
+import { InferGetStaticPropsType } from 'next'
 import React, { useCallback, useState } from 'react'
+
+// Components
 import FilterControl from '~/components/Product/FilterControl'
 import FilterProduct from '~/components/Product/FilterProduct'
 import ListProducts from '~/components/Product/ListProducts'
-import { PRODUCTS } from '~/data/products'
 
-interface IProps {
-  allProducts: {
-    id: number
-    name: string
-    images: {
-      image: StaticImageData
-      listImage?: StaticImageData[]
-    }
-    imageAlt: string
-    description: string
-    details: {
-      id: number
-      content: string
-    }[]
-    color: string
-    price: number
-    discount: number
-    sellCount: number
-    rating: number
-  }[]
+// Api
+import { getAllProducts } from '~/api/products'
+
+// Types
+import { TProducts } from '~/types/product'
+
+type StaticProps = {
+  props: {
+    products: TProducts
+  }
 }
 
-const ProductPage = ({ allProducts }: IProps) => {
+export const getStaticProps = async (): Promise<StaticProps> => {
+  const products = await getAllProducts()
+
+  return {
+    props: {
+      products,
+    },
+  }
+}
+
+const ProductPage = ({ products }: InferGetStaticPropsType<typeof getStaticProps>): JSX.Element => {
   const [openFilter, setOpenFilter] = useState(false)
 
   const handleOpenFilter = useCallback(() => {
@@ -37,14 +38,19 @@ const ProductPage = ({ allProducts }: IProps) => {
   }, [openFilter])
 
   return (
-    <Flex w='full' flexDir='column' p={['30px 20px', '50px 100px']}>
+    <Flex
+      w='full'
+      flexDir='column'
+      p={['30px 20px', '50px 100px']}
+      position={['relative', 'unset']}
+    >
       <FilterControl onHandleOpenFilter={handleOpenFilter} />
       <Grid
         h='100vh'
         templateRows={['1fr', '2fr']}
         templateColumns={['repeat(4, 1fr)']}
         gap={[0, '20px', '20px']}
-        position={['relative', 'unset', 'unset']}
+        // position={['relative', 'unset']}
       >
         <GridItem
           display={[
@@ -58,14 +64,14 @@ const ProductPage = ({ allProducts }: IProps) => {
           colSpan={[4, 1, 1]}
           pr={[0, '50px', '50px']}
           zIndex='3'
-          position={['absolute', 'unset', 'unset']}
+          position={['absolute', 'unset']}
           w='full'
           height='100vh'
         >
           <FilterProduct />
         </GridItem>
         <GridItem rowSpan={1} colSpan={[4, 3, 3]}>
-          <ListProducts items={allProducts} />
+          <ListProducts products={products} />
         </GridItem>
       </Grid>
     </Flex>
@@ -73,8 +79,3 @@ const ProductPage = ({ allProducts }: IProps) => {
 }
 
 export default ProductPage
-
-export const getStaticProps: GetStaticProps = async () => {
-  const allProducts = PRODUCTS
-  return { props: { allProducts } }
-}

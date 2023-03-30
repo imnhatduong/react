@@ -1,5 +1,5 @@
 // Libs
-import React, { Fragment, useState } from 'react'
+import React, { Fragment, memo, useState } from 'react'
 import {
   Box,
   Card as ChakraCard,
@@ -10,50 +10,32 @@ import {
   IconButton,
   Text,
 } from '@chakra-ui/react'
-import { StaticImageData } from 'next/legacy/image'
 import NextLink from 'next/link'
 
 // Components
 import HeartIcon from '~/components/Icons/HeartIcon'
 import StarIcon from '~/components/Icons/StarIcon'
-import Image from '../Common/Image'
+import Image from '~/components/Common/Image'
 
-type TProduct = {
-  id: number
-  name: string
-  images: {
-    image: StaticImageData
-    listImage?: StaticImageData[]
-  }
-  imageAlt: string
-  description: string
-  details: {
-    id: number
-    content: string
-  }[]
-  color: string
-  price: number
-  discount: number
-  sellCount: number
-  rating: number
-}
+// Types
+import { TProduct } from '~/types/product'
 
 interface IProps {
-  item: TProduct
+  product: TProduct
   variant?: 'small' | 'medium' | 'large'
-  height?: string | string[]
+  sizeImage?: 'small' | 'medium'
 }
 
 const RATING = 5
 
-const ProductCard = ({ item, variant = 'large', height = ['150', '300', '300'] }: IProps) => {
+const ProductCard = memo(({ product, variant = 'large', sizeImage = 'medium' }: IProps) => {
   const [wishList, setWishList] = useState(false)
 
   // valid sales percent
-  const validDiscount = item.discount > 0 && item.discount <= 100
+  const validDiscount = product.discount > 0 && product.discount <= 100
 
   // calculator price
-  const salePrice = item.price - (item.price * item.discount) / 100
+  const salePrice = product.price - (product.price * product.discount) / 100
 
   const handleWishList = () => {
     setWishList(!wishList)
@@ -87,14 +69,19 @@ const ProductCard = ({ item, variant = 'large', height = ['150', '300', '300'] }
             />
           </IconButton>
         </Box>
-        <NextLink href={`product/${item.id}`} passHref>
-          <Image alt={item.imageAlt} src={item.images.image} height={height} variant='radius' />
+        <NextLink href={`product/${product.id}`} passHref>
+          <Image
+            alt={product.imageAlt}
+            src={product.images.image}
+            height={['150', `${sizeImage === 'medium' ? '300' : '259'}`]}
+            variant='radius'
+          />
         </NextLink>
       </CardHeader>
       <CardBody p={['10px 0 5px 0', '15px 0 10px 0', '15px 0 10px 0']}>
         <Box>
-          <NextLink href={`product/${item.id}`} passHref>
-            <Heading variant={['sm', `${variant}`]}>{item.name}</Heading>
+          <NextLink href={`product/${product.id}`} passHref>
+            <Heading variant={['sm', `${variant}`]}>{product.name}</Heading>
           </NextLink>
           <Box display='flex' pt={['5px', '10px', '10px']} alignItems='center'>
             {Array(RATING)
@@ -106,13 +93,13 @@ const ProductCard = ({ item, variant = 'large', height = ['150', '300', '300'] }
                     width={['15px', '18px', '18px']}
                     height={['15px', '18px', '18px']}
                     viewBox='0 0 15 15'
-                    fill={index < item.rating ? '#F9BB1D' : 'gray.300'}
+                    fill={index < product.rating ? '#F9BB1D' : 'gray.300'}
                     style={{ marginRight: '1px' }}
                   />
                 </Fragment>
               ))}
             <Text ml='2' size={['14', `${variant === 'medium' ? 14 : 16}`]} variant='grayScheme'>
-              ({item.sellCount} Sell)
+              ({product.sellCount} Sell)
             </Text>
           </Box>
           <Flex flexDir='row' alignItems='center' w='full' gap={['5px', '10px']}>
@@ -133,14 +120,14 @@ const ProductCard = ({ item, variant = 'large', height = ['150', '300', '300'] }
                   size={[`${variant === 'medium' ? 16 : 18}`, `${variant === 'medium' ? 15 : 25}`]}
                   variant='grayScheme'
                 >
-                  ${item.price}
+                  ${product.price}
                 </Text>
                 <Text
                   variant='redScheme'
                   noOfLines={1}
                   size={[`${variant === 'medium' ? 16 : 18}`, `${variant === 'medium' ? 15 : 25}`]}
                 >
-                  -{item.discount}%
+                  -{product.discount}%
                 </Text>
               </>
             )}
@@ -149,6 +136,8 @@ const ProductCard = ({ item, variant = 'large', height = ['150', '300', '300'] }
       </CardBody>
     </ChakraCard>
   )
-}
+})
+
+ProductCard.displayName = 'ProductCard'
 
 export default ProductCard
