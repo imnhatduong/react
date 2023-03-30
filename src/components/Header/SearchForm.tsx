@@ -16,9 +16,10 @@ import { QueryType } from '~/components/Product/FilterProduct'
 
 interface IProps {
   displayScreen: string | string[]
+  onHandleToggleSearch?: () => void
 }
 
-const SearchForm = memo(({ displayScreen }: IProps): JSX.Element => {
+const SearchForm = memo(({ displayScreen, onHandleToggleSearch }: IProps): JSX.Element => {
   const {
     pathname,
     query: { search, category },
@@ -38,6 +39,10 @@ const SearchForm = memo(({ displayScreen }: IProps): JSX.Element => {
         ...(category && { category }),
       },
     })
+
+    if (onHandleToggleSearch) {
+      onHandleToggleSearch()
+    }
   }
 
   return (
