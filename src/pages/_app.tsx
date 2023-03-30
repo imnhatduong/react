@@ -7,11 +7,11 @@ import { ChakraProvider } from '@chakra-ui/react'
 import ChakraTheme from '~/styles/chakra-theme'
 import { APP_NAME } from '~/config'
 import dynamic from 'next/dynamic'
-import Loading from '~/components/Common/Loading'
+import Loader from '~/components/Common/Loader'
 import '~/styles/styles.css'
 
 const Layout = dynamic(() => import('~/Layouts'), {
-  loading: () => <Loading />,
+  loading: () => <Loader />,
 })
 
 const App = ({ Component, pageProps, ...appProps }: AppProps) => {

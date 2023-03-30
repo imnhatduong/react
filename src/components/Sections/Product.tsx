@@ -22,7 +22,7 @@ const Product = () => (
     <SimpleGrid columns={[2, 4, 4]} spacingY={['20px', '50px']} spacingX='20px'>
       {PRODUCTS.map((item) => (
         <Fragment key={item.id}>
-          <ProductCard item={item} variant='medium' />
+          <ProductCard product={item} variant='medium' />
         </Fragment>
       ))}
     </SimpleGrid>

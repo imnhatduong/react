@@ -64,10 +64,7 @@ export const Header = () => {
           </Stack>
 
           {/** Search form of large screen */}
-          <SearchForm
-            onHandleSearchForm={handleSearch}
-            displayScreen={['none', 'none', 'flex', 'flex']}
-          />
+          <SearchForm displayScreen={['none', 'none', 'flex', 'flex']} />
 
           {/** Search form of small screen */}
           <Stack
@@ -80,10 +77,7 @@ export const Header = () => {
               'none',
             ]}
           >
-            <SearchForm
-              onHandleSearchForm={handleSearchInMobileScreen}
-              displayScreen={toggleSearchForm ? 'flex' : 'none'}
-            />
+            <SearchForm displayScreen={toggleSearchForm ? 'flex' : 'none'} />
           </Stack>
 
           {/** For mobile screen */}

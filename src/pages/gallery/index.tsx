@@ -8,7 +8,7 @@ import { GetStaticProps } from 'next'
 import { StaticImageData } from 'next/legacy/image'
 
 interface IProps {
-  allArticles: {
+  articles: {
     id: number
     title: string
     image: StaticImageData
@@ -49,7 +49,7 @@ const switcherGridItemProps = (index: number): GridItemProps => {
   }
 }
 
-const GalleryPage = ({ allArticles }: IProps) => (
+const GalleryPage = ({ articles }: IProps) => (
   <Flex w='full' flexDir='column' p={['10px 20px', '50px 100px', '50px 100px']} pt='30px'>
     <Stack
       flexDir='row'
@@ -65,7 +65,7 @@ const GalleryPage = ({ allArticles }: IProps) => (
       templateColumns={['repeat(4, 1fr)']}
       gap={['10px', '50px', '50px']}
     >
-      {allArticles.map((item, index) => (
+      {articles.map((item, index) => (
         <Fragment key={item.id}>
           <GridItem {...switcherGridItemProps(index)}>
             <NextLink href={`gallery/${item.id}`}>
@@ -81,6 +81,6 @@ const GalleryPage = ({ allArticles }: IProps) => (
 export default GalleryPage
 
 export const getStaticProps: GetStaticProps = async () => {
-  const allArticles = ARTICLES
-  return { props: { allArticles } }
+  const articles = ARTICLES
+  return { props: { articles } }
 }

@@ -1,10 +1,13 @@
+// Libs
 import { Button, Text, useCheckboxGroup, VStack } from '@chakra-ui/react'
 import React, { Fragment, useState } from 'react'
-import ArrowBottom from '../Icons/ArrowBottom'
-import ArrowRight from '../Icons/ArrowRight'
-import ItemButton from './ItemButton'
-import ItemCheckBox from '../Common/ItemCheckBox'
-import ItemInput from './ItemInput'
+
+// Components
+import ArrowBottom from '~/components/Icons/ArrowBottom'
+import ArrowRight from '~/components/Icons/ArrowRight'
+import ItemCheckBox from '~/components/Common/ItemCheckBox'
+import ItemButton from '~/components/Common/ItemButton'
+import ItemInput from '~/components/Dropdown/ItemInput'
 
 type TOption = {
   id: number
@@ -30,23 +33,27 @@ interface IProps {
   type: 'checkBox' | 'button' | 'input'
   nestedItems?: TNestedItems[]
   level?: '1' | '2'
+  search: string | undefined
+  selectedCategory: string | undefined
 }
 
-const Dropdown = ({ name, items, type, nestedItems, level = '1' }: IProps) => {
+const Dropdown = ({
+  name,
+  items,
+  type,
+  nestedItems,
+  level = '1',
+  search,
+  selectedCategory,
+}: IProps) => {
   const [open, setOpen] = useState(false)
 
   const { value, getCheckboxProps } = useCheckboxGroup({
     defaultValue: [],
   })
 
-  const [valueItemBtn, setValueItemBtn] = useState({} as string | number)
-
   const handleOpen = () => {
     setOpen(!open)
-  }
-
-  const handleButtonItem = (valueButton: string | number) => {
-    setValueItemBtn(valueButton)
   }
 
   // console.log(value.sort().join(' and '))
@@ -121,7 +128,17 @@ const Dropdown = ({ name, items, type, nestedItems, level = '1' }: IProps) => {
           items &&
           items.map((item) => (
             <Fragment key={item.id}>
-              <ItemButton name={item.value} value={item.value} handleClick={handleButtonItem} />
+              <ItemButton
+                name={item.value}
+                href={{
+                  pathname: '/product',
+                  query: {
+                    ...(search && { search }),
+                    ...(item.value !== 'All' && { category: item.value }),
+                  },
+                }}
+                active={selectedCategory === item.value}
+              />
             </Fragment>
           ))}
         {type === 'input' && items && (
@@ -136,7 +153,14 @@ const Dropdown = ({ name, items, type, nestedItems, level = '1' }: IProps) => {
         {nestedItems &&
           nestedItems.map((item, index) => (
             <Fragment key={item.label}>
-              <Dropdown name={item.label} items={item.value[index]} type='button' level='2' />
+              <Dropdown
+                name={item.label}
+                items={item.value[index]}
+                type='button'
+                level='2'
+                search={search}
+                selectedCategory={selectedCategory}
+              />
             </Fragment>
           ))}
       </VStack>

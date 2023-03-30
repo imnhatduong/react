@@ -11,20 +11,26 @@ import SOFA_GREY from '~public/images/bg-hero.png'
 import SOFA_GREEN from '~public/images/sofa-green.jpg'
 import CHAIR_YELLOW from '~public/images/chair-yellow.jpg'
 
-const CARD = [
+// Types
+import { TProducts } from '~/types/product'
+
+const CARD: TProducts = [
   {
     id: 1,
     name: 'Green Slepper Sofa',
+    category: 'Sofa',
     images: {
       image: SOFA_GREEN,
-      imageTop: SOFA_GREEN,
-      imageLeft: SOFA_GREEN,
-      imageBottom: SOFA_GREEN,
-      imageRight: SOFA_GREEN,
+      listImage: [SOFA_GREEN, SOFA_GREEN, SOFA_GREEN, SOFA_GREEN],
     },
     imageAlt: 'Picture of Full set Grey Sofa With Pillows',
     description: 'Modern home in city center in the heart of historic Los Angele',
-    details: ['High Quality Leathers', 'High Quality Paints', 'High Quality Woods', 'Cheaps Price'],
+    details: [
+      { id: 1, content: 'High Quality Leathers' },
+      { id: 2, content: 'High Quality Paints' },
+      { id: 3, content: 'High Quality Woods' },
+      { id: 4, content: 'Cheaps Price' },
+    ],
     color: 'green',
     price: 120,
     discount: 0,
@@ -34,16 +40,20 @@ const CARD = [
   {
     id: 2,
     name: 'Yellow Chair X Banana Kitty',
+    category: 'Chair',
     images: {
       image: CHAIR_YELLOW,
-      imageTop: CHAIR_YELLOW,
-      imageLeft: CHAIR_YELLOW,
-      imageBottom: CHAIR_YELLOW,
-      imageRight: CHAIR_YELLOW,
+      listImage: [CHAIR_YELLOW, CHAIR_YELLOW, CHAIR_YELLOW, CHAIR_YELLOW],
     },
+
     imageAlt: 'Picture of Full set Grey Sofa With Pillow',
     description: 'Modern home in city center in the heart of historic Los Angeles',
-    details: ['High Quality Leather', 'High Quality Paint', 'High Quality Wood', 'Cheap Price'],
+    details: [
+      { id: 1, content: 'High Quality Leathers2' },
+      { id: 2, content: 'High Quality Paints2' },
+      { id: 3, content: 'High Quality Woods2' },
+      { id: 4, content: 'Cheaps Price2' },
+    ],
     color: 'yellow',
     price: 699,
     discount: 41,
@@ -53,16 +63,19 @@ const CARD = [
   {
     id: 3,
     name: 'Fullset Grey Sofa With Pillow',
+    category: 'Sofa',
     images: {
       image: SOFA_GREY,
-      imageTop: SOFA_GREY,
-      imageLeft: SOFA_GREY,
-      imageBottom: SOFA_GREY,
-      imageRight: SOFA_GREY,
+      listImage: [SOFA_GREY, SOFA_GREY, SOFA_GREY, SOFA_GREY],
     },
     imageAlt: 'Picture of Full set Grey Sofa With Pillow',
     description: 'Modern home in city center in the heart of historic Los Angeles',
-    details: ['High Quality Leather', 'High Quality Paint', 'High Quality Wood', 'Cheap Price'],
+    details: [
+      { id: 1, content: 'High Quality Leathers2' },
+      { id: 2, content: 'High Quality Paints2' },
+      { id: 3, content: 'High Quality Woods2' },
+      { id: 4, content: 'Cheaps Price2' },
+    ],
     color: 'grey',
     price: 820,
     discount: 3,
@@ -89,7 +102,7 @@ const BestSellingProduct = () => (
     <SimpleGrid columns={[1, 3, 3]} spacingY='20px' spacingX='20px'>
       {CARD.map((card) => (
         <Fragment key={card.id}>
-          <ProductCard item={card} />
+          <ProductCard product={card} />
         </Fragment>
       ))}
     </SimpleGrid>
