@@ -2,6 +2,15 @@ import { extendTheme, theme } from '@chakra-ui/react'
 
 export default extendTheme({
   // add appropriate properties here
+  radii: {
+    none: '0',
+    sm: '5px',
+    md: '10px',
+  },
+  space: {
+    2: '15px',
+    3: '25px',
+  },
   breakpoints: {
     sm: '1440px', // 480px
     md: '1440px', // 768px
@@ -98,7 +107,7 @@ export default extendTheme({
       // 1. We can update the base styles
       baseStyle: {
         fontWeight: 'SemiBold', // Normally, it is "semibold"
-        borderRadius: '10px',
+        radii: 'base',
         width: 'full',
         bg: 'black',
         color: 'white',
@@ -157,6 +166,7 @@ export default extendTheme({
     Input: {
       baseStyle: {
         field: {
+          margin: '0 !important',
           fontWeight: 'Regular',
           width: 'full',
           color: '#78788C',
@@ -171,8 +181,8 @@ export default extendTheme({
         outline: {
           field: {
             color: 'black',
+            // borderRadius: '10px',
             border: 'solid 1px #CACACA',
-            borderRadius: '5px',
             ':focus': {
               border: 'solid 1px #CACACA',
             },
@@ -186,8 +196,8 @@ export default extendTheme({
         outlineGhost: {
           field: {
             color: 'black',
+            // borderRadius: '10px',
             border: 'solid 1px black',
-            borderRadius: '10px !important',
             ':focus': {
               border: 'solid 1px black',
             },
@@ -203,30 +213,35 @@ export default extendTheme({
           field: {
             h: '46px',
             fontSize: '16px',
+            borderRadius: 'md',
           },
         },
         sm: {
           field: {
             h: '52px',
             fontSize: '16px',
+            borderRadius: 'md',
           },
         },
         md: {
           field: {
             h: '57px',
             fontSize: '20px',
+            borderRadius: 'md',
           },
         },
         '2md': {
           field: {
             h: '60px',
             fontSize: '20px',
+            borderRadius: 'md',
           },
         },
         lg: {
           field: {
             h: '66px',
             fontSize: '20px',
+            borderRadius: 'md',
           },
         },
       },

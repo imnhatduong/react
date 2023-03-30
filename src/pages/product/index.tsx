@@ -29,7 +29,7 @@ interface IProps {
   }[]
 }
 
-const Product = ({ allProducts }: IProps) => {
+const ProductPage = ({ allProducts }: IProps) => {
   const [openFilter, setOpenFilter] = useState(false)
 
   const handleOpenFilter = useCallback(() => {
@@ -37,7 +37,7 @@ const Product = ({ allProducts }: IProps) => {
   }, [openFilter])
 
   return (
-    <Flex w='full' flexDir='column' p={['30px 20px', '50px 100px', '50px 100px']}>
+    <Flex w='full' flexDir='column' p={['30px 20px', '50px 100px']}>
       <FilterControl onHandleOpenFilter={handleOpenFilter} />
       <Grid
         h='100vh'
@@ -72,7 +72,7 @@ const Product = ({ allProducts }: IProps) => {
   )
 }
 
-export default Product
+export default ProductPage
 
 export const getStaticProps: GetStaticProps = async () => {
   const allProducts = PRODUCTS

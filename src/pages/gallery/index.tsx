@@ -49,7 +49,7 @@ const switcherGridItemProps = (index: number): GridItemProps => {
   }
 }
 
-const Gallery = ({ allArticles }: IProps) => (
+const GalleryPage = ({ allArticles }: IProps) => (
   <Flex w='full' flexDir='column' p={['10px 20px', '50px 100px', '50px 100px']} pt='30px'>
     <Stack
       flexDir='row'
@@ -78,7 +78,7 @@ const Gallery = ({ allArticles }: IProps) => (
   </Flex>
 )
 
-export default Gallery
+export default GalleryPage
 
 export const getStaticProps: GetStaticProps = async () => {
   const allArticles = ARTICLES

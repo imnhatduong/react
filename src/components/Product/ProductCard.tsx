@@ -1,5 +1,5 @@
 // Libs
-import React, { Fragment } from 'react'
+import React, { Fragment, useState } from 'react'
 import {
   Box,
   Card as ChakraCard,
@@ -47,11 +47,17 @@ interface IProps {
 const RATING = 5
 
 const ProductCard = ({ item, variant = 'large', height = ['150', '300', '300'] }: IProps) => {
+  const [wishList, setWishList] = useState(false)
+
   // valid sales percent
   const validDiscount = item.discount > 0 && item.discount <= 100
 
   // calculator price
   const salePrice = item.price - (item.price * item.discount) / 100
+
+  const handleWishList = () => {
+    setWishList(!wishList)
+  }
 
   return (
     <ChakraCard boxShadow='none'>
@@ -70,13 +76,14 @@ const ProductCard = ({ item, variant = 'large', height = ['150', '300', '300'] }
             minW='30px'
             w='30px'
             height='30px'
+            onClick={handleWishList}
           >
             <HeartIcon
               width={['30px', '40px', '40px']}
               height={['30px', '40px', '40px']}
               viewBox='0 0 30 30'
-              fill='#C0C0CD'
-              stroke='#C0C0CD'
+              fill={wishList ? 'red' : '#C0C0CD'}
+              stroke={wishList ? 'red' : '#C0C0CD'}
             />
           </IconButton>
         </Box>
