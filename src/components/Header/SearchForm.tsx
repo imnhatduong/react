@@ -27,7 +27,7 @@ const SearchForm = memo(({ onHandleSearchForm, displayScreen }: IProps) => (
             type='text'
             placeholder='Search here'
             size={['xs', '2md']}
-            px={['15px !important', '25px !important']}
+            px={['15px', '25px']}
           />
           <InputRightElement height='100%' w='max-content'>
             <IconButton
@@ -35,7 +35,6 @@ const SearchForm = memo(({ onHandleSearchForm, displayScreen }: IProps) => (
               variant='ghost'
               colorScheme='teal'
               aria-label='Search'
-              pr={['15px', '25px']}
               icon={<SearchIcon width='18px' height='18px' viewBox='0 0 18 18' fill='black' />}
               type='submit'
             />

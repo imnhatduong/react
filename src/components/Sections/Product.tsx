@@ -10,13 +10,8 @@ import ProductCard from '~/components/Product/ProductCard'
 import { PRODUCTS } from '~/data/products'
 
 const Product = () => (
-  <Flex w='full' flexDir='column' p={['25px 20px', '50px 100px', '50px 100px']}>
-    <Stack
-      flexDir='row'
-      justifyContent='space-between'
-      alignItems='center'
-      mb={['20px', '50px', '50px']}
-    >
+  <Flex w='full' flexDir='column' p={['25px 20px', '50px 100px']}>
+    <Stack flexDir='row' justifyContent='space-between' alignItems='center' mb={['20px', '50px']}>
       <Heading variant={['extraBoldMD', 'extraBoldXL']}>Product</Heading>
       <NextLink href='/' passHref>
         <Text size={['14', '20']} fontWeight='SemiBold'>
@@ -24,7 +19,7 @@ const Product = () => (
         </Text>
       </NextLink>
     </Stack>
-    <SimpleGrid columns={[2, 4, 4]} spacingY={['20px', '50px', '50px']} spacingX='20px'>
+    <SimpleGrid columns={[2, 4, 4]} spacingY={['20px', '50px']} spacingX='20px'>
       {PRODUCTS.map((item) => (
         <Fragment key={item.id}>
           <ProductCard item={item} variant='medium' />

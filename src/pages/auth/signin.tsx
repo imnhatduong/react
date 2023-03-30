@@ -29,7 +29,7 @@ import GoogleIcon from '~/components/Icons/GoogleIcon'
 import FacebookIcon from '~/components/Icons/FacebookIcon'
 import { SlideData } from '~/data/slider'
 
-const SignIn = () => {
+const SignInPage = () => {
   const [showPassword, setShowPassword] = useState(false)
 
   const handleShowClick = () => setShowPassword(!showPassword)
@@ -104,10 +104,7 @@ const SignIn = () => {
                   placeholder='Username'
                   variant='outline'
                   size={['sm', 'lg']}
-                  sx={{
-                    borderRadius: '10px !important',
-                    pl: ['56px !important', '70px !important'],
-                  }}
+                  pl={['56px !important', '70px !important']}
                 />
               </InputGroup>
             </FormControl>
@@ -130,10 +127,7 @@ const SignIn = () => {
                   placeholder='Password'
                   variant='outline'
                   size={['sm', 'lg']}
-                  sx={{
-                    borderRadius: '10px !important',
-                    pl: ['56px !important', '70px !important'],
-                  }}
+                  pl={['56px !important', '70px !important']}
                 />
                 <InputRightElement height={['52px', '66px']} paddingRight={['20px', '25px']}>
                   <IconButton
@@ -210,4 +204,4 @@ const SignIn = () => {
   )
 }
 
-export default SignIn
+export default SignInPage

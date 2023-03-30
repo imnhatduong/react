@@ -3,7 +3,7 @@ import React, { Fragment, useState } from 'react'
 import ArrowBottom from '../Icons/ArrowBottom'
 import ArrowRight from '../Icons/ArrowRight'
 import ItemButton from './ItemButton'
-import ItemCheckBox from './ItemCheckBox'
+import ItemCheckBox from '../Common/ItemCheckBox'
 import ItemInput from './ItemInput'
 
 type TOption = {

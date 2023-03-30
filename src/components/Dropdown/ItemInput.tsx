@@ -20,7 +20,13 @@ const ItemInput = ({ placeholder }: IProps) => (
           $
         </Text>
       </InputLeftElement>
-      <Input type='number' placeholder={placeholder || ''} variant='outline' pl='76px' />
+      <Input
+        type='number'
+        placeholder={placeholder || ''}
+        variant='outline'
+        pl='76px'
+        borderRadius='5px'
+      />
     </InputGroup>
   </FormControl>
 )
