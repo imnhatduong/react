@@ -9,7 +9,7 @@ import SearchMenu from '~/components/Header/SearchMenu'
 import Navigation from '~/components/Header/Navigation'
 import SearchForm from '~/components/Header/SearchForm'
 
-export const Header = () => {
+const Header = () => {
   const [toggleMenu, setToggleMenu] = useState(false)
   const [toggleSearchForm, setToggleSearch] = useState(false)
 
@@ -27,9 +27,11 @@ export const Header = () => {
     <Flex
       flexDir='column'
       width='full'
-      p={['15px 20px', '30px 100px', '30px 100px']}
+      maxWidth='1440px'
+      p={['15px 20px', '30px 100px']}
       bgColor='white'
       color='black'
+      margin='auto'
     >
       <Stack>
         <Stack
@@ -83,3 +85,5 @@ export const Header = () => {
     </Flex>
   )
 }
+
+export default Header

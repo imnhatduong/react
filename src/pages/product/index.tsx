@@ -13,6 +13,7 @@ import { getAllProducts } from '~/api/products'
 
 // Types
 import { TProducts } from '~/types/product'
+import MainLayout from '~/Layouts/MainLayout'
 
 type StaticProps = {
   props: {
@@ -38,43 +39,48 @@ const ProductPage = ({ products }: InferGetStaticPropsType<typeof getStaticProps
   }, [openFilter])
 
   return (
-    <Flex
-      w='full'
-      flexDir='column'
-      p={['30px 20px', '50px 100px']}
-      position={['relative', 'unset']}
+    <MainLayout
+      title='Shop Bag | Products'
+      description='You can find everything about furniture product here'
     >
-      <FilterControl onHandleOpenFilter={handleOpenFilter} />
-      <Grid
-        h='100vh'
-        templateRows={['1fr', '2fr']}
-        templateColumns={['repeat(4, 1fr)']}
-        gap={[0, '20px', '20px']}
-        // position={['relative', 'unset']}
+      <Flex
+        w='full'
+        flexDir='column'
+        p={['30px 20px', '50px 100px']}
+        position={['relative', 'unset']}
       >
-        <GridItem
-          display={[
-            `${openFilter ? 'grid' : 'none'}`,
-            `${openFilter ? 'grid' : 'none'}`,
-            'grid',
-            'grid',
-          ]}
-          bgColor='white'
-          rowSpan={1}
-          colSpan={[4, 1, 1]}
-          pr={[0, '50px', '50px']}
-          zIndex='3'
-          position={['absolute', 'unset']}
-          w='full'
-          height='100vh'
+        <FilterControl onHandleOpenFilter={handleOpenFilter} />
+        <Grid
+          h='100vh'
+          templateRows={['1fr', '2fr']}
+          templateColumns={['repeat(4, 1fr)']}
+          gap={[0, '20px', '20px']}
+          // position={['relative', 'unset']}
         >
-          <FilterProduct />
-        </GridItem>
-        <GridItem rowSpan={1} colSpan={[4, 3, 3]}>
-          <ListProducts products={products} />
-        </GridItem>
-      </Grid>
-    </Flex>
+          <GridItem
+            display={[
+              `${openFilter ? 'grid' : 'none'}`,
+              `${openFilter ? 'grid' : 'none'}`,
+              'grid',
+              'grid',
+            ]}
+            bgColor='white'
+            rowSpan={1}
+            colSpan={[4, 1, 1]}
+            pr={[0, '50px', '50px']}
+            zIndex='3'
+            position={['absolute', 'unset']}
+            w='full'
+            height='100vh'
+          >
+            <FilterProduct />
+          </GridItem>
+          <GridItem rowSpan={1} colSpan={[4, 3, 3]}>
+            <ListProducts products={products} />
+          </GridItem>
+        </Grid>
+      </Flex>
+    </MainLayout>
   )
 }
 

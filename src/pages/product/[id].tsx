@@ -9,6 +9,7 @@ import ProductImage from '~/components/Product/ProductDetail/ProductImage'
 import ProductMainContent from '~/components/Product/ProductDetail/ProductMainContent'
 import ProductQuantity from '~/components/Product/ProductDetail/ProductQuantity'
 import { PRODUCTS } from '~/data/products'
+import MainLayout from '~/Layouts/MainLayout'
 
 type TProduct = {
   id: number
@@ -55,62 +56,64 @@ const ProductDetail = ({ item }: Props) => {
   }
 
   return (
-    <Flex w='full' flexDir='column' p={[0, '50px 100px', '50px 100px']}>
-      <Stack
-        flexDir='row'
-        justifyContent='flex-start'
-        alignItems='center'
-        pb={['30px', '50px', '50px']}
-      >
-        <Heading variant={['extraBoldMD', 'extraBoldXL']}>Product Detail</Heading>
-      </Stack>
-      <Flex w='full' flexDir={['column', 'row', 'row']}>
-        <ProductImage
-          altImage={item.imageAlt}
-          image={item.images.image}
-          listImage={item.images.listImage}
-        />
-        <VStack
-          w={['full', '50%', '50%']}
-          p={['10px 20px', '10px 50px', '10px 50px']}
-          height='max-content'
+    <MainLayout title='Shop Bag | Product Details' description='You can see product details here'>
+      <Flex w='full' flexDir='column' p={[0, '50px 100px', '50px 100px']}>
+        <Stack
+          flexDir='row'
+          justifyContent='flex-start'
+          alignItems='center'
+          pb={['30px', '50px', '50px']}
         >
-          <Heading size={['sm', 'xl']} fontWeight='Bold' w='full'>
-            {item.name}
-          </Heading>
-
-          <ProductMainContent
-            price={item.price}
-            discount={item.discount}
-            sellCount={item.sellCount}
-            rating={item.rating}
+          <Heading variant={['extraBoldMD', 'extraBoldXL']}>Product Detail</Heading>
+        </Stack>
+        <Flex w='full' flexDir={['column', 'row', 'row']}>
+          <ProductImage
+            altImage={item.imageAlt}
+            image={item.images.image}
+            listImage={item.images.listImage}
           />
+          <VStack
+            w={['full', '50%', '50%']}
+            p={['10px 20px', '10px 50px', '10px 50px']}
+            height='max-content'
+          >
+            <Heading size={['sm', 'xl']} fontWeight='Bold' w='full'>
+              {item.name}
+            </Heading>
 
-          <Box style={{ margin: 0 }} w='full' pt='15px'>
-            <SelectOptionContent color={item.color} />
-          </Box>
-
-          <Box style={{ margin: 0 }} w='full' pt={['15px', '25px']}>
-            <ProductQuantity
-              quantity={quantity}
-              onHandleSubQuantity={handleSubQuantity}
-              onHandleSumQuantity={handleSumQuantity}
+            <ProductMainContent
+              price={item.price}
+              discount={item.discount}
+              sellCount={item.sellCount}
+              rating={item.rating}
             />
-          </Box>
-        </VStack>
-      </Flex>
-      <Flex
-        w='full'
-        flexDir={['column', 'column-reverse', 'column-reverse']}
-        px={['20px', 0, 0]}
-        pb={['30px', 0, 0]}
-        alignItems='flex-end'
-      >
-        <ProductDescription description={item.description} listDetail={item.details} />
 
-        <ControlGroup />
+            <Box style={{ margin: 0 }} w='full' pt='15px'>
+              <SelectOptionContent color={item.color} />
+            </Box>
+
+            <Box style={{ margin: 0 }} w='full' pt={['15px', '25px']}>
+              <ProductQuantity
+                quantity={quantity}
+                onHandleSubQuantity={handleSubQuantity}
+                onHandleSumQuantity={handleSumQuantity}
+              />
+            </Box>
+          </VStack>
+        </Flex>
+        <Flex
+          w='full'
+          flexDir={['column', 'column-reverse', 'column-reverse']}
+          px={['20px', 0, 0]}
+          pb={['30px', 0, 0]}
+          alignItems='flex-end'
+        >
+          <ProductDescription description={item.description} listDetail={item.details} />
+
+          <ControlGroup />
+        </Flex>
       </Flex>
-    </Flex>
+    </MainLayout>
   )
 }
 
