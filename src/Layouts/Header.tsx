@@ -1,15 +1,15 @@
 // Libs
-import React, { FormEvent, useCallback, useState } from 'react'
+import React, { useCallback, useState } from 'react'
 import { Flex, HStack, Stack } from '@chakra-ui/react'
 
 // Components
-import SearchForm from '~/components/Header/SearchForm'
 import Brand from '~/components/Header/Brand'
 import HamburgerMenu from '~/components/Header/HamburgerMenu'
 import SearchMenu from '~/components/Header/SearchMenu'
 import Navigation from '~/components/Header/Navigation'
+import SearchForm from '~/components/Header/SearchForm'
 
-export const Header = () => {
+const Header = () => {
   const [toggleMenu, setToggleMenu] = useState(false)
   const [toggleSearchForm, setToggleSearch] = useState(false)
 
@@ -23,25 +23,15 @@ export const Header = () => {
     setToggleSearch(!toggleSearchForm)
   }, [toggleSearchForm])
 
-  const handleSearch = useCallback((event: FormEvent<HTMLFormElement>) => {
-    event.preventDefault()
-  }, [])
-
-  const handleSearchInMobileScreen = useCallback(
-    (event: FormEvent<HTMLFormElement>) => {
-      event.preventDefault()
-      setToggleSearch(!toggleSearchForm)
-    },
-    [toggleSearchForm],
-  )
-
   return (
     <Flex
       flexDir='column'
       width='full'
-      p={['15px 20px', '30px 100px', '30px 100px']}
+      maxWidth='1440px'
+      p={['15px 20px', '30px 100px']}
       bgColor='white'
       color='black'
+      margin='auto'
     >
       <Stack>
         <Stack
@@ -77,7 +67,10 @@ export const Header = () => {
               'none',
             ]}
           >
-            <SearchForm displayScreen={toggleSearchForm ? 'flex' : 'none'} />
+            <SearchForm
+              displayScreen={toggleSearchForm ? 'flex' : 'none'}
+              onHandleToggleSearch={handleToggleSearch}
+            />
           </Stack>
 
           {/** For mobile screen */}
@@ -92,3 +85,5 @@ export const Header = () => {
     </Flex>
   )
 }
+
+export default Header

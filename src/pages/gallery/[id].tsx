@@ -4,6 +4,7 @@ import { StaticImageData } from 'next/legacy/image'
 import React from 'react'
 import ArticleCardDetail from '~/components/Article/ArticleCardDetail'
 import { ARTICLES } from '~/data/article'
+import MainLayout from '~/Layouts/MainLayout'
 
 type TArticle = {
   id: number
@@ -28,18 +29,20 @@ const ArticleDetail = ({ item }: Props) => {
   }
 
   return (
-    <Flex w='full' flexDir='column' p={['30px 20px', '50px 100px', '50px 100px']}>
-      <Stack
-        flexDir='row'
-        justifyContent='flex-start'
-        alignItems='center'
-        pb={['30px', '50px', '50px']}
-      >
-        <Heading variant={['extraBoldMD', 'extraBoldXL']}>Article</Heading>
-      </Stack>
+    <MainLayout title='Shop Bag | Gallery Details' description='You can see article details here'>
+      <Flex w='full' flexDir='column' p={['30px 20px', '50px 100px', '50px 100px']}>
+        <Stack
+          flexDir='row'
+          justifyContent='flex-start'
+          alignItems='center'
+          pb={['30px', '50px', '50px']}
+        >
+          <Heading variant={['extraBoldMD', 'extraBoldXL']}>Article</Heading>
+        </Stack>
 
-      <ArticleCardDetail item={item} />
-    </Flex>
+        <ArticleCardDetail item={item} />
+      </Flex>
+    </MainLayout>
   )
 }
 

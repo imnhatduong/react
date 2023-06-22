@@ -2,31 +2,36 @@
 import React from 'react'
 import { AppProps } from 'next/app'
 import { ChakraProvider } from '@chakra-ui/react'
+import dynamic from 'next/dynamic'
+import { useRouter } from 'next/router'
 
 // Styles
-import ChakraTheme from '~/styles/chakra-theme'
-import { APP_NAME } from '~/config'
-import dynamic from 'next/dynamic'
-import Loader from '~/components/Common/Loader'
 import '~/styles/styles.css'
+import ChakraTheme from '~/styles/chakra-theme'
+import Head from '~/components/Common/Head'
+import Loader from '~/components/Common/Loader'
 
-const Layout = dynamic(() => import('~/Layouts'), {
+const Layout = dynamic(() => import('~/Layouts/Layout'), {
   loading: () => <Loader />,
 })
 
 const App = ({ Component, pageProps, ...appProps }: AppProps) => {
+  const { pathname } = useRouter()
   const isLayoutNeeded = ['/auth/signin'].includes(appProps.router.pathname)
 
   return (
-    <ChakraProvider theme={ChakraTheme}>
-      {!isLayoutNeeded ? (
-        <Layout title={APP_NAME}>
-          <Component {...pageProps} />
-        </Layout>
-      ) : (
-        <Component {...pageProps} />
-      )}
-    </ChakraProvider>
+    <>
+      <Head />
+      <ChakraProvider theme={ChakraTheme}>
+        {!isLayoutNeeded ? (
+          <Layout>
+            <Component {...pageProps} key={pathname} />
+          </Layout>
+        ) : (
+          <Component {...pageProps} key={pathname} />
+        )}
+      </ChakraProvider>
+    </>
   )
 }
 

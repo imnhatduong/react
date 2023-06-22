@@ -15,21 +15,16 @@ import { AboutUsLinks, CommunityLinks, ContactUsLinks, HelpAndSupportLinks } fro
 
 const Footer = () => (
   <Flex
-    flexDir={['column', 'row', 'row']}
-    width='full'
-    p={['30px 20px', '45px 100px', '45px 100px']}
+    flexDir={['column', 'row']}
+    maxWidth='1440px'
+    p={['30px 20px', '45px 100px']}
     bgColor='black'
     color='white'
     flexWrap='wrap'
     fontWeight='light'
+    margin='auto'
   >
-    <Stack
-      display='flex'
-      flexDir={['column', 'row']}
-      // justifyContent='space-between'
-      width='full'
-      justifyContent='space-between'
-    >
+    <Stack display='flex' flexDir={['column', 'row']} width='full' justifyContent='space-between'>
       <Stack>
         <HStack alignItems='end'>
           <BagIcon
