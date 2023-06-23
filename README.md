@@ -1,8 +1,8 @@
-## NHATDUONG NEXTJS PRACTICE ONE
+## NHATDUONG NEXTJS PRACTICE TWO
 
 Overview:
 
-- This project my Next.js practice one
+- This project my Next.js practice two
 
 Web application for furniture marketplace:
 
@@ -21,13 +21,13 @@ Web application for furniture marketplace:
 
 ### PLAN
 
-- [Plan On Document](https://docs.google.com/document/d/1XRlqpFz4U5JPQqjMuIyGFvhLOKA2EzyWZLI93DOv5E4/edit?usp=sharing).
+- [Plan On Document](https://docs.google.com/document/d/1Cs8TiMPgTIlmdGmJEKn4Hh34PT2c1GkUw2VJbIrfcUE/edit?usp=sharing).
 
 ### INFORMATION:
 
 - Timeline:
 
-  - Estimate time: 12 days.
+  - Estimate time: 15 days.
   - Actual time: . days.
 
 - Editor: Visual Studio Code.
@@ -35,9 +35,9 @@ Web application for furniture marketplace:
 
 ### TARGETS
 
-- Know what Nextjs is, and how it works.
-- Get familiar with and apply basic features and routing.
-- Know what static site generation (SSG), server-side rendering (SSR), and client-side rendering is,  how it works, and apply them to the project.
+- Know what React unit testing is, and how it works
+- Get familiar with and apply optimizing performance
+- Know app route in Nextjs is, how it works, and apply for project
 
 ### TECHNICAL STACKS AND DEVELOPMENT TOOLS
 
@@ -52,8 +52,8 @@ Web application for furniture marketplace:
 
 ### ENVIRONMENT
 
-- Node.js v18.13.0.
-- Pnpm v7.24.3.
+- Node.js v18.16.0.
+- Pnpm v8.6.3.
 
 ### REFERENCES
 
@@ -81,8 +81,8 @@ npm install -g pnpm
 - Setup and run project:
 
 ```bash
-https://gitlab.asoft-python.com/nhat.duong/nextjs-training.git
-cd nextjs-practice-one
+https://gitlab.asoft-python.com/nhat.duong/react-training.git
+cd nextjs-practice-2
 pnpm install
 pnpm run build
 pnpm run dev
