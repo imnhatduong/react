@@ -81,8 +81,8 @@ npm install -g pnpm
 - Setup and run project:
 
 ```bash
-https://gitlab.asoft-python.com/nhat.duong/nextjs-training.git
-cd nextjs-practice-one
+https://gitlab.asoft-python.com/nhat.duong/react-training.git
+cd nextjs-practice-1
 pnpm install
 pnpm run build
 pnpm run dev
