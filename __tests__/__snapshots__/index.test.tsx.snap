@@ -16,8 +16,7 @@ exports[`Home Should Home match snapshot 1`] = `
           rel="noopener noreferrer"
           target="_blank"
         >
-          By
-           
+          By 
           <img
             alt="Vercel Logo"
             data-nimg="1"
