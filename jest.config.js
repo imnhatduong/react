@@ -5,26 +5,13 @@ const createJestConfig = nextJest({
   dir: './',
 })
 
-// Add any custom config to be passed to Jest
-/** @type {import('jest').Config} */
 const customJestConfig = {
-  setupFilesAfterEnv: ['<rootDir>/jest.setup.ts'],
-  moduleFileExtensions: ['js', 'jsx', 'ts', 'tsx'],
-
-  // if using TypeScript with a baseUrl set to the root directory then you need the snippet below for alias' to work
-  moduleDirectories: ['node_modules', '<rootDir>/'],
-
+  clearMocks: true,
+  collectCoverageFrom: ['**/*.{ts,tsx}'],
+  collectCoverage: true,
+  coverageDirectory: 'coverage',
   testEnvironment: 'jest-environment-jsdom',
-  testMatch: ['**/*.(test|spec).(js|jsx|ts|tsx)'],
-  coveragePathIgnorePatterns: ['/node_modules/'],
-  /**
-   * Absolute imports and module path aliases
-   */
-  moduleNameMapper: {
-    '^~/(.*)$': '<rootDir>/src/$1',
-    '^~public/(.*)$': '<rootDir>/public/$1',
-  },
+  setupFilesAfterEnv: ['<rootDir>/jest.setup.js'],
 }
 
-// createJestConfig is exported this way to ensure that next/jest can load the Next.js config which is async
 module.exports = createJestConfig(customJestConfig)

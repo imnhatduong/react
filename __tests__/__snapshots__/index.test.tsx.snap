@@ -1,0 +1,94 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Home Should Home match snapshot 1`] = `
+<div>
+  <main>
+    <div>
+      <p>
+        Get started by editing 
+        <code>
+          app/page.tsx
+        </code>
+      </p>
+      <div>
+        <a
+          href="https://vercel.com?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
+          rel="noopener noreferrer"
+          target="_blank"
+        >
+          By 
+          <img
+            alt="Vercel Logo"
+            data-nimg="1"
+            decoding="async"
+            fetchpriority="high"
+            height="24"
+            src="/vercel.svg"
+            style="color: transparent;"
+            width="100"
+          />
+        </a>
+      </div>
+    </div>
+    <div>
+      <img
+        alt="Next.js Logo"
+        data-nimg="1"
+        decoding="async"
+        fetchpriority="high"
+        height="37"
+        src="/next.svg"
+        style="color: transparent;"
+        width="180"
+      />
+    </div>
+    <div>
+      <a
+        href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
+        rel="noopener noreferrer"
+        target="_blank"
+      >
+        <h2>
+          Docs 
+          <span>
+            -&gt;
+          </span>
+        </h2>
+        <p>
+          Find in-depth information about Next.js features and API.
+        </p>
+      </a>
+      <a
+        href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
+        rel="noopener noreferrer"
+        target="_blank"
+      >
+        <h2>
+          Learn 
+          <span>
+            -&gt;
+          </span>
+        </h2>
+        <p>
+          Learn about Next.js in an interactive course with quizzes!
+        </p>
+      </a>
+      <a
+        href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
+        rel="noopener noreferrer"
+        target="_blank"
+      >
+        <h2>
+          Templates 
+          <span>
+            -&gt;
+          </span>
+        </h2>
+        <p>
+          Explore the Next.js 13 playground.
+        </p>
+      </a>
+    </div>
+  </main>
+</div>
+`;
