@@ -1,7 +1,7 @@
 import Image from 'next/image'
 import React from 'react'
 
-export default function Home() {
+const Home = () => {
   return (
     <main>
       <div>
@@ -61,3 +61,5 @@ export default function Home() {
     </main>
   )
 }
+
+export default Home

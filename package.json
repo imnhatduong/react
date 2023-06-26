@@ -11,8 +11,8 @@
     "lint": "next lint",
     "storybook": "storybook dev -p 6006",
     "build-storybook": "storybook build",
-    "test": "jest",
-    "coverage": "jest --coverage",
+    "test": "jest --watch",
+    "coverage": "jest --coverage --watch",
     "prepare": "husky install",
     "prettier": "prettier --write **.{js,ts,tsx}",
     "precommit": "lint-staged"
