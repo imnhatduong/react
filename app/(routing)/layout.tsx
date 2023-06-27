@@ -1,13 +1,13 @@
 'use client'
 
-import StyleProvider from '@components/Provider/StyleProvider'
+import MatchedProvider from '@components/Provider/MatchedProvider'
 import React from 'react'
 
 const RootLayout = ({ children }: { children: React.ReactNode }) => {
   return (
     <html lang='en'>
       <body>
-        <StyleProvider>{children}</StyleProvider>
+        <MatchedProvider>{children}</MatchedProvider>
       </body>
     </html>
   )
