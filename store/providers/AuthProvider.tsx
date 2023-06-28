@@ -5,17 +5,17 @@ import React, { createContext, useCallback, useMemo, useReducer } from 'react'
 import { LOCAL_STORAGE_KEY } from '@constants/variables'
 
 // Types
-import type { IUser, LoginAccount, UserSession } from '@matched-types/auth'
+import type { IUser, SignInAccount, UserSession } from '@matched-types/auth'
 
 // Services
-import { loginUser } from '@services/index'
+import { signInUser } from '@services/auth'
 
 // Stores
 import AuthReducer, { UserActions } from '@store/reducers/AuthReducer'
 
 export type IAuthContext = {
   userSession: UserSession | null
-  login: (account: LoginAccount) => Promise<Omit<IUser, 'password'>>
+  signIn: (account: SignInAccount) => Promise<Omit<IUser, 'password'>>
 }
 
 export const AuthContext = createContext<IAuthContext | null>(null)
@@ -29,9 +29,9 @@ export const AuthProvider = ({ children }: { children: React.ReactNode }) => {
     ),
   )
 
-  const login = useCallback(
-    async (account: LoginAccount) => {
-      const response = await loginUser(account)
+  const signIn = useCallback(
+    async (account: SignInAccount) => {
+      const response = await signInUser(account)
 
       if (response.id) {
         dispatch({
@@ -50,7 +50,7 @@ export const AuthProvider = ({ children }: { children: React.ReactNode }) => {
     [dispatch],
   )
 
-  const value = useMemo(() => ({ userSession, login }), [login, userSession])
+  const value = useMemo(() => ({ userSession, signIn }), [signIn, userSession])
 
   return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>
 }

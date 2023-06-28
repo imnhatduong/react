@@ -1,9 +1,16 @@
+'use client'
+
+// Libs
+import React, { memo } from 'react'
 import { HStack, Heading, Stack } from '@chakra-ui/react'
+import type { StaticImageData } from 'next/legacy/image'
+import dynamic from 'next/dynamic'
+
+// Components
 import BagIcon from '@components/Icons/BagIcon'
 import BrandIcon from '@components/Icons/BrandIcon'
-import Slider from '@components/Slider/Slider'
-import type { StaticImageData } from 'next/legacy/image'
-import React, { memo } from 'react'
+
+const Slider = dynamic(() => import('@components/Slider/Slider'))
 
 type TSlide = {
   id: string
@@ -15,11 +22,11 @@ type TSlide = {
   }
 }
 
-interface LoginSliderProps {
+interface SignInSliderProps {
   sliders: TSlide[]
 }
 
-const LoginSlider = memo(({ sliders }: LoginSliderProps) => {
+const SignInSlider = memo(({ sliders }: SignInSliderProps) => {
   return (
     <Stack
       width={['full', '50%']}
@@ -53,6 +60,6 @@ const LoginSlider = memo(({ sliders }: LoginSliderProps) => {
   )
 })
 
-LoginSlider.displayName = 'LoginSlider'
+SignInSlider.displayName = 'SignInSlider'
 
-export default LoginSlider
+export default SignInSlider

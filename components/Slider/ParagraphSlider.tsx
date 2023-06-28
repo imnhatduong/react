@@ -1,3 +1,5 @@
+'use client'
+
 // Libs
 import type { FunctionComponent } from 'react'
 import React, { memo } from 'react'

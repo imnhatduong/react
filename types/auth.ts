@@ -1,4 +1,4 @@
-export type LoginAccount = {
+export type SignInAccount = {
   username: string
   password: string
 }

@@ -1,12 +1,16 @@
+'use client'
+
 // Libs
 import React, { Fragment, useEffect, useState } from 'react'
 import type { SystemStyleObject } from '@chakra-ui/react'
 import { Box, Flex, HStack } from '@chakra-ui/react'
 import type { StaticImageData } from 'next/image'
+import dynamic from 'next/dynamic'
 
 // Components
 import ImageSlider from '@components/Slider/ImageSlider'
-import ParagraphSlider from '@components/Slider/ParagraphSlider'
+
+const ParagraphSlider = dynamic(() => import('@components/Slider/ParagraphSlider'))
 
 type TSlide = {
   id: string

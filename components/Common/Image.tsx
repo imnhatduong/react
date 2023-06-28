@@ -20,7 +20,15 @@ const Image = ({ width = 'full', height = '100%', alt, src, variant }: IProps) =
     borderRadius={variant === 'radius' ? '5px' : 'none'}
     border={variant === 'border' ? 'solid 1px black' : 'none'}
   >
-    <NextImage alt={alt} src={src} sizes='100vw' layout='fill' objectFit='cover' priority />
+    <NextImage
+      alt={alt}
+      src={src}
+      sizes='100vw'
+      layout='fill'
+      objectFit='cover'
+      priority
+      lazyBoundary='e'
+    />
   </Box>
 )
 

@@ -1,6 +1,6 @@
 import { INVALID_PASSWORD_FORMAT, INVALID_USERNAME_FORMAT, REQUIRED } from '@constants/errorMessage'
 import { REGEX_PASSWORD, REGEX_USERNAME } from '@constants/regex'
-import type { LoginAccount } from '@matched-types/auth'
+import type { SignInAccount } from '@matched-types/auth'
 
 type ErrorMsgs = { username: string; password: string }
 
@@ -30,18 +30,18 @@ export const checkValidate = (args: CheckValidateProps): string => {
   }
 }
 
-export const loginValidate = (loginAccount: LoginAccount): ValidationResult => {
+export const signInValidate = (signInAccount: SignInAccount): ValidationResult => {
   const result: ValidationResult = { isValid: true }
   result.error = { username: '', password: '' }
 
   const validateUsername = checkValidate({
-    value: loginAccount.username,
+    value: signInAccount.username,
     regex: REGEX_USERNAME,
     errorMess: INVALID_USERNAME_FORMAT,
   })
 
   const validatePassword = checkValidate({
-    value: loginAccount.password,
+    value: signInAccount.password,
     regex: REGEX_PASSWORD,
     errorMess: INVALID_PASSWORD_FORMAT,
   })

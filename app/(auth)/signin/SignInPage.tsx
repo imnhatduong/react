@@ -4,22 +4,33 @@
 import type { FormEvent } from 'react'
 import React, { useCallback, useState } from 'react'
 import { Flex, useToast } from '@chakra-ui/react'
+import { useRouter } from 'next/navigation'
+import dynamic from 'next/dynamic'
 
-// Mock
+// Mocks
 import { SLIDE_DATA } from '@mock/dataMock'
 
-// Components
-import LoginSlider from '@components/SignIn/LoginSlider'
-import LoginForm from '@components/SignIn/LoginForm'
-import { useRouter } from 'next/router'
+// Hooks
 import { useAuthContext } from 'hooks/useAuthContext'
-import type { IAuthContext } from '@store/providers/AuthProvider'
 import { useLoadingContext } from 'hooks/useLoadingContext'
-// import type { LoginAccount } from '@matched-types/auth'
-import LoadingIndicator from '@components/Common/LoadingIndicator'
+
+// Stores
+import type { IAuthContext } from '@store/providers/AuthProvider'
+
+// Constants
 import { SERVER_ERROR } from '@constants/errorMessage'
-import { loginValidate } from '@utils/loginValidate'
 import { PAGE_URL } from '@constants/routes'
+
+// Utils
+import { signInValidate } from '@utils/signInValidate'
+
+// Components
+import LoadingIndicator from '@components/Common/LoadingIndicator'
+import SignInSlider from '@components/SignIn/SignInSlider'
+
+const SignInForm = dynamic(() => import('@components/SignIn/SignInForm'), {
+  loading: () => <LoadingIndicator size='lg' />,
+})
 
 type ErrorMessage = {
   username?: string
@@ -27,19 +38,13 @@ type ErrorMessage = {
 }
 
 const SignInPage = () => {
-  const [showPassword, setShowPassword] = useState(false)
   const router = useRouter()
   const toast = useToast({ isClosable: true, position: 'top-right' })
-  const { login } = useAuthContext() as IAuthContext
+  const { signIn } = useAuthContext() as IAuthContext
   const { setLoading, loading } = useLoadingContext()
   const [errorMsgs, setErrorMsgs] = useState<ErrorMessage>()
 
-  // Check disable button login
-  // const isDisableButton = useMemo(() => !loginAccount?.username || !loginAccount?.password, [])
-
-  const handleShowPassword = useCallback(() => setShowPassword(!showPassword), [])
-
-  // Function submit login form
+  // Function submit signIn form
   const handleSubmit = useCallback(async (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault()
 
@@ -48,19 +53,20 @@ const SignInPage = () => {
       password: { value: string }
     }
 
-    const loginAccount = {
+    const signInAccount = {
       username: target.username.value,
       password: target.password.value,
     }
 
-    const formatValidation = loginValidate(loginAccount)
+    const formatValidation = signInValidate(signInAccount)
 
     if (!formatValidation.isValid && formatValidation.error) {
       setErrorMsgs(formatValidation.error)
     } else {
       try {
         setLoading(true)
-        const response = await login(loginAccount)
+
+        const response = await signIn(signInAccount)
 
         if (response.id) {
           router.push(PAGE_URL.HOME.URL)
@@ -88,13 +94,10 @@ const SignInPage = () => {
 
   return (
     <Flex flexDirection={['column', 'row']} w='full' h='full'>
-      <LoginSlider sliders={SLIDE_DATA} />
-      <LoginForm
-        showPassword={showPassword}
-        // disableSubmit={isDisableButton}
+      <SignInSlider sliders={SLIDE_DATA} />
+      <SignInForm
         usernameError={errorMsgs?.username}
         passwordError={errorMsgs?.password}
-        onShowPassword={handleShowPassword}
         onSubmit={handleSubmit}
       />
       {loading && <LoadingIndicator size='lg' />}

@@ -51,7 +51,7 @@ export const SLIDE_DATA = [
 export const USERS = [
   {
     id: uuidv4(),
-    email: 'kfcdcn@gmail.com',
+    username: 'kfcdcn',
     password: '123456789',
   },
 ]

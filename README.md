@@ -6,7 +6,7 @@ Overview:
 
 Web application for furniture marketplace:
 
-- Users can register and login.
+- Users can sign.
 - Homepage showcases different products, categories, and featured items.
 - Product list page can display all the products in a particular category.
 - Product detail page can display the details of a particular product.
