@@ -33,7 +33,14 @@
     "baseUrl": ".",
     "paths": {
       "@components/*": ["./components/*"],
-      "@public/*": ["./public/*"]
+      "@public/*": ["./public/*"],
+      "@mock/*": ["./__mocks__/*"],
+      "@themes/*": ["./themes/*"],
+      "@constants/*": ["./constants/*"],
+      "@matched-types/*": ["./types/*"],
+      "@services/*": ["./services/*"],
+      "@store/*": ["./store/*"],
+      "@utils/*": ["./utils/*"]
     },
     "plugins": [
       {
