@@ -1,5 +1,5 @@
 import { Box } from '@chakra-ui/react'
-import React from 'react'
+import React, { memo } from 'react'
 import type { StaticImageData } from 'next/legacy/image'
 import NextImage from 'next/legacy/image'
 
@@ -11,7 +11,7 @@ interface IProps {
   variant?: 'primary' | 'secondary'
 }
 
-const Image = ({ width = 'full', height = '100%', alt, src, variant }: IProps) => (
+const Image = memo(({ width = 'full', height = '100%', alt, src, variant }: IProps) => (
   <Box
     w={width}
     height={height}
@@ -30,6 +30,8 @@ const Image = ({ width = 'full', height = '100%', alt, src, variant }: IProps) =
       lazyBoundary='200px'
     />
   </Box>
-)
+))
+
+Image.displayName = 'Image'
 
 export default Image

@@ -26,11 +26,9 @@ import { signInValidate } from '@utils/signInValidate'
 
 // Components
 import LoadingIndicator from '@components/Common/LoadingIndicator'
-import SignInSlider from '@components/SignIn/SignInSlider'
 
-const SignInForm = dynamic(() => import('@components/SignIn/SignInForm'), {
-  loading: () => <LoadingIndicator size='lg' />,
-})
+const SignInForm = dynamic(() => import('@components/SignIn/SignInForm'))
+const SignInSlider = dynamic(() => import('@components/SignIn/SignInSlider'))
 
 type ErrorMessage = {
   username?: string
