@@ -29,6 +29,19 @@ const customJestConfig = {
   coverageDirectory: 'coverage',
   testEnvironment: 'jest-environment-jsdom',
   setupFilesAfterEnv: ['<rootDir>/jest.setup.js'],
+  moduleNameMapper: {
+    '@pages/(.*)': '<rootDir>/pages/$1',
+    '@app/(.*)': '<rootDir>/app/$1',
+    '^@components/(.*)$': '<rootDir>/components/$1',
+    '^@constants/(.*)$': '<rootDir>/constants/$1',
+    '^@services/(.*)$': '<rootDir>/services/$1',
+    '^@themes/(.*)$': '<rootDir>/themes/$1',
+    '^@utils/(.*)$': '<rootDir>/utils/$1',
+    '^@matched-type/(.*)$': '<rootDir>/types/$1',
+    '^@hooks/(.*)$': '<rootDir>/hooks/$1',
+    '^@store/(.*)$': '<rootDir>/store/$1',
+    '^@mocks/(.*)$': '<rootDir>/__mocks__/$1',
+  },
 }
 
 module.exports = createJestConfig(customJestConfig)

@@ -9,6 +9,8 @@ const SignInPage = dynamic(() => import('./SignInPage'), {
   ssr: false,
 })
 
-export default function SignIn() {
+const SignIn = () => {
   return <SignInPage />
 }
+
+export default SignIn

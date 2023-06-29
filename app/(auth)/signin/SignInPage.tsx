@@ -11,8 +11,8 @@ import dynamic from 'next/dynamic'
 import { SLIDE_DATA } from '@mock/dataMock'
 
 // Hooks
-import { useAuthContext } from 'hooks/useAuthContext'
-import { useLoadingContext } from 'hooks/useLoadingContext'
+import { useAuthContext } from '@hooks/useAuthContext'
+import { useLoadingContext } from '@hooks/useLoadingContext'
 
 // Stores
 import type { IAuthContext } from '@store/providers/AuthProvider'
