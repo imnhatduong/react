@@ -206,6 +206,7 @@ exports[`SignIn render Should SignIn match Snapshot 1`] = `
                 class="chakra-input css-1tvziyz"
                 data-testid="username"
                 id="username"
+                name="username"
                 placeholder="Username"
                 type="text"
               />
@@ -238,6 +239,7 @@ exports[`SignIn render Should SignIn match Snapshot 1`] = `
                 class="chakra-input css-ncnfn5"
                 data-testid="password"
                 id="password"
+                name="password"
                 placeholder="Password"
                 type="password"
               />

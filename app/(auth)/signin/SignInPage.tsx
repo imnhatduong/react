@@ -1,11 +1,11 @@
 'use client'
 
 // Libs
-import type { FormEvent } from 'react'
 import React, { useCallback, useState } from 'react'
 import { Flex, useToast } from '@chakra-ui/react'
 import { useRouter } from 'next/navigation'
 import dynamic from 'next/dynamic'
+import type { SubmitHandler } from 'react-hook-form'
 
 // Mocks
 import { SLIDE_DATA } from '@mock/dataMock'
@@ -26,6 +26,7 @@ import { signInValidate } from '@utils/signInValidate'
 
 // Components
 import LoadingIndicator from '@components/Common/LoadingIndicator'
+import type { SignInAccount } from '@matched-types/auth'
 
 const SignInForm = dynamic(() => import('@components/SignIn/SignInForm'))
 const SignInSlider = dynamic(() => import('@components/SignIn/SignInSlider'))
@@ -43,20 +44,8 @@ const SignInPage = () => {
   const [errorMsgs, setErrorMsgs] = useState<ErrorMessage>()
 
   // Function submit signIn form
-  const handleSubmit = useCallback(async (event: FormEvent<HTMLFormElement>) => {
-    event.preventDefault()
-
-    const target = event.target as typeof event.target & {
-      username: { value: string }
-      password: { value: string }
-    }
-
-    const signInAccount = {
-      username: target.username.value,
-      password: target.password.value,
-    }
-
-    const formatValidation = signInValidate(signInAccount)
+  const handleSubmit: SubmitHandler<SignInAccount> = useCallback(async (data) => {
+    const formatValidation = signInValidate(data)
 
     if (!formatValidation.isValid && formatValidation.error) {
       setErrorMsgs(formatValidation.error)
@@ -64,7 +53,7 @@ const SignInPage = () => {
       try {
         setLoading(true)
 
-        const response = await signIn(signInAccount)
+        const response = await signIn(data)
 
         if (response.id) {
           router.push(PAGE_URL.HOME.URL)

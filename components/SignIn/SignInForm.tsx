@@ -2,7 +2,6 @@
 
 // Libs
 import Link from 'next/link'
-import type { FormEvent } from 'react'
 import React, { memo, useState } from 'react'
 import { ViewIcon, ViewOffIcon } from '@chakra-ui/icons'
 import {
@@ -20,20 +19,24 @@ import {
   Stack,
   Text,
 } from '@chakra-ui/react'
+import type { SubmitHandler } from 'react-hook-form'
+import { useForm } from 'react-hook-form'
 
 // Components
 import ClockIcon from '@components/Icons/ClockIcon'
 import FacebookIcon from '@components/Icons/FacebookIcon'
 import GoogleIcon from '@components/Icons/GoogleIcon'
 import UserIcon from '@components/Icons/UserIcon'
+import type { SignInAccount } from '@matched-types/auth'
 
 interface SignInFormProps {
   usernameError?: string
   passwordError?: string
-  onSubmit: (event: FormEvent<HTMLFormElement>) => void
+  onSubmit: SubmitHandler<SignInAccount>
 }
 
 const SignInForm = memo(({ usernameError, passwordError, onSubmit }: SignInFormProps) => {
+  const { register, handleSubmit } = useForm<SignInAccount>()
   const [showPassword, setShowPassword] = useState(false)
 
   return (
@@ -50,7 +53,7 @@ const SignInForm = memo(({ usernameError, passwordError, onSubmit }: SignInFormP
         Login to Shop Bag
       </Heading>
       <Stack style={{ marginTop: 0 }} height={['max-content', '545px']}>
-        <form onSubmit={onSubmit}>
+        <form onSubmit={handleSubmit(onSubmit)}>
           <FormControl isInvalid={!!(usernameError || passwordError)}>
             <InputGroup>
               <InputLeftElement
@@ -62,6 +65,7 @@ const SignInForm = memo(({ usernameError, passwordError, onSubmit }: SignInFormP
                 <UserIcon width={['16px', '24px']} height={['16px', '24px']} viewBox='0 0 16 16' />
               </InputLeftElement>
               <Input
+                {...register('username')}
                 data-testid='username'
                 id='username'
                 type='text'
@@ -86,6 +90,7 @@ const SignInForm = memo(({ usernameError, passwordError, onSubmit }: SignInFormP
                 <ClockIcon width={['16px', '24px']} height={['16px', '24px']} viewBox='0 0 16 21' />
               </InputLeftElement>
               <Input
+                {...register('password')}
                 data-testid='password'
                 id='password'
                 type={showPassword ? 'text' : 'password'}
@@ -117,11 +122,7 @@ const SignInForm = memo(({ usernameError, passwordError, onSubmit }: SignInFormP
               </FormErrorMessage>
             )}
             <FormHelperText textAlign='right'>{/* <Link>forgot password?</Link> */}</FormHelperText>
-            <Button
-              type='submit'
-              size={['sm', 'lg']}
-              isDisabled={usernameError !== undefined || passwordError !== undefined}
-            >
+            <Button type='submit' size={['sm', 'lg']}>
               Login
             </Button>
           </FormControl>
