@@ -2,12 +2,7 @@
 
 import type { ReactNode } from 'react'
 import { Box, Center } from '@chakra-ui/react'
-import dynamic from 'next/dynamic'
-import LoadingIndicator from '@components/Common/LoadingIndicator'
-
-const MatchedProvider = dynamic(() => import('@components/Provider/MatchedProvider'), {
-  loading: () => <LoadingIndicator size='lg' />,
-})
+import MatchedProvider from '@components/Provider/MatchedProvider'
 
 export interface IAuthLayoutProps {
   children: ReactNode

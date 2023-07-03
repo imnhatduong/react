@@ -1,12 +1,7 @@
 'use client'
 
-import dynamic from 'next/dynamic'
 import React from 'react'
-import LoadingIndicator from '@components/Common/LoadingIndicator'
-
-const MatchedProvider = dynamic(() => import('@components/Provider/MatchedProvider'), {
-  loading: () => <LoadingIndicator size='lg' />,
-})
+import MatchedProvider from '@components/Provider/MatchedProvider'
 
 const RootLayout = ({ children }: { children: React.ReactNode }) => {
   return (
