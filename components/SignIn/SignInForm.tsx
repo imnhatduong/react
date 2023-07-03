@@ -122,7 +122,7 @@ const SignInForm = memo(({ usernameError, passwordError, onSubmit }: SignInFormP
               </FormErrorMessage>
             )}
             <FormHelperText textAlign='right'>{/* <Link>forgot password?</Link> */}</FormHelperText>
-            <Button type='submit' size={['sm', 'lg']}>
+            <Button type='submit' variant='baseStyle' size={['sm', 'lg']}>
               Login
             </Button>
           </FormControl>
@@ -149,6 +149,7 @@ const SignInForm = memo(({ usernameError, passwordError, onSubmit }: SignInFormP
                 />
               }
               bgColor='red.600'
+              variant='baseStyle'
               mb={['15px', '0']}
               mr={['0', '16px']}
               size={['sm', 'lg']}

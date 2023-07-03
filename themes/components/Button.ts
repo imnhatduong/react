@@ -9,8 +9,8 @@ export const Button: ComponentStyleConfig = {
     bg: 'black',
     color: 'white',
     textTransform: 'capitalize',
-    _focus: {
-      bgColor: 'transparent !important',
+    _hover: {
+      opacity: 0.6,
     },
   },
   // 2. We can add a new button size or extend existing
@@ -45,18 +45,28 @@ export const Button: ComponentStyleConfig = {
       },
     },
     ghost: {
-      colorScheme: 'white',
       bgColor: 'transparent',
-      padding: '0 !important',
-      h: 'max-content !important',
-      justifyContent: 'flex-start',
       _hover: {
         bgColor: 'transparent',
+      },
+    },
+    primary: {
+      bg: 'white',
+      color: 'black',
+      _hover: {
+        opacity: 0.6,
+      },
+    },
+    secondary: {
+      bg: '#E0EBED',
+      color: 'black',
+      _hover: {
+        opacity: 0.6,
       },
     },
   },
   // 6. We can overwrite defaultProps
   defaultProps: {
-    variant: 'sm', // default is solid
+    variant: 'unstyled', // default is solid
   },
 }
