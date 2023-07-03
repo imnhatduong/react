@@ -46,6 +46,9 @@ dependencies:
     version: 9.0.0
 
 devDependencies:
+  '@chakra-ui/storybook-addon':
+    specifier: ^5.0.0
+    version: 5.0.0(@chakra-ui/react@2.7.1)(@storybook/components@7.0.23)(@storybook/manager-api@7.0.23)(@storybook/preview-api@7.0.23)(react-dom@18.2.0)(react@18.2.0)
   '@next/eslint-plugin-next':
     specifier: ^13.4.7
     version: 13.4.7
@@ -85,6 +88,9 @@ devDependencies:
   '@types/react-dom':
     specifier: 18.2.6
     version: 18.2.6
+  '@types/react-test-renderer':
+    specifier: ^18.0.0
+    version: 18.0.0
   '@types/testing-library__jest-dom':
     specifier: ^5.14.6
     version: 5.14.6
@@ -175,6 +181,9 @@ devDependencies:
   storybook:
     specifier: 7.0.23
     version: 7.0.23
+  storybook-addon-next:
+    specifier: ^1.8.0
+    version: 1.8.0(@storybook/addon-actions@7.0.23)(@storybook/addons@7.0.23)(next@13.4.7)(postcss@8.4.24)(react-dom@18.2.0)(react@18.2.0)(webpack@5.88.0)
 
 packages:
   /@adobe/css-tools@4.2.0:
@@ -3351,7 +3360,6 @@ packages:
       '@chakra-ui/transition': 2.0.16(framer-motion@10.12.17)(react@18.2.0)
       framer-motion: 10.12.17(react-dom@18.2.0)(react@18.2.0)
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/alert@2.1.0(@chakra-ui/system@2.5.8)(react@18.2.0):
     resolution:
@@ -3368,14 +3376,12 @@ packages:
       '@chakra-ui/spinner': 2.0.13(@chakra-ui/system@2.5.8)(react@18.2.0)
       '@chakra-ui/system': 2.5.8(@emotion/react@11.11.1)(@emotion/styled@11.11.0)(react@18.2.0)
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/anatomy@2.1.2:
     resolution:
       {
         integrity: sha512-pKfOS/mztc4sUXHNc8ypJ1gPWSolWT770jrgVRfolVbYlki8y5Y+As996zMF6k5lewTu6j9DQequ7Cc9a69IVQ==,
       }
-    dev: false
 
   /@chakra-ui/avatar@2.2.11(@chakra-ui/system@2.5.8)(react@18.2.0):
     resolution:
@@ -3392,7 +3398,6 @@ packages:
       '@chakra-ui/shared-utils': 2.0.5
       '@chakra-ui/system': 2.5.8(@emotion/react@11.11.1)(@emotion/styled@11.11.0)(react@18.2.0)
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/breadcrumb@2.1.5(@chakra-ui/system@2.5.8)(react@18.2.0):
     resolution:
@@ -3408,7 +3413,6 @@ packages:
       '@chakra-ui/shared-utils': 2.0.5
       '@chakra-ui/system': 2.5.8(@emotion/react@11.11.1)(@emotion/styled@11.11.0)(react@18.2.0)
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/breakpoint-utils@2.0.8:
     resolution:
@@ -3417,7 +3421,6 @@ packages:
       }
     dependencies:
       '@chakra-ui/shared-utils': 2.0.5
-    dev: false
 
   /@chakra-ui/button@2.0.18(@chakra-ui/system@2.5.8)(react@18.2.0):
     resolution:
@@ -3434,7 +3437,6 @@ packages:
       '@chakra-ui/spinner': 2.0.13(@chakra-ui/system@2.5.8)(react@18.2.0)
       '@chakra-ui/system': 2.5.8(@emotion/react@11.11.1)(@emotion/styled@11.11.0)(react@18.2.0)
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/card@2.1.6(@chakra-ui/system@2.5.8)(react@18.2.0):
     resolution:
@@ -3448,7 +3450,6 @@ packages:
       '@chakra-ui/shared-utils': 2.0.5
       '@chakra-ui/system': 2.5.8(@emotion/react@11.11.1)(@emotion/styled@11.11.0)(react@18.2.0)
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/checkbox@2.2.15(@chakra-ui/system@2.5.8)(react@18.2.0):
     resolution:
@@ -3472,7 +3473,6 @@ packages:
       '@chakra-ui/visually-hidden': 2.0.15(@chakra-ui/system@2.5.8)(react@18.2.0)
       '@zag-js/focus-visible': 0.2.2
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/clickable@2.0.14(react@18.2.0):
     resolution:
@@ -3485,7 +3485,6 @@ packages:
       '@chakra-ui/react-use-merge-refs': 2.0.7(react@18.2.0)
       '@chakra-ui/shared-utils': 2.0.5
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/close-button@2.0.17(@chakra-ui/system@2.5.8)(react@18.2.0):
     resolution:
@@ -3499,7 +3498,6 @@ packages:
       '@chakra-ui/icon': 3.0.16(@chakra-ui/system@2.5.8)(react@18.2.0)
       '@chakra-ui/system': 2.5.8(@emotion/react@11.11.1)(@emotion/styled@11.11.0)(react@18.2.0)
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/color-mode@2.1.12(react@18.2.0):
     resolution:
@@ -3511,7 +3509,6 @@ packages:
     dependencies:
       '@chakra-ui/react-use-safe-layout-effect': 2.0.5(react@18.2.0)
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/control-box@2.0.13(@chakra-ui/system@2.5.8)(react@18.2.0):
     resolution:
@@ -3524,7 +3521,6 @@ packages:
     dependencies:
       '@chakra-ui/system': 2.5.8(@emotion/react@11.11.1)(@emotion/styled@11.11.0)(react@18.2.0)
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/counter@2.0.14(react@18.2.0):
     resolution:
@@ -3538,7 +3534,6 @@ packages:
       '@chakra-ui/react-use-callback-ref': 2.0.7(react@18.2.0)
       '@chakra-ui/shared-utils': 2.0.5
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/css-reset@2.1.2(@emotion/react@11.11.1)(react@18.2.0):
     resolution:
@@ -3551,7 +3546,6 @@ packages:
     dependencies:
       '@emotion/react': 11.11.1(@types/react@18.2.14)(react@18.2.0)
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/descendant@3.0.14(react@18.2.0):
     resolution:
@@ -3564,14 +3558,12 @@ packages:
       '@chakra-ui/react-context': 2.0.8(react@18.2.0)
       '@chakra-ui/react-use-merge-refs': 2.0.7(react@18.2.0)
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/dom-utils@2.1.0:
     resolution:
       {
         integrity: sha512-ZmF2qRa1QZ0CMLU8M1zCfmw29DmPNtfjR9iTo74U5FPr3i1aoAh7fbJ4qAlZ197Xw9eAW28tvzQuoVWeL5C7fQ==,
       }
-    dev: false
 
   /@chakra-ui/editable@3.0.0(@chakra-ui/system@2.5.8)(react@18.2.0):
     resolution:
@@ -3593,14 +3585,12 @@ packages:
       '@chakra-ui/shared-utils': 2.0.5
       '@chakra-ui/system': 2.5.8(@emotion/react@11.11.1)(@emotion/styled@11.11.0)(react@18.2.0)
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/event-utils@2.0.8:
     resolution:
       {
         integrity: sha512-IGM/yGUHS+8TOQrZGpAKOJl/xGBrmRYJrmbHfUE7zrG3PpQyXvbLDP1M+RggkCFVgHlJi2wpYIf0QtQlU0XZfw==,
       }
-    dev: false
 
   /@chakra-ui/focus-lock@2.0.17(@types/react@18.2.14)(react@18.2.0):
     resolution:
@@ -3615,7 +3605,6 @@ packages:
       react-focus-lock: 2.9.4(@types/react@18.2.14)(react@18.2.0)
     transitivePeerDependencies:
       - '@types/react'
-    dev: false
 
   /@chakra-ui/form-control@2.0.18(@chakra-ui/system@2.5.8)(react@18.2.0):
     resolution:
@@ -3633,7 +3622,6 @@ packages:
       '@chakra-ui/shared-utils': 2.0.5
       '@chakra-ui/system': 2.5.8(@emotion/react@11.11.1)(@emotion/styled@11.11.0)(react@18.2.0)
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/hooks@2.2.0(react@18.2.0):
     resolution:
@@ -3648,7 +3636,6 @@ packages:
       compute-scroll-into-view: 1.0.20
       copy-to-clipboard: 3.3.3
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/icon@3.0.16(@chakra-ui/system@2.5.8)(react@18.2.0):
     resolution:
@@ -3662,7 +3649,6 @@ packages:
       '@chakra-ui/shared-utils': 2.0.5
       '@chakra-ui/system': 2.5.8(@emotion/react@11.11.1)(@emotion/styled@11.11.0)(react@18.2.0)
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/icons@2.0.19(@chakra-ui/system@2.5.8)(react@18.2.0):
     resolution:
@@ -3691,7 +3677,6 @@ packages:
       '@chakra-ui/shared-utils': 2.0.5
       '@chakra-ui/system': 2.5.8(@emotion/react@11.11.1)(@emotion/styled@11.11.0)(react@18.2.0)
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/input@2.0.22(@chakra-ui/system@2.5.8)(react@18.2.0):
     resolution:
@@ -3709,7 +3694,6 @@ packages:
       '@chakra-ui/shared-utils': 2.0.5
       '@chakra-ui/system': 2.5.8(@emotion/react@11.11.1)(@emotion/styled@11.11.0)(react@18.2.0)
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/layout@2.2.0(@chakra-ui/system@2.5.8)(react@18.2.0):
     resolution:
@@ -3728,14 +3712,12 @@ packages:
       '@chakra-ui/shared-utils': 2.0.5
       '@chakra-ui/system': 2.5.8(@emotion/react@11.11.1)(@emotion/styled@11.11.0)(react@18.2.0)
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/lazy-utils@2.0.5:
     resolution:
       {
         integrity: sha512-UULqw7FBvcckQk2n3iPO56TMJvDsNv0FKZI6PlUNJVaGsPbsYxK/8IQ60vZgaTVPtVcjY6BE+y6zg8u9HOqpyg==,
       }
-    dev: false
 
   /@chakra-ui/live-region@2.0.13(react@18.2.0):
     resolution:
@@ -3746,7 +3728,6 @@ packages:
       react: '>=18'
     dependencies:
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/media-query@3.2.12(@chakra-ui/system@2.5.8)(react@18.2.0):
     resolution:
@@ -3762,7 +3743,6 @@ packages:
       '@chakra-ui/shared-utils': 2.0.5
       '@chakra-ui/system': 2.5.8(@emotion/react@11.11.1)(@emotion/styled@11.11.0)(react@18.2.0)
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/menu@2.1.15(@chakra-ui/system@2.5.8)(framer-motion@10.12.17)(react@18.2.0):
     resolution:
@@ -3792,7 +3772,6 @@ packages:
       '@chakra-ui/transition': 2.0.16(framer-motion@10.12.17)(react@18.2.0)
       framer-motion: 10.12.17(react-dom@18.2.0)(react@18.2.0)
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/modal@2.2.12(@chakra-ui/system@2.5.8)(@types/react@18.2.14)(framer-motion@10.12.17)(react-dom@18.2.0)(react@18.2.0):
     resolution:
@@ -3821,7 +3800,6 @@ packages:
       react-remove-scroll: 2.5.6(@types/react@18.2.14)(react@18.2.0)
     transitivePeerDependencies:
       - '@types/react'
-    dev: false
 
   /@chakra-ui/next-js@2.1.4(@chakra-ui/react@2.7.1)(@emotion/react@11.11.1)(next@13.4.7)(react@18.2.0):
     resolution:
@@ -3864,21 +3842,18 @@ packages:
       '@chakra-ui/shared-utils': 2.0.5
       '@chakra-ui/system': 2.5.8(@emotion/react@11.11.1)(@emotion/styled@11.11.0)(react@18.2.0)
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/number-utils@2.0.7:
     resolution:
       {
         integrity: sha512-yOGxBjXNvLTBvQyhMDqGU0Oj26s91mbAlqKHiuw737AXHt0aPllOthVUqQMeaYLwLCjGMg0jtI7JReRzyi94Dg==,
       }
-    dev: false
 
   /@chakra-ui/object-utils@2.1.0:
     resolution:
       {
         integrity: sha512-tgIZOgLHaoti5PYGPTwK3t/cqtcycW0owaiOXoZOcpwwX/vlVb+H1jFsQyWiiwQVPt9RkoSLtxzXamx+aHH+bQ==,
       }
-    dev: false
 
   /@chakra-ui/pin-input@2.0.20(@chakra-ui/system@2.5.8)(react@18.2.0):
     resolution:
@@ -3897,7 +3872,6 @@ packages:
       '@chakra-ui/shared-utils': 2.0.5
       '@chakra-ui/system': 2.5.8(@emotion/react@11.11.1)(@emotion/styled@11.11.0)(react@18.2.0)
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/popover@2.1.12(@chakra-ui/system@2.5.8)(framer-motion@10.12.17)(react@18.2.0):
     resolution:
@@ -3923,7 +3897,6 @@ packages:
       '@chakra-ui/system': 2.5.8(@emotion/react@11.11.1)(@emotion/styled@11.11.0)(react@18.2.0)
       framer-motion: 10.12.17(react-dom@18.2.0)(react@18.2.0)
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/popper@3.0.14(react@18.2.0):
     resolution:
@@ -3937,7 +3910,6 @@ packages:
       '@chakra-ui/react-use-merge-refs': 2.0.7(react@18.2.0)
       '@popperjs/core': 2.11.8
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/portal@2.0.16(react-dom@18.2.0)(react@18.2.0):
     resolution:
@@ -3952,7 +3924,6 @@ packages:
       '@chakra-ui/react-use-safe-layout-effect': 2.0.5(react@18.2.0)
       react: 18.2.0
       react-dom: 18.2.0(react@18.2.0)
-    dev: false
 
   /@chakra-ui/progress@2.1.6(@chakra-ui/system@2.5.8)(react@18.2.0):
     resolution:
@@ -3966,7 +3937,6 @@ packages:
       '@chakra-ui/react-context': 2.0.8(react@18.2.0)
       '@chakra-ui/system': 2.5.8(@emotion/react@11.11.1)(@emotion/styled@11.11.0)(react@18.2.0)
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/provider@2.3.0(@emotion/react@11.11.1)(@emotion/styled@11.11.0)(react-dom@18.2.0)(react@18.2.0):
     resolution:
@@ -3988,7 +3958,6 @@ packages:
       '@emotion/styled': 11.11.0(@emotion/react@11.11.1)(@types/react@18.2.14)(react@18.2.0)
       react: 18.2.0
       react-dom: 18.2.0(react@18.2.0)
-    dev: false
 
   /@chakra-ui/radio@2.0.22(@chakra-ui/system@2.5.8)(react@18.2.0):
     resolution:
@@ -4007,7 +3976,6 @@ packages:
       '@chakra-ui/system': 2.5.8(@emotion/react@11.11.1)(@emotion/styled@11.11.0)(react@18.2.0)
       '@zag-js/focus-visible': 0.2.2
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/react-children-utils@2.0.6(react@18.2.0):
     resolution:
@@ -4018,7 +3986,6 @@ packages:
       react: '>=18'
     dependencies:
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/react-context@2.0.8(react@18.2.0):
     resolution:
@@ -4029,7 +3996,6 @@ packages:
       react: '>=18'
     dependencies:
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/react-env@3.0.0(react@18.2.0):
     resolution:
@@ -4041,7 +4007,6 @@ packages:
     dependencies:
       '@chakra-ui/react-use-safe-layout-effect': 2.0.5(react@18.2.0)
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/react-types@2.0.7(react@18.2.0):
     resolution:
@@ -4052,7 +4017,6 @@ packages:
       react: '>=18'
     dependencies:
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/react-use-animation-state@2.0.9(react@18.2.0):
     resolution:
@@ -4065,7 +4029,6 @@ packages:
       '@chakra-ui/dom-utils': 2.1.0
       '@chakra-ui/react-use-event-listener': 2.0.7(react@18.2.0)
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/react-use-callback-ref@2.0.7(react@18.2.0):
     resolution:
@@ -4076,7 +4039,6 @@ packages:
       react: '>=18'
     dependencies:
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/react-use-controllable-state@2.0.8(react@18.2.0):
     resolution:
@@ -4088,7 +4050,6 @@ packages:
     dependencies:
       '@chakra-ui/react-use-callback-ref': 2.0.7(react@18.2.0)
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/react-use-disclosure@2.0.8(react@18.2.0):
     resolution:
@@ -4100,7 +4061,6 @@ packages:
     dependencies:
       '@chakra-ui/react-use-callback-ref': 2.0.7(react@18.2.0)
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/react-use-event-listener@2.0.7(react@18.2.0):
     resolution:
@@ -4112,7 +4072,6 @@ packages:
     dependencies:
       '@chakra-ui/react-use-callback-ref': 2.0.7(react@18.2.0)
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/react-use-focus-effect@2.0.11(react@18.2.0):
     resolution:
@@ -4127,7 +4086,6 @@ packages:
       '@chakra-ui/react-use-safe-layout-effect': 2.0.5(react@18.2.0)
       '@chakra-ui/react-use-update-effect': 2.0.7(react@18.2.0)
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/react-use-focus-on-pointer-down@2.0.6(react@18.2.0):
     resolution:
@@ -4139,7 +4097,6 @@ packages:
     dependencies:
       '@chakra-ui/react-use-event-listener': 2.0.7(react@18.2.0)
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/react-use-interval@2.0.5(react@18.2.0):
     resolution:
@@ -4151,7 +4108,6 @@ packages:
     dependencies:
       '@chakra-ui/react-use-callback-ref': 2.0.7(react@18.2.0)
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/react-use-latest-ref@2.0.5(react@18.2.0):
     resolution:
@@ -4162,7 +4118,6 @@ packages:
       react: '>=18'
     dependencies:
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/react-use-merge-refs@2.0.7(react@18.2.0):
     resolution:
@@ -4173,7 +4128,6 @@ packages:
       react: '>=18'
     dependencies:
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/react-use-outside-click@2.1.0(react@18.2.0):
     resolution:
@@ -4185,7 +4139,6 @@ packages:
     dependencies:
       '@chakra-ui/react-use-callback-ref': 2.0.7(react@18.2.0)
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/react-use-pan-event@2.0.9(react@18.2.0):
     resolution:
@@ -4199,7 +4152,6 @@ packages:
       '@chakra-ui/react-use-latest-ref': 2.0.5(react@18.2.0)
       framesync: 6.1.2
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/react-use-previous@2.0.5(react@18.2.0):
     resolution:
@@ -4210,7 +4162,6 @@ packages:
       react: '>=18'
     dependencies:
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/react-use-safe-layout-effect@2.0.5(react@18.2.0):
     resolution:
@@ -4221,7 +4172,6 @@ packages:
       react: '>=18'
     dependencies:
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/react-use-size@2.0.10(react@18.2.0):
     resolution:
@@ -4233,7 +4183,6 @@ packages:
     dependencies:
       '@zag-js/element-size': 0.3.2
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/react-use-timeout@2.0.5(react@18.2.0):
     resolution:
@@ -4245,7 +4194,6 @@ packages:
     dependencies:
       '@chakra-ui/react-use-callback-ref': 2.0.7(react@18.2.0)
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/react-use-update-effect@2.0.7(react@18.2.0):
     resolution:
@@ -4256,7 +4204,6 @@ packages:
       react: '>=18'
     dependencies:
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/react-utils@2.0.12(react@18.2.0):
     resolution:
@@ -4268,7 +4215,6 @@ packages:
     dependencies:
       '@chakra-ui/utils': 2.0.15
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/react@2.7.1(@emotion/react@11.11.1)(@emotion/styled@11.11.0)(@types/react@18.2.14)(framer-motion@10.12.17)(react-dom@18.2.0)(react@18.2.0):
     resolution:
@@ -4342,7 +4288,6 @@ packages:
       react-dom: 18.2.0(react@18.2.0)
     transitivePeerDependencies:
       - '@types/react'
-    dev: false
 
   /@chakra-ui/select@2.0.19(@chakra-ui/system@2.5.8)(react@18.2.0):
     resolution:
@@ -4357,14 +4302,12 @@ packages:
       '@chakra-ui/shared-utils': 2.0.5
       '@chakra-ui/system': 2.5.8(@emotion/react@11.11.1)(@emotion/styled@11.11.0)(react@18.2.0)
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/shared-utils@2.0.5:
     resolution:
       {
         integrity: sha512-4/Wur0FqDov7Y0nCXl7HbHzCg4aq86h+SXdoUeuCMD3dSj7dpsVnStLYhng1vxvlbUnLpdF4oz5Myt3i/a7N3Q==,
       }
-    dev: false
 
   /@chakra-ui/skeleton@2.0.24(@chakra-ui/system@2.5.8)(react@18.2.0):
     resolution:
@@ -4380,7 +4323,6 @@ packages:
       '@chakra-ui/shared-utils': 2.0.5
       '@chakra-ui/system': 2.5.8(@emotion/react@11.11.1)(@emotion/styled@11.11.0)(react@18.2.0)
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/skip-nav@2.0.15(@chakra-ui/system@2.5.8)(react@18.2.0):
     resolution:
@@ -4393,7 +4335,6 @@ packages:
     dependencies:
       '@chakra-ui/system': 2.5.8(@emotion/react@11.11.1)(@emotion/styled@11.11.0)(react@18.2.0)
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/slider@2.0.25(@chakra-ui/system@2.5.8)(react@18.2.0):
     resolution:
@@ -4416,7 +4357,6 @@ packages:
       '@chakra-ui/react-use-update-effect': 2.0.7(react@18.2.0)
       '@chakra-ui/system': 2.5.8(@emotion/react@11.11.1)(@emotion/styled@11.11.0)(react@18.2.0)
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/spinner@2.0.13(@chakra-ui/system@2.5.8)(react@18.2.0):
     resolution:
@@ -4430,7 +4370,6 @@ packages:
       '@chakra-ui/shared-utils': 2.0.5
       '@chakra-ui/system': 2.5.8(@emotion/react@11.11.1)(@emotion/styled@11.11.0)(react@18.2.0)
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/stat@2.0.18(@chakra-ui/system@2.5.8)(react@18.2.0):
     resolution:
@@ -4446,7 +4385,6 @@ packages:
       '@chakra-ui/shared-utils': 2.0.5
       '@chakra-ui/system': 2.5.8(@emotion/react@11.11.1)(@emotion/styled@11.11.0)(react@18.2.0)
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/stepper@2.2.0(@chakra-ui/system@2.5.8)(react@18.2.0):
     resolution:
@@ -4462,7 +4400,32 @@ packages:
       '@chakra-ui/shared-utils': 2.0.5
       '@chakra-ui/system': 2.5.8(@emotion/react@11.11.1)(@emotion/styled@11.11.0)(react@18.2.0)
       react: 18.2.0
-    dev: false
+
+  /@chakra-ui/storybook-addon@5.0.0(@chakra-ui/react@2.7.1)(@storybook/components@7.0.23)(@storybook/manager-api@7.0.23)(@storybook/preview-api@7.0.23)(react-dom@18.2.0)(react@18.2.0):
+    resolution:
+      {
+        integrity: sha512-Nief7gz/0/Pjbzwg7YxvFTn6jlVV/XH4b+86Vv2tbrLKUxmomNifYr3m0EBO/FNbb7JIiINPT/jxxJ5AZ6byVg==,
+      }
+    peerDependencies:
+      '@chakra-ui/react': '>=2.0.0'
+      '@storybook/components': '>=7.0.12'
+      '@storybook/manager-api': '>=7.0.12'
+      '@storybook/preview-api': '>=7.0.12'
+      react: '>=16.8.x'
+      react-dom: '*'
+    peerDependenciesMeta:
+      react:
+        optional: true
+      react-dom:
+        optional: true
+    dependencies:
+      '@chakra-ui/react': 2.7.1(@emotion/react@11.11.1)(@emotion/styled@11.11.0)(@types/react@18.2.14)(framer-motion@10.12.17)(react-dom@18.2.0)(react@18.2.0)
+      '@storybook/components': 7.0.23(react-dom@18.2.0)(react@18.2.0)
+      '@storybook/manager-api': 7.0.23(react-dom@18.2.0)(react@18.2.0)
+      '@storybook/preview-api': 7.0.23
+      react: 18.2.0
+      react-dom: 18.2.0(react@18.2.0)
+    dev: true
 
   /@chakra-ui/styled-system@2.9.1:
     resolution:
@@ -4473,7 +4436,6 @@ packages:
       '@chakra-ui/shared-utils': 2.0.5
       csstype: 3.1.2
       lodash.mergewith: 4.6.2
-    dev: false
 
   /@chakra-ui/switch@2.0.27(@chakra-ui/system@2.5.8)(framer-motion@10.12.17)(react@18.2.0):
     resolution:
@@ -4490,7 +4452,6 @@ packages:
       '@chakra-ui/system': 2.5.8(@emotion/react@11.11.1)(@emotion/styled@11.11.0)(react@18.2.0)
       framer-motion: 10.12.17(react-dom@18.2.0)(react@18.2.0)
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/system@2.5.8(@emotion/react@11.11.1)(@emotion/styled@11.11.0)(react@18.2.0):
     resolution:
@@ -4512,7 +4473,6 @@ packages:
       '@emotion/styled': 11.11.0(@emotion/react@11.11.1)(@types/react@18.2.14)(react@18.2.0)
       react: 18.2.0
       react-fast-compare: 3.2.1
-    dev: false
 
   /@chakra-ui/table@2.0.17(@chakra-ui/system@2.5.8)(react@18.2.0):
     resolution:
@@ -4527,7 +4487,6 @@ packages:
       '@chakra-ui/shared-utils': 2.0.5
       '@chakra-ui/system': 2.5.8(@emotion/react@11.11.1)(@emotion/styled@11.11.0)(react@18.2.0)
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/tabs@2.1.9(@chakra-ui/system@2.5.8)(react@18.2.0):
     resolution:
@@ -4549,7 +4508,6 @@ packages:
       '@chakra-ui/shared-utils': 2.0.5
       '@chakra-ui/system': 2.5.8(@emotion/react@11.11.1)(@emotion/styled@11.11.0)(react@18.2.0)
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/tag@3.0.0(@chakra-ui/system@2.5.8)(react@18.2.0):
     resolution:
@@ -4564,7 +4522,6 @@ packages:
       '@chakra-ui/react-context': 2.0.8(react@18.2.0)
       '@chakra-ui/system': 2.5.8(@emotion/react@11.11.1)(@emotion/styled@11.11.0)(react@18.2.0)
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/textarea@2.0.19(@chakra-ui/system@2.5.8)(react@18.2.0):
     resolution:
@@ -4579,7 +4536,6 @@ packages:
       '@chakra-ui/shared-utils': 2.0.5
       '@chakra-ui/system': 2.5.8(@emotion/react@11.11.1)(@emotion/styled@11.11.0)(react@18.2.0)
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/theme-tools@2.0.18(@chakra-ui/styled-system@2.9.1):
     resolution:
@@ -4593,7 +4549,6 @@ packages:
       '@chakra-ui/shared-utils': 2.0.5
       '@chakra-ui/styled-system': 2.9.1
       color2k: 2.0.2
-    dev: false
 
   /@chakra-ui/theme-utils@2.0.18:
     resolution:
@@ -4605,7 +4560,6 @@ packages:
       '@chakra-ui/styled-system': 2.9.1
       '@chakra-ui/theme': 3.1.2(@chakra-ui/styled-system@2.9.1)
       lodash.mergewith: 4.6.2
-    dev: false
 
   /@chakra-ui/theme@3.1.2(@chakra-ui/styled-system@2.9.1):
     resolution:
@@ -4619,7 +4573,6 @@ packages:
       '@chakra-ui/shared-utils': 2.0.5
       '@chakra-ui/styled-system': 2.9.1
       '@chakra-ui/theme-tools': 2.0.18(@chakra-ui/styled-system@2.9.1)
-    dev: false
 
   /@chakra-ui/toast@6.1.4(@chakra-ui/system@2.5.8)(framer-motion@10.12.17)(react-dom@18.2.0)(react@18.2.0):
     resolution:
@@ -4645,7 +4598,6 @@ packages:
       framer-motion: 10.12.17(react-dom@18.2.0)(react@18.2.0)
       react: 18.2.0
       react-dom: 18.2.0(react@18.2.0)
-    dev: false
 
   /@chakra-ui/tooltip@2.2.9(@chakra-ui/system@2.5.8)(framer-motion@10.12.17)(react-dom@18.2.0)(react@18.2.0):
     resolution:
@@ -4670,7 +4622,6 @@ packages:
       framer-motion: 10.12.17(react-dom@18.2.0)(react@18.2.0)
       react: 18.2.0
       react-dom: 18.2.0(react@18.2.0)
-    dev: false
 
   /@chakra-ui/transition@2.0.16(framer-motion@10.12.17)(react@18.2.0):
     resolution:
@@ -4684,7 +4635,6 @@ packages:
       '@chakra-ui/shared-utils': 2.0.5
       framer-motion: 10.12.17(react-dom@18.2.0)(react@18.2.0)
       react: 18.2.0
-    dev: false
 
   /@chakra-ui/utils@2.0.15:
     resolution:
@@ -4696,7 +4646,6 @@ packages:
       css-box-model: 1.2.1
       framesync: 6.1.2
       lodash.mergewith: 4.6.2
-    dev: false
 
   /@chakra-ui/visually-hidden@2.0.15(@chakra-ui/system@2.5.8)(react@18.2.0):
     resolution:
@@ -4709,7 +4658,6 @@ packages:
     dependencies:
       '@chakra-ui/system': 2.5.8(@emotion/react@11.11.1)(@emotion/styled@11.11.0)(react@18.2.0)
       react: 18.2.0
-    dev: false
 
   /@colors/colors@1.5.0:
     resolution:
@@ -4746,7 +4694,6 @@ packages:
       find-root: 1.1.0
       source-map: 0.5.7
       stylis: 4.2.0
-    dev: false
 
   /@emotion/cache@11.11.0:
     resolution:
@@ -4759,14 +4706,12 @@ packages:
       '@emotion/utils': 1.2.1
       '@emotion/weak-memoize': 0.3.1
       stylis: 4.2.0
-    dev: false
 
   /@emotion/hash@0.9.1:
     resolution:
       {
         integrity: sha512-gJB6HLm5rYwSLI6PQa+X1t5CFGrv1J1TWG+sOyMCeKz2ojaj6Fnl/rZEspogG+cvqbt4AE/2eIyD2QfLKTBNlQ==,
       }
-    dev: false
 
   /@emotion/is-prop-valid@0.8.8:
     resolution:
@@ -4776,7 +4721,6 @@ packages:
     requiresBuild: true
     dependencies:
       '@emotion/memoize': 0.7.4
-    dev: false
     optional: true
 
   /@emotion/is-prop-valid@1.2.1:
@@ -4786,14 +4730,12 @@ packages:
       }
     dependencies:
       '@emotion/memoize': 0.8.1
-    dev: false
 
   /@emotion/memoize@0.7.4:
     resolution:
       {
         integrity: sha512-Ja/Vfqe3HpuzRsG1oBtWTHk2PGZ7GR+2Vz5iYGelAw8dx32K0y7PjVuxK6z1nMpZOqAFsRUPCkK1YjJ56qJlgw==,
       }
-    dev: false
     optional: true
 
   /@emotion/memoize@0.8.1:
@@ -4801,7 +4743,6 @@ packages:
       {
         integrity: sha512-W2P2c/VRW1/1tLox0mVUalvnWXxavmv/Oum2aPsRcoDJuob75FC3Y8FbpfLwUegRcxINtGUMPq0tFCvYNTBXNA==,
       }
-    dev: false
 
   /@emotion/react@11.11.1(@types/react@18.2.14)(react@18.2.0):
     resolution:
@@ -4825,7 +4766,6 @@ packages:
       '@types/react': 18.2.14
       hoist-non-react-statics: 3.3.2
       react: 18.2.0
-    dev: false
 
   /@emotion/serialize@1.1.2:
     resolution:
@@ -4838,14 +4778,12 @@ packages:
       '@emotion/unitless': 0.8.1
       '@emotion/utils': 1.2.1
       csstype: 3.1.2
-    dev: false
 
   /@emotion/sheet@1.2.2:
     resolution:
       {
         integrity: sha512-0QBtGvaqtWi+nx6doRwDdBIzhNdZrXUppvTM4dtZZWEGTXL/XE/yJxLMGlDT1Gt+UHH5IX1n+jkXyytE/av7OA==,
       }
-    dev: false
 
   /@emotion/styled@11.11.0(@emotion/react@11.11.1)(@types/react@18.2.14)(react@18.2.0):
     resolution:
@@ -4869,14 +4807,12 @@ packages:
       '@emotion/utils': 1.2.1
       '@types/react': 18.2.14
       react: 18.2.0
-    dev: false
 
   /@emotion/unitless@0.8.1:
     resolution:
       {
         integrity: sha512-KOEGMu6dmJZtpadb476IsZBclKvILjopjUii3V+7MnXIQCYh8W3NgNcgwo21n9LXZX6EDIKvqfjYxXebDwxKmQ==,
       }
-    dev: false
 
   /@emotion/use-insertion-effect-with-fallbacks@1.0.1(react@18.2.0):
     resolution:
@@ -4893,14 +4829,12 @@ packages:
       {
         integrity: sha512-Y2tGf3I+XVnajdItskUCn6LX+VUDmP6lTL4fcqsXAv43dnlbZiuW4MWQW38rW/BVWSE7Q/7+XQocmpnRYILUmg==,
       }
-    dev: false
 
   /@emotion/weak-memoize@0.3.1:
     resolution:
       {
         integrity: sha512-EsBwpc7hBUJWAsNPBmJy4hxWx12v6bshQsldrVmjxJoc3isbxhOrF2IcCpaXxfvq03NwkI7sbsOLXbYuqF/8Ww==,
       }
-    dev: false
 
   /@esbuild/android-arm64@0.17.19:
     resolution:
@@ -5844,7 +5778,6 @@ packages:
       {
         integrity: sha512-P1st0aksCrn9sGZhp8GMYwBnQsbvAWsZAX44oXNNvLHGqAOcoVxmjZiohstwQ7SqKnbR47akdNi+uleWD8+g6A==,
       }
-    dev: false
 
   /@rushstack/eslint-patch@1.3.2:
     resolution:
@@ -7501,7 +7434,6 @@ packages:
       }
     dependencies:
       '@types/lodash': 4.14.195
-    dev: false
 
   /@types/lodash@4.14.195:
     resolution:
@@ -7626,6 +7558,15 @@ packages:
     resolution:
       {
         integrity: sha512-2et4PDvg6PVCyS7fuTc4gPoksV58bW0RwSxWKcPRcHZf0PRUGq03TKcD/rUHe3azfV6/5/biUBJw+HhCQjaP0A==,
+      }
+    dependencies:
+      '@types/react': 18.2.14
+    dev: true
+
+  /@types/react-test-renderer@18.0.0:
+    resolution:
+      {
+        integrity: sha512-C7/5FBJ3g3sqUahguGi03O79b8afNeSD6T8/GU50oQrJCU0bVCCGQHaGKUbg2Ce8VQEEqTw8/HiS6lXHHdgkdQ==,
       }
     dependencies:
       '@types/react': 18.2.14
@@ -8090,14 +8031,12 @@ packages:
       {
         integrity: sha512-bVvvigUGvAuj7PCkE5AbzvTJDTw5f3bg9nQdv+ErhVN8SfPPppLJEmmWdxqsRzrHXgx8ypJt/+Ty0kjtISVDsQ==,
       }
-    dev: false
 
   /@zag-js/focus-visible@0.2.2:
     resolution:
       {
         integrity: sha512-0j2gZq8HiZ51z4zNnSkF1iSkqlwRDvdH+son3wHdoz+7IUdMN/5Exd4TxMJ+gq2Of1DiXReYLL9qqh2PdQ4wgA==,
       }
-    dev: false
 
   /abab@2.0.6:
     resolution:
@@ -8445,7 +8384,6 @@ packages:
     engines: { node: '>=10' }
     dependencies:
       tslib: 2.5.3
-    dev: false
 
   /aria-query@5.1.3:
     resolution:
@@ -9648,7 +9586,6 @@ packages:
       {
         integrity: sha512-kJhwH5nAwb34tmyuqq/lgjEKzlFXn1U99NlnB6Ws4qVaERcRUYeYP1cBw6BJ4vxaWStAUEef4WMr7WjOCnBt8w==,
       }
-    dev: false
 
   /colorette@2.0.20:
     resolution:
@@ -9745,7 +9682,6 @@ packages:
       {
         integrity: sha512-UCB0ioiyj8CRjtrvaceBLqqhZCVP+1B8+NWQhmdsm0VXOJtobBCf1dBQmebCCo34qZmUwZfIH2MZLqNHazrfjg==,
       }
-    dev: false
 
   /concat-map@0.0.1:
     resolution:
@@ -9848,7 +9784,6 @@ packages:
       }
     dependencies:
       toggle-selection: 1.0.6
-    dev: false
 
   /core-js-compat@3.31.0:
     resolution:
@@ -9983,7 +9918,6 @@ packages:
       }
     dependencies:
       tiny-invariant: 1.3.1
-    dev: false
 
   /css-loader@6.8.1(webpack@5.88.0):
     resolution:
@@ -10342,7 +10276,6 @@ packages:
       {
         integrity: sha512-ypdmJU/TbBby2Dxibuv7ZLW3Bs1QEmM7nHjEANfohJLvE0XVujisn1qPJcZxg+qDucsr+bP6fLD1rPS3AhJ7EQ==,
       }
-    dev: false
 
   /detect-package-manager@2.0.1:
     resolution:
@@ -11969,7 +11902,6 @@ packages:
       {
         integrity: sha512-NKfW6bec6GfKc0SGx1e07QZY9PE99u0Bft/0rzSD5k3sO/vwkVUpDUKVm5Gpp5Ue3YfShPFTX2070tDs5kB9Ng==,
       }
-    dev: false
 
   /find-up@3.0.0:
     resolution:
@@ -12037,7 +11969,6 @@ packages:
     engines: { node: '>=10' }
     dependencies:
       tslib: 2.5.3
-    dev: false
 
   /for-each@0.3.3:
     resolution:
@@ -12140,7 +12071,6 @@ packages:
       tslib: 2.5.3
     optionalDependencies:
       '@emotion/is-prop-valid': 0.8.8
-    dev: false
 
   /framesync@6.1.2:
     resolution:
@@ -12149,7 +12079,6 @@ packages:
       }
     dependencies:
       tslib: 2.4.0
-    dev: false
 
   /fresh@0.5.2:
     resolution:
@@ -12302,7 +12231,6 @@ packages:
         integrity: sha512-FJhYRoDaiatfEkUK8HKlicmu/3SGFD51q3itKDGoSTysQJBnfOcxU5GxnhE1E6soB76MbT0MBtnKJuXyAx+96Q==,
       }
     engines: { node: '>=6' }
-    dev: false
 
   /get-npm-tarball-url@2.0.3:
     resolution:
@@ -12706,7 +12634,6 @@ packages:
       }
     dependencies:
       react-is: 16.13.1
-    dev: false
 
   /hosted-git-info@2.8.9:
     resolution:
@@ -13029,7 +12956,6 @@ packages:
       }
     dependencies:
       loose-envify: 1.4.0
-    dev: false
 
   /ip@2.0.0:
     resolution:
@@ -14550,7 +14476,6 @@ packages:
       {
         integrity: sha512-GK3g5RPZWTRSeLSpgP8Xhra+pnjBC56q9FZYe1d5RN3TJ35dbkGy3YqBSMbyCrlbi+CM9Z3Jk5yTL7RCsqboyQ==,
       }
-    dev: false
 
   /lodash@4.17.21:
     resolution:
@@ -16263,7 +16188,6 @@ packages:
     dependencies:
       '@babel/runtime': 7.22.5
       react: 18.2.0
-    dev: false
 
   /react-colorful@5.6.1(react-dom@18.2.0)(react@18.2.0):
     resolution:
@@ -16344,7 +16268,6 @@ packages:
       {
         integrity: sha512-xTYf9zFim2pEif/Fw16dBiXpe0hoy5PxcD8+OwBnTtNLfIm3g6WxhKNurY+6OmdH1u6Ta/W/Vl6vjbYP1MFnDg==,
       }
-    dev: false
 
   /react-focus-lock@2.9.4(@types/react@18.2.14)(react@18.2.0):
     resolution:
@@ -16366,7 +16289,6 @@ packages:
       react-clientside-effect: 1.2.6(react@18.2.0)
       use-callback-ref: 1.3.0(@types/react@18.2.14)(react@18.2.0)
       use-sidecar: 1.1.2(@types/react@18.2.14)(react@18.2.0)
-    dev: false
 
   /react-hook-form@7.45.1(react@18.2.0):
     resolution:
@@ -16443,7 +16365,6 @@ packages:
       react: 18.2.0
       react-style-singleton: 2.2.1(@types/react@18.2.14)(react@18.2.0)
       tslib: 2.5.3
-    dev: false
 
   /react-remove-scroll@2.5.6(@types/react@18.2.14)(react@18.2.0):
     resolution:
@@ -16465,7 +16386,6 @@ packages:
       tslib: 2.5.3
       use-callback-ref: 1.3.0(@types/react@18.2.14)(react@18.2.0)
       use-sidecar: 1.1.2(@types/react@18.2.14)(react@18.2.0)
-    dev: false
 
   /react-shallow-renderer@16.15.0(react@18.2.0):
     resolution:
@@ -16498,7 +16418,6 @@ packages:
       invariant: 2.2.4
       react: 18.2.0
       tslib: 2.5.3
-    dev: false
 
   /react-test-renderer@18.2.0(react@18.2.0):
     resolution:
@@ -17035,6 +16954,32 @@ packages:
       webpack: 5.88.0(esbuild@0.17.19)
     dev: true
 
+  /sass-loader@13.3.2(webpack@5.88.0):
+    resolution:
+      {
+        integrity: sha512-CQbKl57kdEv+KDLquhC+gE3pXt74LEAzm+tzywcA0/aHZuub8wTErbjAoNI57rPUWRYRNC5WUnNl8eGJNbDdwg==,
+      }
+    engines: { node: '>= 14.15.0' }
+    peerDependencies:
+      fibers: '>= 3.1.0'
+      node-sass: ^4.0.0 || ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0 || ^9.0.0
+      sass: ^1.3.0
+      sass-embedded: '*'
+      webpack: ^5.0.0
+    peerDependenciesMeta:
+      fibers:
+        optional: true
+      node-sass:
+        optional: true
+      sass:
+        optional: true
+      sass-embedded:
+        optional: true
+    dependencies:
+      neo-async: 2.6.2
+      webpack: 5.88.0(esbuild@0.17.19)
+    dev: true
+
   /saxes@6.0.0:
     resolution:
       {
@@ -17366,7 +17311,6 @@ packages:
         integrity: sha512-LbrmJOMUSdEVxIKvdcJzQC+nQhe8FUZQTXQy6+I75skNgn3OoQ0DZA8YnFa7gp8tqtL3KPf1kmo0R5DoApeSGQ==,
       }
     engines: { node: '>=0.10.0' }
-    dev: false
 
   /source-map@0.6.1:
     resolution:
@@ -17472,6 +17416,40 @@ packages:
       {
         integrity: sha512-siT1RiqlfQnGqgT/YzXVUNsom9S0H1OX+dpdGN1xkyYATo4I6sep5NmsRD/40s3IIOvlCq6akxkqG82urIZW1w==,
       }
+    dev: true
+
+  /storybook-addon-next@1.8.0(@storybook/addon-actions@7.0.23)(@storybook/addons@7.0.23)(next@13.4.7)(postcss@8.4.24)(react-dom@18.2.0)(react@18.2.0)(webpack@5.88.0):
+    resolution:
+      {
+        integrity: sha512-hCDRkgTllb9Qz14u+oafnhUbKMWZ/YKgcVBHDc9ilbsd9I3bHqBwpldfTelL/ahfo2jDqPnCQVnQkXV8U+fr2Q==,
+      }
+    peerDependencies:
+      '@storybook/addon-actions': ^6.0.0 || ^7.0.0
+      '@storybook/addons': ^6.0.0 || ^7.0.0
+      next: ^9.0.0 || ^10.0.0 || ^11.0.0 || ^12.0.0 || ^13.0.0
+      react: ^16.8.0 || ^17.0.0 || ^18.0.0
+      react-dom: ^16.8.0 || ^17.0.0 || ^18.0.0
+    dependencies:
+      '@storybook/addon-actions': 7.0.23(react-dom@18.2.0)(react@18.2.0)
+      '@storybook/addons': 7.0.23(react-dom@18.2.0)(react@18.2.0)
+      image-size: 1.0.2
+      loader-utils: 3.2.1
+      next: 13.4.7(@babel/core@7.22.5)(react-dom@18.2.0)(react@18.2.0)
+      postcss-loader: 7.3.3(postcss@8.4.24)(webpack@5.88.0)
+      react: 18.2.0
+      react-dom: 18.2.0(react@18.2.0)
+      resolve-url-loader: 5.0.0
+      sass-loader: 13.3.2(webpack@5.88.0)
+      semver: 7.5.3
+      tsconfig-paths: 4.2.0
+      tsconfig-paths-webpack-plugin: 4.0.1
+    transitivePeerDependencies:
+      - fibers
+      - node-sass
+      - postcss
+      - sass
+      - sass-embedded
+      - webpack
     dev: true
 
   /storybook@7.0.23:
@@ -17750,7 +17728,6 @@ packages:
       {
         integrity: sha512-Orov6g6BB1sDfYgzWfTHDOxamtX1bE/zo104Dh9e6fqJ3PooipYyfJ0pUmrZO2wAvO8YbEyeFrkV91XTsGMSrw==,
       }
-    dev: false
 
   /supports-color@5.5.0:
     resolution:
@@ -17996,7 +17973,6 @@ packages:
       {
         integrity: sha512-AD5ih2NlSssTCwsMznbvwMZpJ1cbhkGd2uueNxzv2jDlEeZdU04JQfRnggJQ8DrcVBGjAsCKwFBbDlVNtEMlzw==,
       }
-    dev: false
 
   /titleize@3.0.0:
     resolution:
@@ -18035,7 +18011,6 @@ packages:
       {
         integrity: sha512-BiZS+C1OS8g/q2RRbJmy59xpyghNBqrr6k5L/uKBGRsTfxmu3ffiRnd8mlGPUVayg8pvfi5urfnu8TU7DVOkLQ==,
       }
-    dev: false
 
   /toidentifier@1.0.1:
     resolution:
@@ -18109,6 +18084,18 @@ packages:
       tsconfig-paths: 3.14.2
     dev: true
 
+  /tsconfig-paths-webpack-plugin@4.0.1:
+    resolution:
+      {
+        integrity: sha512-m5//KzLoKmqu2MVix+dgLKq70MnFi8YL8sdzQZ6DblmCdfuq/y3OqvJd5vMndg2KEVCOeNz8Es4WVZhYInteLw==,
+      }
+    engines: { node: '>=10.13.0' }
+    dependencies:
+      chalk: 4.1.2
+      enhanced-resolve: 5.15.0
+      tsconfig-paths: 4.2.0
+    dev: true
+
   /tsconfig-paths@3.14.2:
     resolution:
       {
@@ -18145,7 +18132,6 @@ packages:
       {
         integrity: sha512-d6xOpEDfsi2CZVlPQzGeux8XMwLT9hssAsaPYExaQMuYskwb+x1x7J371tWlbBdWHroy99KnVB6qIkUbs5X3UQ==,
       }
-    dev: false
 
   /tslib@2.5.3:
     resolution:
@@ -18491,7 +18477,6 @@ packages:
       '@types/react': 18.2.14
       react: 18.2.0
       tslib: 2.5.3
-    dev: false
 
   /use-resize-observer@9.1.0(react-dom@18.2.0)(react@18.2.0):
     resolution:
@@ -18524,7 +18509,6 @@ packages:
       detect-node-es: 1.1.0
       react: 18.2.0
       tslib: 2.5.3
-    dev: false
 
   /util-deprecate@1.0.2:
     resolution:
