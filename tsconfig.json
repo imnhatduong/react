@@ -40,7 +40,8 @@
       "@matched-types/*": ["./types/*"],
       "@services/*": ["./services/*"],
       "@store/*": ["./store/*"],
-      "@utils/*": ["./utils/*"]
+      "@utils/*": ["./utils/*"],
+      "@hooks/*": ["./hooks/*"]
     },
     "plugins": [
       {
