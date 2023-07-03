@@ -1,0 +1,28 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`NotFoundPage render Should NotFoundPage match Snapshot 1`] = `
+<div>
+  <div
+    class="css-1wdafdy"
+  >
+    <p
+      class="chakra-text css-1t0wnhp"
+    >
+      404 - Page Not Found!
+    </p>
+    <a
+      href="/"
+    >
+      <p
+        class="chakra-text css-1rp5hw"
+      >
+        Back To Home
+      </p>
+    </a>
+  </div>
+  <span
+    hidden=""
+    id="__chakra_env"
+  />
+</div>
+`;
