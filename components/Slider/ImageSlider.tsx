@@ -29,7 +29,7 @@ interface IProps {
 
 const ImageSlider: FunctionComponent<IProps> = memo(({ slide, height = '150px' }: IProps) => (
   <Box boxSize='full' flex='none'>
-    <Image alt={slide.imageAlt} src={slide.image} height={height} variant='primary' />
+    <Image alt={slide.imageAlt} src={slide.image} width='full' height={height} variant='primary' />
   </Box>
 ))
 

@@ -11,10 +11,10 @@ interface IProps {
   variant?: 'primary' | 'secondary'
 }
 
-const Image = memo(({ width = 'full', height = '100%', alt, src, variant }: IProps) => (
+const Image = memo(({ width = '500px', height = '500px', alt, src, variant }: IProps) => (
   <Box
     w={width}
-    height={height}
+    h={height}
     position='relative'
     overflow={variant === 'primary' ? 'hidden' : 'none'}
     borderRadius={variant === 'primary' ? '5px' : 'none'}
