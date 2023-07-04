@@ -13,6 +13,7 @@ interface IProps {
 
 const HamburgerMenu = memo(({ toggleMenu, onHandleToggleMenu }: IProps) => (
   <IconButton
+    data-testid='hamburgerMenu'
     style={{
       marginLeft: '18px',
     }}

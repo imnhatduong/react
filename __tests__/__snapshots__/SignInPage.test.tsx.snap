@@ -163,7 +163,7 @@ exports[`Login Page Login Page matches snapshot 1`] = `
               >
                 <button
                   aria-label="Call Sage"
-                  class="chakra-button css-1lzmsco"
+                  class="chakra-button css-hd4yja"
                   type="button"
                 >
                   <svg
@@ -191,7 +191,7 @@ exports[`Login Page Login Page matches snapshot 1`] = `
               id="field-:r1:-helptext"
             />
             <button
-              class="chakra-button css-11fg1c"
+              class="chakra-button css-lmjer0"
               type="submit"
             >
               Login
@@ -226,7 +226,7 @@ exports[`Login Page Login Page matches snapshot 1`] = `
             role="group"
           >
             <button
-              class="chakra-button css-11cr62k"
+              class="chakra-button css-17a8rn"
               type="button"
             >
               <span
@@ -263,7 +263,7 @@ exports[`Login Page Login Page matches snapshot 1`] = `
               </p>
             </button>
             <button
-              class="chakra-button css-1001vne"
+              class="chakra-button css-1dtt86g"
               type="button"
             >
               <span

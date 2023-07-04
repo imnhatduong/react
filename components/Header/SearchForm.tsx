@@ -33,6 +33,7 @@ const SearchForm = memo(({ onSubmit, displayScreen }: IProps) => {
           <InputGroup>
             <Input
               {...register('search')}
+              data-testid='search'
               variant='outline'
               type='text'
               borderRadius='10px'
