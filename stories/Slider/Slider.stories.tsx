@@ -4,7 +4,7 @@ import { SLIDE_DATA } from '@mock/dataMock'
 import type { Meta } from '@storybook/react'
 
 const meta: Meta<typeof Slider> = {
-  title: 'Components/Slider',
+  title: 'Slider/Slider',
   component: Slider,
 }
 

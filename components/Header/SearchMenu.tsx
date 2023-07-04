@@ -16,7 +16,6 @@ const SearchMenu = memo(({ onHandleToggleSearch }: IProps) => (
     size='sm'
     icon={<SearchIcon width='18px' height='18px' viewBox='0 0 18 18' fill='black' />}
     onClick={onHandleToggleSearch}
-    display={['flex', 'none']}
   />
 ))
 

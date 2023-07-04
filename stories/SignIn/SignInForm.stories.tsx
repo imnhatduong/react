@@ -9,7 +9,7 @@ import { useCallback, useState } from 'react'
 import type { SubmitHandler } from 'react-hook-form'
 
 const meta: Meta<typeof SignInForm> = {
-  title: 'Components/SignForm',
+  title: 'SignIn/SignForm',
   component: SignInForm,
 }
 

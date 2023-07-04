@@ -13,7 +13,7 @@ interface IProps {
 
 const Navigation = memo(({ toggleMenu }: IProps) => (
   <>
-    <HStack display={['none', 'flex']} style={{ marginTop: '0' }} spacing='50px'>
+    <HStack style={{ marginTop: '0' }} spacing='50px'>
       <NextLink href='/' passHref>
         <CartIcon
           width='24px'
