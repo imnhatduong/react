@@ -18,7 +18,9 @@ const ListLink = memo(({ items }: IProps) => (
       <Fragment key={list.id}>
         <ChakraListItem>
           <NextLink href='/' passHref>
-            <Text size={['14', '16']}>{list.name}</Text>
+            <Text data-testid='link' size={['14', '16']}>
+              {list.name}
+            </Text>
           </NextLink>
         </ChakraListItem>
       </Fragment>
