@@ -4,6 +4,8 @@ export const Heading: ComponentStyleConfig = {
   baseStyle: {
     color: 'black',
     fontWeight: 'ExtraBold',
+    overflow: 'hidden',
+    textOverflow: 'ellipsis',
   },
   sizes: {
     xs: {
@@ -62,6 +64,9 @@ export const Heading: ComponentStyleConfig = {
     boldXL: {
       fontWeight: 'Bold',
       fontSize: '40px',
+    },
+    primary: {
+      fontSize: { base: '19px', sm: '47px' },
     },
   },
   defaultProps: {

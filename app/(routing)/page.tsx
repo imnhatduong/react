@@ -1,7 +1,11 @@
+import dynamic from 'next/dynamic'
 import React from 'react'
 
+// Components
+const Hero = dynamic(() => import('@components/Sections/Hero'))
+
 const Home = () => {
-  return <div>ss</div>
+  return <Hero />
 }
 
 export default Home

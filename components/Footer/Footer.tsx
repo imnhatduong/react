@@ -18,7 +18,6 @@ const Footer = () => (
   <Container
     as='footer'
     margin='auto'
-    position='inherit'
     maxW='100%'
     px={['0', 'calc((100% - 90rem)/2)']}
     backgroundColor='#18181A'

@@ -23,7 +23,7 @@ export const customTheme = extendTheme({
     '2xl': '1536px', // 1536px
   },
   fonts: {
-    heading: `'Open Sans', sans-serif, ${theme.fonts.heading}`,
+    heading: `Open Sans,sans-serif`,
     body: `Open Sans, sans-serif, ${theme.fonts.body}`,
   },
   fontWeights: {

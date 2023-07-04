@@ -2,9 +2,6 @@
 
 exports[`Home Should Home match snapshot 1`] = `
 <div>
-  <div>
-    ss
-  </div>
   <span
     hidden=""
     id="__chakra_env"
