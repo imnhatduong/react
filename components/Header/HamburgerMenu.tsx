@@ -28,7 +28,6 @@ const HamburgerMenu = memo(({ toggleMenu, onHandleToggleMenu }: IProps) => (
       )
     }
     onClick={onHandleToggleMenu}
-    display={['flex', 'none']}
   />
 ))
 

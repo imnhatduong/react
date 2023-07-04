@@ -2,7 +2,7 @@
 
 // Libs
 import React, { useCallback, useState } from 'react'
-import { Container, Flex, HStack, Stack } from '@chakra-ui/react'
+import { Box, Container, Flex, HStack, Stack } from '@chakra-ui/react'
 import NextLink from 'next/link'
 
 // Components
@@ -70,29 +70,30 @@ const Header = () => {
         </Stack>
 
         {/** Search form of large screen */}
-        <SearchForm displayScreen={['none', 'none', 'flex', 'flex']} onSubmit={handleSubmit} />
+        <Box w='full' display={['none', 'flex']}>
+          <SearchForm onSubmit={handleSubmit} />
+        </Box>
 
         {/** Search form of small screen */}
         <Stack
           w='full'
           style={{ margin: 0 }}
-          display={[
-            `${toggleSearchForm ? 'flex' : 'none'}`,
-            `${toggleSearchForm ? 'flex' : 'none'}`,
-            'none',
-            'none',
-          ]}
+          display={[`${toggleSearchForm ? 'flex' : 'none'}`, 'none']}
         >
-          <SearchForm displayScreen={toggleSearchForm ? 'flex' : 'none'} onSubmit={handleSubmit} />
+          <SearchForm onSubmit={handleSubmit} />
         </Stack>
 
         {/** For mobile screen */}
         <HStack py='7px' style={{ marginTop: '0' }} display={toggleSearchForm ? 'none' : 'flex'}>
-          <SearchMenu onHandleToggleSearch={handleToggleSearch} />
-          <HamburgerMenu toggleMenu={toggleMenu} onHandleToggleMenu={handleToggleMenu} />
+          <Box display={['flex', 'none']}>
+            <SearchMenu onHandleToggleSearch={handleToggleSearch} />
+            <HamburgerMenu toggleMenu={toggleMenu} onHandleToggleMenu={handleToggleMenu} />
+          </Box>
         </HStack>
 
-        <Navigation toggleMenu={toggleMenu} />
+        <Box display={['none', 'flex']}>
+          <Navigation toggleMenu={toggleMenu} />
+        </Box>
       </Flex>
     </Container>
   )

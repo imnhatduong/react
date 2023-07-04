@@ -20,14 +20,13 @@ export type SearchValue = {
 
 interface IProps {
   onSubmit: SubmitHandler<SearchValue>
-  displayScreen: string | string[]
 }
 
-const SearchForm = memo(({ onSubmit, displayScreen }: IProps) => {
+const SearchForm = memo(({ onSubmit }: IProps) => {
   const { register, handleSubmit } = useForm<SearchValue>()
 
   return (
-    <Stack width='full' px={['0', '50px']} display={displayScreen} style={{ marginTop: 0 }}>
+    <Stack width='full' px={['0', '50px']} style={{ marginTop: 0 }}>
       <form style={{ marginTop: 0 }} onSubmit={handleSubmit(onSubmit)}>
         <FormControl>
           <InputGroup>

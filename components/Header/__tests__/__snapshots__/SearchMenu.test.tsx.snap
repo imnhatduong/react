@@ -4,7 +4,7 @@ exports[`SearchMenu render Should SearchMenu match Snapshot 1`] = `
 <div>
   <button
     aria-label="Open Search Form"
-    class="chakra-button css-ae39mp"
+    class="chakra-button css-1t2u3pg"
     type="button"
   >
     <svg

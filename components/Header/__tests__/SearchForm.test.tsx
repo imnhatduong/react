@@ -11,7 +11,6 @@ jest.mock('next/navigation', () => ({
 describe('Search Form', () => {
   const propsMock = {
     onSubmit: jest.fn(),
-    displayScreen: 'flex',
   }
 
   const searchMock = {
