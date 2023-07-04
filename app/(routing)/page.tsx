@@ -1,11 +1,7 @@
 import React from 'react'
 
 const Home = () => {
-  return (
-    <main>
-      <div>ss</div>
-    </main>
-  )
+  return <div>ss</div>
 }
 
 export default Home
