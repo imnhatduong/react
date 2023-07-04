@@ -3,7 +3,7 @@ import SearchMenu from '@components/Header/SearchMenu'
 import type { Meta } from '@storybook/react'
 
 const meta: Meta<typeof SearchMenu> = {
-  title: 'Components/SearchMenu',
+  title: 'Header/SearchMenu',
   component: SearchMenu,
 }
 

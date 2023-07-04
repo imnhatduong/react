@@ -5,7 +5,7 @@ import type { Meta } from '@storybook/react'
 import { useCallback, useState } from 'react'
 
 const meta: Meta<typeof HamburgerMenu> = {
-  title: 'Components/HamburgerMenu',
+  title: 'Header/HamburgerMenu',
   component: HamburgerMenu,
 }
 

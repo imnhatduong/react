@@ -4,7 +4,7 @@ import SearchForm from '@components/Header/SearchForm'
 import type { Meta } from '@storybook/react'
 
 const meta: Meta<typeof SearchForm> = {
-  title: 'Components/SearchForm',
+  title: 'Header/SearchForm',
   component: SearchForm,
 }
 
