@@ -534,6 +534,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
                   >
                     <p
                       className="chakra-text css-im2fgp"
+                      data-testid="link"
                     >
                       Job Board
                     </p>
@@ -550,6 +551,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
                   >
                     <p
                       className="chakra-text css-im2fgp"
+                      data-testid="link"
                     >
                       Career Advice
                     </p>
@@ -566,6 +568,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
                   >
                     <p
                       className="chakra-text css-im2fgp"
+                      data-testid="link"
                     >
                       Pricing
                     </p>
@@ -582,6 +585,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
                   >
                     <p
                       className="chakra-text css-im2fgp"
+                      data-testid="link"
                     >
                       Assessments
                     </p>
@@ -598,6 +602,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
                   >
                     <p
                       className="chakra-text css-im2fgp"
+                      data-testid="link"
                     >
                       Powered
                     </p>
@@ -628,6 +633,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
                   >
                     <p
                       className="chakra-text css-im2fgp"
+                      data-testid="link"
                     >
                       Career
                     </p>
@@ -644,6 +650,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
                   >
                     <p
                       className="chakra-text css-im2fgp"
+                      data-testid="link"
                     >
                       Internship
                     </p>
@@ -660,6 +667,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
                   >
                     <p
                       className="chakra-text css-im2fgp"
+                      data-testid="link"
                     >
                       Press
                     </p>
@@ -676,6 +684,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
                   >
                     <p
                       className="chakra-text css-im2fgp"
+                      data-testid="link"
                     >
                       Blog
                     </p>
@@ -692,6 +701,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
                   >
                     <p
                       className="chakra-text css-im2fgp"
+                      data-testid="link"
                     >
                       Contact
                     </p>
@@ -722,6 +732,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
                   >
                     <p
                       className="chakra-text css-im2fgp"
+                      data-testid="link"
                     >
                       Job Search
                     </p>
@@ -738,6 +749,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
                   >
                     <p
                       className="chakra-text css-im2fgp"
+                      data-testid="link"
                     >
                       Hello
                     </p>
@@ -754,6 +766,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
                   >
                     <p
                       className="chakra-text css-im2fgp"
+                      data-testid="link"
                     >
                       Hiring
                     </p>
@@ -770,6 +783,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
                   >
                     <p
                       className="chakra-text css-im2fgp"
+                      data-testid="link"
                     >
                       Talent Guide
                     </p>
@@ -786,6 +800,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
                   >
                     <p
                       className="chakra-text css-im2fgp"
+                      data-testid="link"
                     >
                       Online Test
                     </p>
@@ -819,6 +834,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
                     >
                       <p
                         className="chakra-text css-im2fgp"
+                        data-testid="link"
                       >
                         Hello@shopbag.com
                       </p>
@@ -835,6 +851,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
                     >
                       <p
                         className="chakra-text css-im2fgp"
+                        data-testid="link"
                       >
                         081437650889
                       </p>
