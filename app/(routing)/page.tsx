@@ -5,6 +5,7 @@ import React from 'react'
 const Hero = dynamic(() => import('@components/Sections/Hero'))
 const BestSellingProduct = dynamic(() => import('@components/Sections/BestSellerProducts'))
 const Categories = dynamic(() => import('@components/Sections/Categories'))
+const Products = dynamic(() => import('@components/Sections/Products'))
 
 const Home = () => {
   return (
@@ -12,6 +13,7 @@ const Home = () => {
       <Hero />
       <BestSellingProduct />
       <Categories />
+      <Products />
     </>
   )
 }
