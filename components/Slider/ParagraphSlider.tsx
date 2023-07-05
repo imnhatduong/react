@@ -31,7 +31,7 @@ const ParagraphSlider: FunctionComponent<IProps> = memo(
   ({ slide, height = '150px', sxContent, pathLink, nameLink }: IProps) => (
     <Box boxSize='full' flex='none'>
       <Box w='full' position='relative' height={height} sx={sxContent}>
-        <Heading variant={['extraBoldMD', 'extraBoldXL']} color='white'>
+        <Heading variant={['extraBoldMD', 'extraBoldXL']} color='white' lineHeight='normal'>
           {slide.content.title}
         </Heading>
         <Text
@@ -58,6 +58,11 @@ const ParagraphSlider: FunctionComponent<IProps> = memo(
               variant='ghost'
               size={['sm', 'md']}
               fontWeight='SemiBold'
+              justifyContent='start'
+              height={['16px', '27px']}
+              style={{
+                paddingInline: 0,
+              }}
             >
               <Text size={['16', '20']} fontWeight='SemiBold' color='white'>
                 {nameLink || 'Read More'}

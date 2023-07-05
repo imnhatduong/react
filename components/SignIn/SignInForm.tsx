@@ -49,7 +49,7 @@ const SignInForm = memo(({ usernameError, passwordError, onSubmit }: SignInFormP
       pr={['5', '230px']}
       pb='40px'
     >
-      <Heading variant={['extraBoldMD', 'extraBoldXL']} pb={['5', '50px']}>
+      <Heading variant={['extraBoldMD', 'extraBoldXL']} pb={['5', '50px']} lineHeight='normal'>
         Login to Shop Bag
       </Heading>
       <Stack style={{ marginTop: 0 }} height={['max-content', '545px']}>

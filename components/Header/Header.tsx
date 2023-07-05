@@ -39,7 +39,10 @@ const Header = () => {
       as='header'
       margin={0}
       position='fixed'
-      zIndex={1}
+      top={0}
+      left={0}
+      right={0}
+      zIndex={10}
       maxW='100%'
       height={[77, 120]}
       px={['0', 'calc((100% - 90rem)/2)']}
@@ -91,9 +94,9 @@ const Header = () => {
           </Box>
         </HStack>
 
-        <Box display={['none', 'flex']}>
-          <Navigation toggleMenu={toggleMenu} />
-        </Box>
+        {/* <Box display={['none', 'flex']}> */}
+        <Navigation toggleMenu={toggleMenu} />
+        {/* </Box> */}
       </Flex>
     </Container>
   )

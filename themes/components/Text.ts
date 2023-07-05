@@ -5,6 +5,8 @@ export const Text: ComponentStyleConfig = {
     margin: '0 !important',
     fontWeight: 'Regular',
     fontSize: '16px',
+    overflow: 'hidden',
+    textOverflow: 'ellipsis',
   },
   sizes: {
     12: {

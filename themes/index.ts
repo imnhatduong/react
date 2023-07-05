@@ -1,8 +1,17 @@
-import { extendTheme, theme } from '@chakra-ui/react'
+import { extendTheme } from '@chakra-ui/react'
 import { Heading } from '@themes/components/Heading'
 import { Text } from '@themes/components/Text'
 import { Button } from '@themes/components/Button'
 import { Input } from '@themes/components/Input'
+import { Open_Sans } from 'next/font/google'
+
+export const openSansFont = Open_Sans({
+  subsets: ['latin'],
+  style: 'normal',
+  weight: ['300', '400', '500', '600', '700', '800'],
+})
+
+export const openSans = openSansFont.style.fontFamily
 
 export const customTheme = extendTheme({
   // add appropriate properties here
@@ -23,8 +32,8 @@ export const customTheme = extendTheme({
     '2xl': '1536px', // 1536px
   },
   fonts: {
-    heading: `'Open Sans', sans-serif, ${theme.fonts.heading}`,
-    body: `Open Sans, sans-serif, ${theme.fonts.body}`,
+    heading: `${openSans}, sans-serif`,
+    body: `${openSans}, sans-serif`,
   },
   fontWeights: {
     Light: '300',

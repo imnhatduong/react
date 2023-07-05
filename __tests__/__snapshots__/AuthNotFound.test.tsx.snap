@@ -6,7 +6,7 @@ exports[`NotFoundPage render Should NotFoundPage match Snapshot 1`] = `
     class="css-1wdafdy"
   >
     <p
-      class="chakra-text css-1t0wnhp"
+      class="chakra-text css-elyfai"
     >
       404 - Page Not Found!
     </p>
@@ -14,7 +14,7 @@ exports[`NotFoundPage render Should NotFoundPage match Snapshot 1`] = `
       href="/"
     >
       <p
-        class="chakra-text css-1rp5hw"
+        class="chakra-text css-19o15xj"
       >
         Back To Home
       </p>

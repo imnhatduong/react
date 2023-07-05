@@ -3,7 +3,7 @@
 exports[`Footer Should Footer match Snapshot 1`] = `
 <div>
   <footer
-    class="chakra-container css-4o9t1y"
+    class="chakra-container css-15vovlo"
   >
     <div
       class="css-1wuihf8"
@@ -59,7 +59,7 @@ exports[`Footer Should Footer match Snapshot 1`] = `
             </div>
           </a>
           <p
-            class="chakra-text css-js9bsc"
+            class="chakra-text css-ixtu3m"
           >
             We are the best furniture platform. We are already working on thousands of future home projects. Trust us, you will surely be satisfied
           </p>
@@ -72,7 +72,7 @@ exports[`Footer Should Footer match Snapshot 1`] = `
             class="chakra-stack css-ppmla1"
           >
             <p
-              class="chakra-text css-7u8eig"
+              class="chakra-text css-1o9t02k"
             >
               Community
             </p>
@@ -87,7 +87,7 @@ exports[`Footer Should Footer match Snapshot 1`] = `
                   href="/"
                 >
                   <p
-                    class="chakra-text css-im2fgp"
+                    class="chakra-text css-1eopg8y"
                     data-testid="link"
                   >
                     Job Board
@@ -101,7 +101,7 @@ exports[`Footer Should Footer match Snapshot 1`] = `
                   href="/"
                 >
                   <p
-                    class="chakra-text css-im2fgp"
+                    class="chakra-text css-1eopg8y"
                     data-testid="link"
                   >
                     Career Advice
@@ -115,7 +115,7 @@ exports[`Footer Should Footer match Snapshot 1`] = `
                   href="/"
                 >
                   <p
-                    class="chakra-text css-im2fgp"
+                    class="chakra-text css-1eopg8y"
                     data-testid="link"
                   >
                     Pricing
@@ -129,7 +129,7 @@ exports[`Footer Should Footer match Snapshot 1`] = `
                   href="/"
                 >
                   <p
-                    class="chakra-text css-im2fgp"
+                    class="chakra-text css-1eopg8y"
                     data-testid="link"
                   >
                     Assessments
@@ -143,7 +143,7 @@ exports[`Footer Should Footer match Snapshot 1`] = `
                   href="/"
                 >
                   <p
-                    class="chakra-text css-im2fgp"
+                    class="chakra-text css-1eopg8y"
                     data-testid="link"
                   >
                     Powered
@@ -156,7 +156,7 @@ exports[`Footer Should Footer match Snapshot 1`] = `
             class="chakra-stack css-ppmla1"
           >
             <p
-              class="chakra-text css-7u8eig"
+              class="chakra-text css-1o9t02k"
             >
               About Us
             </p>
@@ -171,7 +171,7 @@ exports[`Footer Should Footer match Snapshot 1`] = `
                   href="/"
                 >
                   <p
-                    class="chakra-text css-im2fgp"
+                    class="chakra-text css-1eopg8y"
                     data-testid="link"
                   >
                     Career
@@ -185,7 +185,7 @@ exports[`Footer Should Footer match Snapshot 1`] = `
                   href="/"
                 >
                   <p
-                    class="chakra-text css-im2fgp"
+                    class="chakra-text css-1eopg8y"
                     data-testid="link"
                   >
                     Internship
@@ -199,7 +199,7 @@ exports[`Footer Should Footer match Snapshot 1`] = `
                   href="/"
                 >
                   <p
-                    class="chakra-text css-im2fgp"
+                    class="chakra-text css-1eopg8y"
                     data-testid="link"
                   >
                     Press
@@ -213,7 +213,7 @@ exports[`Footer Should Footer match Snapshot 1`] = `
                   href="/"
                 >
                   <p
-                    class="chakra-text css-im2fgp"
+                    class="chakra-text css-1eopg8y"
                     data-testid="link"
                   >
                     Blog
@@ -227,7 +227,7 @@ exports[`Footer Should Footer match Snapshot 1`] = `
                   href="/"
                 >
                   <p
-                    class="chakra-text css-im2fgp"
+                    class="chakra-text css-1eopg8y"
                     data-testid="link"
                   >
                     Contact
@@ -240,7 +240,7 @@ exports[`Footer Should Footer match Snapshot 1`] = `
             class="chakra-stack css-ppmla1"
           >
             <p
-              class="chakra-text css-7u8eig"
+              class="chakra-text css-1o9t02k"
             >
               Help & Support
             </p>
@@ -255,7 +255,7 @@ exports[`Footer Should Footer match Snapshot 1`] = `
                   href="/"
                 >
                   <p
-                    class="chakra-text css-im2fgp"
+                    class="chakra-text css-1eopg8y"
                     data-testid="link"
                   >
                     Job Search
@@ -269,7 +269,7 @@ exports[`Footer Should Footer match Snapshot 1`] = `
                   href="/"
                 >
                   <p
-                    class="chakra-text css-im2fgp"
+                    class="chakra-text css-1eopg8y"
                     data-testid="link"
                   >
                     Hello
@@ -283,7 +283,7 @@ exports[`Footer Should Footer match Snapshot 1`] = `
                   href="/"
                 >
                   <p
-                    class="chakra-text css-im2fgp"
+                    class="chakra-text css-1eopg8y"
                     data-testid="link"
                   >
                     Hiring
@@ -297,7 +297,7 @@ exports[`Footer Should Footer match Snapshot 1`] = `
                   href="/"
                 >
                   <p
-                    class="chakra-text css-im2fgp"
+                    class="chakra-text css-1eopg8y"
                     data-testid="link"
                   >
                     Talent Guide
@@ -311,7 +311,7 @@ exports[`Footer Should Footer match Snapshot 1`] = `
                   href="/"
                 >
                   <p
-                    class="chakra-text css-im2fgp"
+                    class="chakra-text css-1eopg8y"
                     data-testid="link"
                   >
                     Online Test
@@ -327,7 +327,7 @@ exports[`Footer Should Footer match Snapshot 1`] = `
               class="css-1fwdkaw"
             >
               <p
-                class="chakra-text css-7u8eig"
+                class="chakra-text css-1o9t02k"
               >
                 Contact Us
               </p>
@@ -342,7 +342,7 @@ exports[`Footer Should Footer match Snapshot 1`] = `
                     href="/"
                   >
                     <p
-                      class="chakra-text css-im2fgp"
+                      class="chakra-text css-1eopg8y"
                       data-testid="link"
                     >
                       Hello@shopbag.com
@@ -356,7 +356,7 @@ exports[`Footer Should Footer match Snapshot 1`] = `
                     href="/"
                   >
                     <p
-                      class="chakra-text css-im2fgp"
+                      class="chakra-text css-1eopg8y"
                       data-testid="link"
                     >
                       081437650889
@@ -423,7 +423,7 @@ exports[`Footer Should Footer match Snapshot 1`] = `
             href="/"
           >
             <p
-              class="chakra-text css-im2fgp"
+              class="chakra-text css-1eopg8y"
             >
               Term of Service
             </p>
@@ -432,7 +432,7 @@ exports[`Footer Should Footer match Snapshot 1`] = `
             href="/"
           >
             <p
-              class="chakra-text css-im2fgp"
+              class="chakra-text css-1eopg8y"
             >
               Sitemap
             </p>
@@ -441,7 +441,7 @@ exports[`Footer Should Footer match Snapshot 1`] = `
             href="/"
           >
             <p
-              class="chakra-text css-im2fgp"
+              class="chakra-text css-1eopg8y"
             >
               Privacy Policy
             </p>
@@ -450,14 +450,14 @@ exports[`Footer Should Footer match Snapshot 1`] = `
             href="/"
           >
             <p
-              class="chakra-text css-im2fgp"
+              class="chakra-text css-1eopg8y"
             >
               Partners & Affiliates
             </p>
           </a>
         </div>
         <p
-          class="chakra-text css-jw4lnx"
+          class="chakra-text css-1qzrhxj"
         >
           2019 © Test - All right reserved
         </p>
@@ -468,7 +468,7 @@ exports[`Footer Should Footer match Snapshot 1`] = `
             href="/"
           >
             <p
-              class="chakra-text css-im2fgp"
+              class="chakra-text css-1eopg8y"
             >
               Term of Service
             </p>
@@ -477,7 +477,7 @@ exports[`Footer Should Footer match Snapshot 1`] = `
             href="/"
           >
             <p
-              class="chakra-text css-im2fgp"
+              class="chakra-text css-1eopg8y"
             >
               Privacy Policy
             </p>
@@ -486,7 +486,7 @@ exports[`Footer Should Footer match Snapshot 1`] = `
             href="/"
           >
             <p
-              class="chakra-text css-im2fgp"
+              class="chakra-text css-1eopg8y"
             >
               Partners & Affiliates
             </p>
@@ -495,7 +495,7 @@ exports[`Footer Should Footer match Snapshot 1`] = `
             href="/"
           >
             <p
-              class="chakra-text css-im2fgp"
+              class="chakra-text css-1eopg8y"
             >
               Sitemap
             </p>
@@ -524,7 +524,7 @@ exports[`Footer Should renders the About Us links 1`] = `
         href="/"
       >
         <p
-          class="chakra-text css-im2fgp"
+          class="chakra-text css-1eopg8y"
           data-testid="link"
         >
           Career
@@ -538,7 +538,7 @@ exports[`Footer Should renders the About Us links 1`] = `
         href="/"
       >
         <p
-          class="chakra-text css-im2fgp"
+          class="chakra-text css-1eopg8y"
           data-testid="link"
         >
           Internship
@@ -552,7 +552,7 @@ exports[`Footer Should renders the About Us links 1`] = `
         href="/"
       >
         <p
-          class="chakra-text css-im2fgp"
+          class="chakra-text css-1eopg8y"
           data-testid="link"
         >
           Press
@@ -566,7 +566,7 @@ exports[`Footer Should renders the About Us links 1`] = `
         href="/"
       >
         <p
-          class="chakra-text css-im2fgp"
+          class="chakra-text css-1eopg8y"
           data-testid="link"
         >
           Blog
@@ -580,7 +580,7 @@ exports[`Footer Should renders the About Us links 1`] = `
         href="/"
       >
         <p
-          class="chakra-text css-im2fgp"
+          class="chakra-text css-1eopg8y"
           data-testid="link"
         >
           Contact
@@ -608,7 +608,7 @@ exports[`Footer Should renders the Contact Us links 1`] = `
         href="/"
       >
         <p
-          class="chakra-text css-im2fgp"
+          class="chakra-text css-1eopg8y"
           data-testid="link"
         >
           Hello@shopbag.com
@@ -622,7 +622,7 @@ exports[`Footer Should renders the Contact Us links 1`] = `
         href="/"
       >
         <p
-          class="chakra-text css-im2fgp"
+          class="chakra-text css-1eopg8y"
           data-testid="link"
         >
           081437650889
@@ -650,7 +650,7 @@ exports[`Footer Should renders the Help & Support links 1`] = `
         href="/"
       >
         <p
-          class="chakra-text css-im2fgp"
+          class="chakra-text css-1eopg8y"
           data-testid="link"
         >
           Job Search
@@ -664,7 +664,7 @@ exports[`Footer Should renders the Help & Support links 1`] = `
         href="/"
       >
         <p
-          class="chakra-text css-im2fgp"
+          class="chakra-text css-1eopg8y"
           data-testid="link"
         >
           Hello
@@ -678,7 +678,7 @@ exports[`Footer Should renders the Help & Support links 1`] = `
         href="/"
       >
         <p
-          class="chakra-text css-im2fgp"
+          class="chakra-text css-1eopg8y"
           data-testid="link"
         >
           Hiring
@@ -692,7 +692,7 @@ exports[`Footer Should renders the Help & Support links 1`] = `
         href="/"
       >
         <p
-          class="chakra-text css-im2fgp"
+          class="chakra-text css-1eopg8y"
           data-testid="link"
         >
           Talent Guide
@@ -706,7 +706,7 @@ exports[`Footer Should renders the Help & Support links 1`] = `
         href="/"
       >
         <p
-          class="chakra-text css-im2fgp"
+          class="chakra-text css-1eopg8y"
           data-testid="link"
         >
           Online Test
@@ -734,7 +734,7 @@ exports[`Footer Should renders the community links 1`] = `
         href="/"
       >
         <p
-          class="chakra-text css-im2fgp"
+          class="chakra-text css-1eopg8y"
           data-testid="link"
         >
           Job Board
@@ -748,7 +748,7 @@ exports[`Footer Should renders the community links 1`] = `
         href="/"
       >
         <p
-          class="chakra-text css-im2fgp"
+          class="chakra-text css-1eopg8y"
           data-testid="link"
         >
           Career Advice
@@ -762,7 +762,7 @@ exports[`Footer Should renders the community links 1`] = `
         href="/"
       >
         <p
-          class="chakra-text css-im2fgp"
+          class="chakra-text css-1eopg8y"
           data-testid="link"
         >
           Pricing
@@ -776,7 +776,7 @@ exports[`Footer Should renders the community links 1`] = `
         href="/"
       >
         <p
-          class="chakra-text css-im2fgp"
+          class="chakra-text css-1eopg8y"
           data-testid="link"
         >
           Assessments
@@ -790,7 +790,7 @@ exports[`Footer Should renders the community links 1`] = `
         href="/"
       >
         <p
-          class="chakra-text css-im2fgp"
+          class="chakra-text css-1eopg8y"
           data-testid="link"
         >
           Powered

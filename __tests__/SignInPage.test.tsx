@@ -1,4 +1,4 @@
-import { USERS } from '@mock/dataMock'
+import { UserMock } from '@mock/dataMock'
 import type { RenderResult } from '@testing-library/react'
 import { screen, fireEvent, cleanup, render, waitFor, renderHook } from '@utils/testUtils'
 import React from 'react'
@@ -39,7 +39,7 @@ describe('Login Page', () => {
 
   global.fetch = jest.fn(() =>
     Promise.resolve({
-      json: () => Promise.resolve(USERS),
+      json: () => Promise.resolve(UserMock),
     }),
   ) as jest.Mock
 

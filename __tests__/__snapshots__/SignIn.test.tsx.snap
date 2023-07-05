@@ -49,7 +49,7 @@ exports[`SignIn render Should SignIn match Snapshot 1`] = `
         </svg>
       </div>
       <h2
-        class="chakra-heading css-1hlhije"
+        class="chakra-heading css-zgeo2e"
       >
         Furniture Marketplace
       </h2>
@@ -171,7 +171,7 @@ exports[`SignIn render Should SignIn match Snapshot 1`] = `
       class="chakra-stack css-1etrxmq"
     >
       <h2
-        class="chakra-heading css-idia26"
+        class="chakra-heading css-2zbbu2"
       >
         Login to Shop Bag
       </h2>
@@ -287,7 +287,7 @@ exports[`SignIn render Should SignIn match Snapshot 1`] = `
           class="chakra-stack css-g6ykbf"
         >
           <p
-            class="chakra-text css-xi7q7o"
+            class="chakra-text css-8uzelh"
           >
             Didn’t Have Account?
           </p>
@@ -296,7 +296,7 @@ exports[`SignIn render Should SignIn match Snapshot 1`] = `
             style="margin-top: 0px; padding-left: 4px;"
           >
             <p
-              class="chakra-text css-1fo91rz"
+              class="chakra-text css-istkr7"
             >
               Register
             </p>
@@ -342,7 +342,7 @@ exports[`SignIn render Should SignIn match Snapshot 1`] = `
                 </svg>
               </span>
               <p
-                class="chakra-text css-apb28g"
+                class="chakra-text css-1btuxbt"
               >
                 Google
               </p>
@@ -367,7 +367,7 @@ exports[`SignIn render Should SignIn match Snapshot 1`] = `
                 </svg>
               </span>
               <p
-                class="chakra-text css-apb28g"
+                class="chakra-text css-1btuxbt"
               >
                 Facebook
               </p>

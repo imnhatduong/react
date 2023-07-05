@@ -46,7 +46,12 @@ const SignInSlider = memo(({ sliders }: SignInSliderProps) => {
           fill='black'
         />
       </HStack>
-      <Heading variant={['extraBoldMD', 'extraBoldXL']} pt={['5', '46px']} pb={['5', '50px']}>
+      <Heading
+        variant={['extraBoldMD', 'extraBoldXL']}
+        pt={['5', '46px']}
+        pb={['5', '50px']}
+        lineHeight='normal'
+      >
         Furniture Marketplace
       </Heading>
       <Slider

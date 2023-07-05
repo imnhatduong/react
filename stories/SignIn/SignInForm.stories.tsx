@@ -1,7 +1,7 @@
 import SignInForm from '@components/SignIn/SignInForm'
 import { INVALID_PASSWORD, USERNAME_NOT_EXIST } from '@constants/errorMessage'
 import type { SignInAccount } from '@matched-types/auth'
-import { USERS } from '@mock/dataMock'
+import { UserMock } from '@mock/dataMock'
 import type { Meta } from '@storybook/react'
 import { findItemByValue } from '@utils/index'
 import { signInValidate } from '@utils/signInValidate'
@@ -31,7 +31,7 @@ const SignInFormStories = () => {
       setErrorMsgs(formatValidation.error)
     } else {
       const users = findItemByValue({
-        data: USERS,
+        data: UserMock,
         value: data.username,
         key: 'username',
       })

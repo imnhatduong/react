@@ -17,9 +17,7 @@ const RootLayout = ({ children }: { children: React.ReactNode }) => {
             minH='100vh'
             maxW='100%'
             px={['0', 'calc((100% - 90rem)/2)']}
-            margin={0}
-            position='relative'
-            top={[77, 120]}
+            marginTop={[77, 120]}
           >
             {children}
           </Container>
