@@ -58,6 +58,11 @@ const ParagraphSlider: FunctionComponent<IProps> = memo(
               variant='ghost'
               size={['sm', 'md']}
               fontWeight='SemiBold'
+              justifyContent='start'
+              height={['16px', '27px']}
+              style={{
+                paddingInline: 0,
+              }}
             >
               <Text size={['16', '20']} fontWeight='SemiBold' color='white'>
                 {nameLink || 'Read More'}

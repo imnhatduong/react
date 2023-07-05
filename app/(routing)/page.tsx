@@ -7,6 +7,8 @@ const BestSellingProduct = dynamic(() => import('@components/Sections/BestSeller
 const Categories = dynamic(() => import('@components/Sections/Categories'))
 const Products = dynamic(() => import('@components/Sections/Products'))
 const CategoriesDetail = dynamic(() => import('@components/Sections/CategoriesDetail'))
+const Article = dynamic(() => import('@components/Sections/Article'))
+const ListArticles = dynamic(() => import('@components/Sections/ListArticles'))
 
 const Home = () => {
   return (
@@ -16,6 +18,8 @@ const Home = () => {
       <Categories />
       <Products />
       <CategoriesDetail />
+      <Article />
+      <ListArticles />
     </>
   )
 }

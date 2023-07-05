@@ -94,9 +94,9 @@ const Header = () => {
           </Box>
         </HStack>
 
-        <Box display={['none', 'flex']}>
-          <Navigation toggleMenu={toggleMenu} />
-        </Box>
+        {/* <Box display={['none', 'flex']}> */}
+        <Navigation toggleMenu={toggleMenu} />
+        {/* </Box> */}
       </Flex>
     </Container>
   )
