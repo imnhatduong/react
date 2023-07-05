@@ -37,13 +37,24 @@ const CategoryCardDetail = memo(({ srcImage, imageAlt, name, pathLink }: IProps)
     }}
   >
     <NextLink href={pathLink} passHref>
-      <Heading variant={['extraBoldSM', 'extraBoldXL']} color='white' pb={['10px', '30px']}>
+      <Heading
+        variant={['extraBoldSM', 'extraBoldXL']}
+        color='white'
+        pb={['10px', '30px']}
+        lineHeight='normal'
+      >
         {name}
       </Heading>
       <Button
         rightIcon={<ArrowForwardIcon width='14px' height='10px' viewBox='0 0 14 10' fill='white' />}
         variant='ghost'
+        color='white'
         size={['xs', 'md']}
+        justifyContent='start'
+        height={['16px', '27px']}
+        style={{
+          paddingInline: 0,
+        }}
       >
         Shop Now
       </Button>

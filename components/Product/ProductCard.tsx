@@ -84,7 +84,9 @@ const ProductCard = memo(
         <CardBody p={['10px 0 5px 0', '15px 0 10px 0', '15px 0 10px 0']}>
           <Box>
             <NextLink href={`product/${product.id}`} passHref>
-              <Heading variant={['small', `${headingCard}`]}>{product.name}</Heading>
+              <Heading variant={['small', `${headingCard}`]} lineHeight='normal'>
+                {product.name}
+              </Heading>
             </NextLink>
             <Box display='flex' pt={['5px', '10px', '10px']} alignItems='center'>
               {Array(RATING)

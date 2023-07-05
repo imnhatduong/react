@@ -28,7 +28,7 @@ const CategoryCard = memo(({ srcImage, imageAlt, name, pathLink }: IProps) => (
     }}
   >
     <NextLink href={pathLink} passHref>
-      <Heading size={['sm', 'xl']} color='white'>
+      <Heading size={['sm', 'xl']} color='white' lineHeight='normal'>
         {name}
       </Heading>
     </NextLink>

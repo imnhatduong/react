@@ -20,7 +20,9 @@ const Products = () => (
     p={['25px 20px', '50px 100px']}
   >
     <Stack flexDir='row' justifyContent='space-between' alignItems='center' mb={['20px', '50px']}>
-      <Heading variant={['extraBoldMD', 'extraBoldXL']}>Product</Heading>
+      <Heading variant={['extraBoldMD', 'extraBoldXL']} lineHeight='normal'>
+        Product
+      </Heading>
       <NextLink href='/' passHref>
         <Text size={['14', '20']} fontWeight='SemiBold'>
           See All
