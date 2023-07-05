@@ -3,7 +3,7 @@ import React from 'react'
 
 // Components
 const Hero = dynamic(() => import('@components/Sections/Hero'))
-const BestSellingProduct = dynamic(() => import('@components/Sections/BestSellerProducts'))
+const BestSellerProducts = dynamic(() => import('@components/Sections/BestSellerProducts'))
 const Categories = dynamic(() => import('@components/Sections/Categories'))
 const Products = dynamic(() => import('@components/Sections/Products'))
 const CategoriesDetail = dynamic(() => import('@components/Sections/CategoriesDetail'))
@@ -14,7 +14,7 @@ const Home = () => {
   return (
     <>
       <Hero />
-      <BestSellingProduct />
+      <BestSellerProducts />
       <Categories />
       <Products />
       <CategoriesDetail />

@@ -49,7 +49,7 @@ exports[`SignIn render Should SignIn match Snapshot 1`] = `
         </svg>
       </div>
       <h2
-        class="chakra-heading css-12ezzy9"
+        class="chakra-heading css-zgeo2e"
       >
         Furniture Marketplace
       </h2>
@@ -171,7 +171,7 @@ exports[`SignIn render Should SignIn match Snapshot 1`] = `
       class="chakra-stack css-1etrxmq"
     >
       <h2
-        class="chakra-heading css-zoz2yj"
+        class="chakra-heading css-2zbbu2"
       >
         Login to Shop Bag
       </h2>

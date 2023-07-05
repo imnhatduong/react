@@ -3,7 +3,7 @@
 exports[`Navigation render Should Navigation match Snapshot 1`] = `
 <div>
   <div
-    class="chakra-stack css-671mbs"
+    class="chakra-stack css-17fre3w"
     style="margin-top: 0px;"
   >
     <a
@@ -84,7 +84,7 @@ exports[`Navigation render Should Navigation match Snapshot 1`] = `
     </div>
   </div>
   <div
-    class="css-14e2syq"
+    class="css-1whv18x"
   >
     <div
       class="chakra-stack css-1trjysb"

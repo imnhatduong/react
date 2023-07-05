@@ -86,7 +86,7 @@ const CARD: TProducts = [
   },
 ]
 
-const BestSellingProduct = () => (
+const BestSellerProducts = () => (
   <Container as='section' maxW='full' p={['25px 20px', '50px 100px']}>
     <Stack flexDir='row' justifyContent='space-between' alignItems='center' mb={['20px', '50px']}>
       <Heading variant={['extraBoldMD', 'extraBoldXL']} lineHeight='normal'>
@@ -108,4 +108,4 @@ const BestSellingProduct = () => (
   </Container>
 )
 
-export default BestSellingProduct
+export default BestSellerProducts
