@@ -2,6 +2,7 @@ import dynamic from 'next/dynamic'
 
 import type { Metadata } from 'next'
 import { BASE_URL } from '@constants/endPoints'
+import { PAGE_URL } from '@constants/routes'
 
 const HomePage = dynamic(() => import('./HomePage'))
 
@@ -14,7 +15,7 @@ export const metadata: Metadata = {
   manifest: '/site.webmanifest',
   openGraph: {
     type: 'website',
-    url: BASE_URL,
+    url: `${BASE_URL}${PAGE_URL.HOME}`,
     title: 'Shop Bag',
     description: 'Furniture Marketplace Shop Bag',
     siteName: 'Shop Bag',
