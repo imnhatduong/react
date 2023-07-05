@@ -8,7 +8,7 @@ import dynamic from 'next/dynamic'
 import type { SubmitHandler } from 'react-hook-form'
 
 // Mocks
-import { SLIDE_DATA } from '@mock/dataMock'
+import { SlideMock } from '@mock/dataMock'
 
 // Hooks
 import { useAuthContext } from '@hooks/useAuthContext'
@@ -81,7 +81,7 @@ const SignInPage = () => {
 
   return (
     <Flex flexDirection={['column', 'row']} w='full' h='full'>
-      <SignInSlider sliders={SLIDE_DATA} />
+      <SignInSlider sliders={SlideMock} />
       <SignInForm
         usernameError={errorMsgs?.username}
         passwordError={errorMsgs?.password}

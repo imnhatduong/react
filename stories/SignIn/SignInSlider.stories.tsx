@@ -1,5 +1,5 @@
 import SignInSlider from '@components/SignIn/SignInSlider'
-import { SLIDE_DATA } from '@mock/dataMock'
+import { SlideMock } from '@mock/dataMock'
 import type { Meta } from '@storybook/react'
 
 const meta: Meta<typeof SignInSlider> = {
@@ -10,7 +10,7 @@ const meta: Meta<typeof SignInSlider> = {
 export default meta
 
 const SignInSliderStories = () => {
-  return <SignInSlider sliders={SLIDE_DATA} />
+  return <SignInSlider sliders={SlideMock} />
 }
 
 export const Default = {

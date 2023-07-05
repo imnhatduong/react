@@ -8,10 +8,10 @@ import { SUCCESS_RESPONSE } from '@constants/responseStatus'
 import type { IUser } from '@matched-types/auth'
 
 // Mocks
-import { USERS } from '@mock/dataMock'
+import { UserMock } from '@mock/dataMock'
 
 export default async function usersHandler(_: NextApiRequest, res: NextApiResponse) {
-  const response: IUser[] = USERS
+  const response: IUser[] = UserMock
 
   // Username and password match
   return res.status(SUCCESS_RESPONSE.OK).json(response)
