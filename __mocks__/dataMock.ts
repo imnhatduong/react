@@ -9,6 +9,15 @@ import furniture4 from '@public/images/furniture-4.jpg'
 import SOFA_GREY from '@public/images/bg-hero.png'
 import SOFA_GREEN from '@public/images/sofa-green.jpg'
 import CHAIR_YELLOW from '@public/images/chair-yellow.jpg'
+import ALFA_MART from '@public/images/alfa-mart.png'
+import INDO_MART from '@public/images/indomaret.png'
+import GOPAY from '@public/images/gopay.png'
+import OVO from '@public/images/ovo.png'
+import LINK_AJA from '@public/images/link-aja.png'
+import BCA from '@public/images/bca-bank.png'
+import MANDIRI from '@public/images/mandiri-bank.png'
+import BRI from '@public/images/bri-bank.png'
+import PAYPAL from '@public/images/paypal.png'
 
 export const SlideMock = [
   {
@@ -398,5 +407,71 @@ export const ArticlesMock = [
     imageAlt: 'Picture of furniture sofa4',
     description:
       '4Houseplants are good for your health — and not just for their visual beauty. Why? They essentially do the opposite of what we do when we breathe: release oxygen and absorb carbon dioxide. This not only freshens up the air, but also eliminates harmful toxins. Extensive research by NASA has revealed that houseplants can remove up to 87 per cent of air toxin in 24 hours. Studies have also proven that indoor plants improve concentration and productivity (by up to 15 percent!), reduce stress levels and boost your mood — making them perfect for not just your home but your work space, too. At work, place plants, especially those with broad leaves, on your desk; they will help regulate humidity and increase levels of positivity — seeing greenery and nature help us feel more relaxed and calm, which in turn benefits your every day mood. Indoor plants serve a practical and aesthetic purpose, and will enhance your life. How to Create your Personal Plant Sanctuary. An indoor garden can be your refuge from the outside world, and for many people it is a source of great joy. Whether you live in a small apartment, or a large house, by introducing certain plants into your home, you will start to notice improvements to your health, and overall happiness. As well as enhancing your mood and creating a living space that is soothing to be in, plants can also help with loneliness and depression: caring for a living thing gives us a purpose and is rewarding — especially when you see that living thing bloom and thrive. choose the right plants for the an optimal nights sleep. Although plants release oxygen during the day, it is worth remembering that, at night, when photosynthesis stops, most plants switch things up and release carbon dioxide. However plants such as orchids, succulents, snake plants and bromeliads do the opposite and emit oxygen, making them perfect plants for the bedroom (and getting better sleep). Beware of too much sun. Most indoor plants don’t like direct midday sun, so please be wary of this when placing plants in your home. There are very obvious warning signs to look out for, such as leaf burn, spotting or sudden leaf-fall. Most plants can be easily rescued, so don’t panic! Often it is a case of not watering them too much, or letting the soil dry out a bit if it is feeling too soggy. Check if your plant is sitting by a cold draft as this can case the leaves to curl and eventually drop off. Organic fertilizers are a great way to revive your plants.',
+  },
+]
+
+export const MiniMarketMock = [
+  {
+    id: 1,
+    value: 'alfaMart',
+    image: ALFA_MART,
+    altImage: 'Logo brand of Alfa Mart',
+  },
+  {
+    id: 2,
+    value: 'indoMaret',
+    image: INDO_MART,
+    altImage: 'Logo brand of Indo Maret',
+  },
+]
+
+export const DigitalWalletMock = [
+  {
+    id: 1,
+    value: 'goPay',
+    image: GOPAY,
+    altImage: 'Logo brand of Go Pay',
+  },
+  {
+    id: 2,
+    value: 'ovo',
+    image: OVO,
+    altImage: 'Logo brand of Ovo',
+  },
+  {
+    id: 3,
+    value: 'linkAja',
+    image: LINK_AJA,
+    altImage: 'Logo brand of Link Aja',
+  },
+]
+
+export const BankMock = [
+  {
+    id: 1,
+    value: 'bca',
+    image: BCA,
+    altImage: 'Logo brand of Bca Bank',
+  },
+  {
+    id: 2,
+    value: 'mandiri',
+    image: MANDIRI,
+    altImage: 'Logo brand of Mandiri Bank',
+  },
+  {
+    id: 3,
+    value: 'bri',
+    image: BRI,
+    altImage: 'Logo brand of Bri Bank',
+  },
+]
+
+export const PaymentMock = [
+  {
+    id: 1,
+    value: 'payPal',
+    image: PAYPAL,
+    altImage: 'Logo brand of Paypal',
   },
 ]
