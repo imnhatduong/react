@@ -3,9 +3,15 @@ import React from 'react'
 
 // Components
 const Hero = dynamic(() => import('@components/Sections/Hero'))
+const BestSellingProduct = dynamic(() => import('@components/Sections/BestSellerProducts'))
 
 const Home = () => {
-  return <Hero />
+  return (
+    <>
+      <Hero />
+      <BestSellingProduct />
+    </>
+  )
 }
 
 export default Home

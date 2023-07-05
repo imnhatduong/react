@@ -66,7 +66,7 @@ export const Heading: ComponentStyleConfig = {
       fontSize: '40px',
     },
     primary: {
-      fontSize: { base: '19px', sm: '47px' },
+      fontSize: { base: '22px', sm: '50px' },
     },
   },
   defaultProps: {
