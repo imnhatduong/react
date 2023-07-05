@@ -13,7 +13,12 @@ const PaymentPage = () => (
 
     <PaymentOptions />
     <Stack w='full' alignItems='flex-end' mt={['25px', '50px']}>
-      <ButtonGroup firstName='Pay Now' lastName='Back to Shipping Data' lastPath='/' />
+      <ButtonGroup
+        firstName='Pay Now'
+        firstPath='/'
+        lastName='Back to Shipping Data'
+        lastPath='/'
+      />
     </Stack>
   </Flex>
 )
