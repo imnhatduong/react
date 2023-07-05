@@ -1,27 +1,33 @@
 import dynamic from 'next/dynamic'
-import React from 'react'
 
-// Components
-const Hero = dynamic(() => import('@components/Sections/Hero'))
-const BestSellerProducts = dynamic(() => import('@components/Sections/BestSellerProducts'))
-const Categories = dynamic(() => import('@components/Sections/Categories'))
-const Products = dynamic(() => import('@components/Sections/Products'))
-const CategoriesDetail = dynamic(() => import('@components/Sections/CategoriesDetail'))
-const Article = dynamic(() => import('@components/Sections/Article'))
-const ListArticles = dynamic(() => import('@components/Sections/ListArticles'))
+import type { Metadata } from 'next'
+import { BASE_URL } from '@constants/endPoints'
+
+const HomePage = dynamic(() => import('./HomePage'))
+
+export const metadata: Metadata = {
+  title: 'Shop Bag',
+  description: 'Furniture Marketplace Shop Bag',
+  keywords: ['shop bag', 'nextjs', 'furniture marketplace'],
+  viewport: 'width=device-width, initial-scale=1',
+  icons: { icon: '/favicon.ico' },
+  manifest: '/site.webmanifest',
+  openGraph: {
+    type: 'website',
+    url: BASE_URL,
+    title: 'Shop Bag',
+    description: 'Furniture Marketplace Shop Bag',
+    siteName: 'Shop Bag',
+  },
+  twitter: {
+    title: 'Shop Bag',
+    description: 'Furniture Marketplace Shop Bag',
+    card: 'summary',
+  },
+}
 
 const Home = () => {
-  return (
-    <>
-      <Hero />
-      <BestSellerProducts />
-      <Categories />
-      <Products />
-      <CategoriesDetail />
-      <Article />
-      <ListArticles />
-    </>
-  )
+  return <HomePage />
 }
 
 export default Home
