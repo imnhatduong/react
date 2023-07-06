@@ -17,7 +17,7 @@ import ArrowForwardIcon from '@components/Icons/ArrowForwardIcon'
 import Image from '../Common/Image'
 
 type TArticle = {
-  id: number
+  id: string
   title: string
   image: StaticImageData
   imageAlt: string

@@ -7,7 +7,7 @@ import Image from 'next/legacy/image'
 import RadioBox from './RadioBox'
 
 type TRadioBoxImageList = {
-  id: number
+  id: string
   value: string
   image: StaticImageData
   altImage: string

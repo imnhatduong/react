@@ -287,7 +287,7 @@ exports[`SignIn render Should SignIn match Snapshot 1`] = `
           class="chakra-stack css-g6ykbf"
         >
           <p
-            class="chakra-text css-8uzelh"
+            class="chakra-text css-1vl0whu"
           >
             Didn’t Have Account?
           </p>
@@ -296,7 +296,7 @@ exports[`SignIn render Should SignIn match Snapshot 1`] = `
             style="margin-top: 0px; padding-left: 4px;"
           >
             <p
-              class="chakra-text css-istkr7"
+              class="chakra-text css-1mpbvs0"
             >
               Register
             </p>
@@ -342,7 +342,7 @@ exports[`SignIn render Should SignIn match Snapshot 1`] = `
                 </svg>
               </span>
               <p
-                class="chakra-text css-1btuxbt"
+                class="chakra-text css-1gvoya1"
               >
                 Google
               </p>
@@ -367,7 +367,7 @@ exports[`SignIn render Should SignIn match Snapshot 1`] = `
                 </svg>
               </span>
               <p
-                class="chakra-text css-1btuxbt"
+                class="chakra-text css-1gvoya1"
               >
                 Facebook
               </p>

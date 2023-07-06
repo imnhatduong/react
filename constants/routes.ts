@@ -3,4 +3,6 @@ export const PAGE_URL = {
   SIGNIN: { TITLE: 'SignIn', URL: '/signin' },
   WISHLIST: { TITLE: 'WishList', URL: '/wishlist' },
   PAYMENT: { TITLE: 'Payment', URL: '/payment' },
+  CART: { TITLE: 'Cart', URL: '/cart' },
+  SHIPPING: { TITLE: 'Shipping', URL: '/shipping' },
 }

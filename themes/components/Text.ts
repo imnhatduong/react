@@ -7,6 +7,7 @@ export const Text: ComponentStyleConfig = {
     fontSize: '16px',
     overflow: 'hidden',
     textOverflow: 'ellipsis',
+    lineHeight: 'normal',
   },
   sizes: {
     12: {

@@ -494,7 +494,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
               </div>
             </a>
             <p
-              className="chakra-text css-ixtu3m"
+              className="chakra-text css-1u87w9r"
             >
               We are the best furniture platform. We are already working on thousands of future home projects. Trust us, you will surely be satisfied
             </p>
@@ -511,7 +511,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
               className="chakra-stack css-ppmla1"
             >
               <p
-                className="chakra-text css-1o9t02k"
+                className="chakra-text css-liv8y5"
               >
                 Community
               </p>
@@ -529,7 +529,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
                     onTouchStart={[Function]}
                   >
                     <p
-                      className="chakra-text css-1eopg8y"
+                      className="chakra-text css-63f6z0"
                       data-testid="link"
                     >
                       Job Board
@@ -546,7 +546,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
                     onTouchStart={[Function]}
                   >
                     <p
-                      className="chakra-text css-1eopg8y"
+                      className="chakra-text css-63f6z0"
                       data-testid="link"
                     >
                       Career Advice
@@ -563,7 +563,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
                     onTouchStart={[Function]}
                   >
                     <p
-                      className="chakra-text css-1eopg8y"
+                      className="chakra-text css-63f6z0"
                       data-testid="link"
                     >
                       Pricing
@@ -580,7 +580,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
                     onTouchStart={[Function]}
                   >
                     <p
-                      className="chakra-text css-1eopg8y"
+                      className="chakra-text css-63f6z0"
                       data-testid="link"
                     >
                       Assessments
@@ -597,7 +597,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
                     onTouchStart={[Function]}
                   >
                     <p
-                      className="chakra-text css-1eopg8y"
+                      className="chakra-text css-63f6z0"
                       data-testid="link"
                     >
                       Powered
@@ -610,7 +610,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
               className="chakra-stack css-ppmla1"
             >
               <p
-                className="chakra-text css-1o9t02k"
+                className="chakra-text css-liv8y5"
               >
                 About Us
               </p>
@@ -628,7 +628,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
                     onTouchStart={[Function]}
                   >
                     <p
-                      className="chakra-text css-1eopg8y"
+                      className="chakra-text css-63f6z0"
                       data-testid="link"
                     >
                       Career
@@ -645,7 +645,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
                     onTouchStart={[Function]}
                   >
                     <p
-                      className="chakra-text css-1eopg8y"
+                      className="chakra-text css-63f6z0"
                       data-testid="link"
                     >
                       Internship
@@ -662,7 +662,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
                     onTouchStart={[Function]}
                   >
                     <p
-                      className="chakra-text css-1eopg8y"
+                      className="chakra-text css-63f6z0"
                       data-testid="link"
                     >
                       Press
@@ -679,7 +679,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
                     onTouchStart={[Function]}
                   >
                     <p
-                      className="chakra-text css-1eopg8y"
+                      className="chakra-text css-63f6z0"
                       data-testid="link"
                     >
                       Blog
@@ -696,7 +696,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
                     onTouchStart={[Function]}
                   >
                     <p
-                      className="chakra-text css-1eopg8y"
+                      className="chakra-text css-63f6z0"
                       data-testid="link"
                     >
                       Contact
@@ -709,7 +709,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
               className="chakra-stack css-ppmla1"
             >
               <p
-                className="chakra-text css-1o9t02k"
+                className="chakra-text css-liv8y5"
               >
                 Help & Support
               </p>
@@ -727,7 +727,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
                     onTouchStart={[Function]}
                   >
                     <p
-                      className="chakra-text css-1eopg8y"
+                      className="chakra-text css-63f6z0"
                       data-testid="link"
                     >
                       Job Search
@@ -744,7 +744,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
                     onTouchStart={[Function]}
                   >
                     <p
-                      className="chakra-text css-1eopg8y"
+                      className="chakra-text css-63f6z0"
                       data-testid="link"
                     >
                       Hello
@@ -761,7 +761,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
                     onTouchStart={[Function]}
                   >
                     <p
-                      className="chakra-text css-1eopg8y"
+                      className="chakra-text css-63f6z0"
                       data-testid="link"
                     >
                       Hiring
@@ -778,7 +778,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
                     onTouchStart={[Function]}
                   >
                     <p
-                      className="chakra-text css-1eopg8y"
+                      className="chakra-text css-63f6z0"
                       data-testid="link"
                     >
                       Talent Guide
@@ -795,7 +795,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
                     onTouchStart={[Function]}
                   >
                     <p
-                      className="chakra-text css-1eopg8y"
+                      className="chakra-text css-63f6z0"
                       data-testid="link"
                     >
                       Online Test
@@ -811,7 +811,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
                 className="css-1fwdkaw"
               >
                 <p
-                  className="chakra-text css-1o9t02k"
+                  className="chakra-text css-liv8y5"
                 >
                   Contact Us
                 </p>
@@ -829,7 +829,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
                       onTouchStart={[Function]}
                     >
                       <p
-                        className="chakra-text css-1eopg8y"
+                        className="chakra-text css-63f6z0"
                         data-testid="link"
                       >
                         Hello@shopbag.com
@@ -846,7 +846,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
                       onTouchStart={[Function]}
                     >
                       <p
-                        className="chakra-text css-1eopg8y"
+                        className="chakra-text css-63f6z0"
                         data-testid="link"
                       >
                         081437650889
@@ -933,7 +933,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
               onTouchStart={[Function]}
             >
               <p
-                className="chakra-text css-1eopg8y"
+                className="chakra-text css-63f6z0"
               >
                 Term of Service
               </p>
@@ -945,7 +945,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
               onTouchStart={[Function]}
             >
               <p
-                className="chakra-text css-1eopg8y"
+                className="chakra-text css-63f6z0"
               >
                 Sitemap
               </p>
@@ -957,7 +957,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
               onTouchStart={[Function]}
             >
               <p
-                className="chakra-text css-1eopg8y"
+                className="chakra-text css-63f6z0"
               >
                 Privacy Policy
               </p>
@@ -969,14 +969,14 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
               onTouchStart={[Function]}
             >
               <p
-                className="chakra-text css-1eopg8y"
+                className="chakra-text css-63f6z0"
               >
                 Partners & Affiliates
               </p>
             </a>
           </div>
           <p
-            className="chakra-text css-1qzrhxj"
+            className="chakra-text css-69kteu"
           >
             2019 © Test - All right reserved
           </p>
@@ -990,7 +990,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
               onTouchStart={[Function]}
             >
               <p
-                className="chakra-text css-1eopg8y"
+                className="chakra-text css-63f6z0"
               >
                 Term of Service
               </p>
@@ -1002,7 +1002,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
               onTouchStart={[Function]}
             >
               <p
-                className="chakra-text css-1eopg8y"
+                className="chakra-text css-63f6z0"
               >
                 Privacy Policy
               </p>
@@ -1014,7 +1014,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
               onTouchStart={[Function]}
             >
               <p
-                className="chakra-text css-1eopg8y"
+                className="chakra-text css-63f6z0"
               >
                 Partners & Affiliates
               </p>
@@ -1026,7 +1026,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
               onTouchStart={[Function]}
             >
               <p
-                className="chakra-text css-1eopg8y"
+                className="chakra-text css-63f6z0"
               >
                 Sitemap
               </p>

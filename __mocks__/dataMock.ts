@@ -72,80 +72,80 @@ export const UserMock = [
 
 export const CommunityLinks = [
   {
-    id: 1,
+    id: uuidv4(),
     name: 'Job Board',
   },
   {
-    id: 2,
+    id: uuidv4(),
     name: 'Career Advice',
   },
   {
-    id: 3,
+    id: uuidv4(),
     name: 'Pricing',
   },
   {
-    id: 4,
+    id: uuidv4(),
     name: 'Assessments',
   },
   {
-    id: 5,
+    id: uuidv4(),
     name: 'Powered',
   },
 ]
 
 export const AboutUsLinks = [
   {
-    id: 1,
+    id: uuidv4(),
     name: 'Career',
   },
   {
-    id: 2,
+    id: uuidv4(),
     name: 'Internship',
   },
   {
-    id: 3,
+    id: uuidv4(),
     name: 'Press',
   },
   {
-    id: 4,
+    id: uuidv4(),
     name: 'Blog',
   },
   {
-    id: 5,
+    id: uuidv4(),
     name: 'Contact',
   },
 ]
 
 export const HelpAndSupportLinks = [
   {
-    id: 1,
+    id: uuidv4(),
     name: 'Job Search',
   },
   {
-    id: 2,
+    id: uuidv4(),
     name: 'Hello',
   },
   {
-    id: 3,
+    id: uuidv4(),
     name: 'Hiring',
   },
   {
-    id: 4,
+    id: uuidv4(),
     name: 'Talent Guide',
   },
   {
-    id: 5,
+    id: uuidv4(),
     name: 'Online Test',
   },
 ]
 
 export const ContactUsLinks = [
   {
-    id: 1,
+    id: uuidv4(),
     name: 'Hello@shopbag.com',
   },
   {
-    id: 2,
+    id: uuidv4(),
     name: '081437650889',
   },
 ]
@@ -222,7 +222,7 @@ export const CategoriesMock = {
 
 export const ProductsMock = [
   {
-    id: 1,
+    id: uuidv4(),
     name: 'Green Slepper Sofa',
     category: 'Sofa',
     images: {
@@ -232,10 +232,10 @@ export const ProductsMock = [
     imageAlt: 'Picture of Full set Grey Sofa With Pillows',
     description: 'Modern home in city center in the heart of historic Los Angele',
     details: [
-      { id: 1, content: 'High Quality Leathers' },
-      { id: 2, content: 'High Quality Paints' },
-      { id: 3, content: 'High Quality Woods' },
-      { id: 4, content: 'Cheaps Price' },
+      { id: uuidv4(), content: 'High Quality Leathers' },
+      { id: uuidv4(), content: 'High Quality Paints' },
+      { id: uuidv4(), content: 'High Quality Woods' },
+      { id: uuidv4(), content: 'Cheaps Price' },
     ],
     color: 'green',
     price: 120,
@@ -244,7 +244,7 @@ export const ProductsMock = [
     rating: 5,
   },
   {
-    id: 2,
+    id: uuidv4(),
     name: 'Yellow Chair X Banana Kitty',
     category: 'Chair',
     images: {
@@ -254,10 +254,10 @@ export const ProductsMock = [
     imageAlt: 'Picture of Full set Grey Sofa With Pillow',
     description: 'Modern home in city center in the heart of historic Los Angeles',
     details: [
-      { id: 1, content: 'High Quality Leathers2' },
-      { id: 2, content: 'High Quality Paints2' },
-      { id: 3, content: 'High Quality Woods2' },
-      { id: 4, content: 'Cheaps Price2' },
+      { id: uuidv4(), content: 'High Quality Leathers2' },
+      { id: uuidv4(), content: 'High Quality Paints2' },
+      { id: uuidv4(), content: 'High Quality Woods2' },
+      { id: uuidv4(), content: 'Cheaps Price2' },
     ],
     color: 'yellow',
     price: 699,
@@ -266,7 +266,7 @@ export const ProductsMock = [
     rating: 5,
   },
   {
-    id: 3,
+    id: uuidv4(),
     name: 'Fullset Grey Sofa With Pillow',
     category: 'Sofa',
     images: {
@@ -276,10 +276,10 @@ export const ProductsMock = [
     imageAlt: 'Picture of Full set Grey Sofa With Pillow',
     description: 'Modern home in city center in the heart of historic Los Angeles',
     details: [
-      { id: 1, content: 'High Quality Leathers3' },
-      { id: 2, content: 'High Quality Paints3' },
-      { id: 3, content: 'High Quality Woods3' },
-      { id: 4, content: 'Cheaps Price3' },
+      { id: uuidv4(), content: 'High Quality Leathers3' },
+      { id: uuidv4(), content: 'High Quality Paints3' },
+      { id: uuidv4(), content: 'High Quality Woods3' },
+      { id: uuidv4(), content: 'Cheaps Price3' },
     ],
     color: 'grey',
     price: 820,
@@ -288,7 +288,7 @@ export const ProductsMock = [
     rating: 5,
   },
   {
-    id: 4,
+    id: uuidv4(),
     name: 'Fullset Grey Sofa',
     category: 'Sofa',
     images: {
@@ -298,10 +298,10 @@ export const ProductsMock = [
     imageAlt: 'Picture of Full set Grey Sofa',
     description: 'Modern home in city center',
     details: [
-      { id: 1, content: 'High Quality Leathers4' },
-      { id: 2, content: 'High Quality Paints4' },
-      { id: 3, content: 'High Quality Woods4' },
-      { id: 4, content: 'Cheaps Price4' },
+      { id: uuidv4(), content: 'High Quality Leathers4' },
+      { id: uuidv4(), content: 'High Quality Paints4' },
+      { id: uuidv4(), content: 'High Quality Woods4' },
+      { id: uuidv4(), content: 'Cheaps Price4' },
     ],
     color: 'grey',
     price: 820,
@@ -313,7 +313,7 @@ export const ProductsMock = [
 
 export const ArticlesMock = [
   {
-    id: 1,
+    id: uuidv4(),
     title: 'Plants make the atmosphere of the house come alive',
     image: SOFA_GREEN,
     imageAlt: 'Picture of furniture chair and table office',
@@ -321,7 +321,7 @@ export const ArticlesMock = [
       'Houseplants are good for your health — and not just for their visual beauty. Why? They essentially do the opposite of what we do when we breathe: release oxygen and absorb carbon dioxide. This not only freshens up the air, but also eliminates harmful toxins. Extensive research by NASA has revealed that houseplants can remove up to 87 per cent of air toxin in 24 hours. Studies have also proven that indoor plants improve concentration and productivity (by up to 15 percent!), reduce stress levels and boost your mood — making them perfect for not just your home but your work space, too. At work, place plants, especially those with broad leaves, on your desk; they will help regulate humidity and increase levels of positivity — seeing greenery and nature help us feel more relaxed and calm, which in turn benefits your every day mood. Indoor plants serve a practical and aesthetic purpose, and will enhance your life. How to Create your Personal Plant Sanctuary. An indoor garden can be your refuge from the outside world, and for many people it is a source of great joy. Whether you live in a small apartment, or a large house, by introducing certain plants into your home, you will start to notice improvements to your health, and overall happiness. As well as enhancing your mood and creating a living space that is soothing to be in, plants can also help with loneliness and depression: caring for a living thing gives us a purpose and is rewarding — especially when you see that living thing bloom and thrive. choose the right plants for the an optimal nights sleep. Although plants release oxygen during the day, it is worth remembering that, at night, when photosynthesis stops, most plants switch things up and release carbon dioxide. However plants such as orchids, succulents, snake plants and bromeliads do the opposite and emit oxygen, making them perfect plants for the bedroom (and getting better sleep). Beware of too much sun. Most indoor plants don’t like direct midday sun, so please be wary of this when placing plants in your home. There are very obvious warning signs to look out for, such as leaf burn, spotting or sudden leaf-fall. Most plants can be easily rescued, so don’t panic! Often it is a case of not watering them too much, or letting the soil dry out a bit if it is feeling too soggy. Check if your plant is sitting by a cold draft as this can case the leaves to curl and eventually drop off. Organic fertilizers are a great way to revive your plants.',
   },
   {
-    id: 2,
+    id: uuidv4(),
     title: 'Good Lighting Makes The Home More Light',
     image: SOFA_GREY,
     imageAlt: 'Picture of furniture dest office',
@@ -329,7 +329,7 @@ export const ArticlesMock = [
       'Houseplants are good for your health — and not just for their visual beauty. Why? They essentially do the opposite of what we do when we breathe: release oxygen and absorb carbon dioxide. This not only freshens up the air, but also eliminates harmful toxins. Extensive research by NASA has revealed that houseplants can remove up to 87 per cent of air toxin in 24 hours. Studies have also proven that indoor plants improve concentration and productivity (by up to 15 percent!), reduce stress levels and boost your mood — making them perfect for not just your home but your work space, too. At work, place plants, especially those with broad leaves, on your desk; they will help regulate humidity and increase levels of positivity — seeing greenery and nature help us feel more relaxed and calm, which in turn benefits your every day mood. Indoor plants serve a practical and aesthetic purpose, and will enhance your life. How to Create your Personal Plant Sanctuary. An indoor garden can be your refuge from the outside world, and for many people it is a source of great joy. Whether you live in a small apartment, or a large house, by introducing certain plants into your home, you will start to notice improvements to your health, and overall happiness. As well as enhancing your mood and creating a living space that is soothing to be in, plants can also help with loneliness and depression: caring for a living thing gives us a purpose and is rewarding — especially when you see that living thing bloom and thrive. choose the right plants for the an optimal nights sleep. Although plants release oxygen during the day, it is worth remembering that, at night, when photosynthesis stops, most plants switch things up and release carbon dioxide. However plants such as orchids, succulents, snake plants and bromeliads do the opposite and emit oxygen, making them perfect plants for the bedroom (and getting better sleep). Beware of too much sun. Most indoor plants don’t like direct midday sun, so please be wary of this when placing plants in your home. There are very obvious warning signs to look out for, such as leaf burn, spotting or sudden leaf-fall. Most plants can be easily rescued, so don’t panic! Often it is a case of not watering them too much, or letting the soil dry out a bit if it is feeling too soggy. Check if your plant is sitting by a cold draft as this can case the leaves to curl and eventually drop off.',
   },
   {
-    id: 3,
+    id: uuidv4(),
     title: 'Classic Style Makes Houses Look More Expensive',
     image: CHAIR_YELLOW,
     imageAlt: 'Picture of furniture sofa',
@@ -337,7 +337,7 @@ export const ArticlesMock = [
       'Houseplants are good for your health — and not just for their visual beauty. Why? They essentially do the opposite of what we do when we breathe: release oxygen and absorb carbon dioxide. This not only freshens up the air, but also eliminates harmful toxins. Extensive research by NASA has revealed that houseplants can remove up to 87 per cent of air toxin in 24 hours. Studies have also proven that indoor plants improve concentration and productivity (by up to 15 percent!), reduce stress levels and boost your mood — making them perfect for not just your home but your work space, too. At work, place plants, especially those with broad leaves, on your desk; they will help regulate humidity and increase levels of positivity — seeing greenery and nature help us feel more relaxed and calm, which in turn benefits your every day mood. Indoor plants serve a practical and aesthetic purpose, and will enhance your life. How to Create your Personal Plant Sanctuary. An indoor garden can be your refuge from the outside world, and for many people it is a source of great joy. Whether you live in a small apartment, or a large house, by introducing certain plants into your home, you will start to notice improvements to your health, and overall happiness. As well as enhancing your mood and creating a living space that is soothing to be in, plants can also help with loneliness and depression: caring for a living thing gives us a purpose and is rewarding — especially when you see that living thing bloom and thrive. choose the right plants for the an optimal nights sleep. Although plants release oxygen during the day, it is worth remembering that, at night, when photosynthesis stops, most plants switch things up and release carbon dioxide. However plants such as orchids, succulents, snake plants and bromeliads do the opposite and emit oxygen, making them perfect plants for the bedroom (and getting better sleep). Beware of too much sun. Most indoor plants don’t like direct midday sun, so please be wary of this when placing plants in your home. There are very obvious warning signs to look out for, such as leaf burn, spotting or sudden leaf-fall. Most plants can be easily rescued, so don’t panic! Often it is a case of not watering them too much, or letting the soil dry out a bit if it is feeling too soggy. Check if your plant is sitting by a cold draft as this can case the leaves to curl and eventually drop off. Organic fertilizers are a great way to revive your plants.',
   },
   {
-    id: 4,
+    id: uuidv4(),
     title: 'Plants make the atmosphere of the house come alive2',
     image: SOFA_GREEN,
     imageAlt: 'Picture of furniture chair and table office2',
@@ -345,7 +345,7 @@ export const ArticlesMock = [
       '2Houseplants are good for your health — and not just for their visual beauty. Why? They essentially do the opposite of what we do when we breathe: release oxygen and absorb carbon dioxide. This not only freshens up the air, but also eliminates harmful toxins. Extensive research by NASA has revealed that houseplants can remove up to 87 per cent of air toxin in 24 hours. Studies have also proven that indoor plants improve concentration and productivity (by up to 15 percent!), reduce stress levels and boost your mood — making them perfect for not just your home but your work space, too. At work, place plants, especially those with broad leaves, on your desk; they will help regulate humidity and increase levels of positivity — seeing greenery and nature help us feel more relaxed and calm, which in turn benefits your every day mood. Indoor plants serve a practical and aesthetic purpose, and will enhance your life. How to Create your Personal Plant Sanctuary. An indoor garden can be your refuge from the outside world, and for many people it is a source of great joy. Whether you live in a small apartment, or a large house, by introducing certain plants into your home, you will start to notice improvements to your health, and overall happiness. As well as enhancing your mood and creating a living space that is soothing to be in, plants can also help with loneliness and depression: caring for a living thing gives us a purpose and is rewarding — especially when you see that living thing bloom and thrive. choose the right plants for the an optimal nights sleep. Although plants release oxygen during the day, it is worth remembering that, at night, when photosynthesis stops, most plants switch things up and release carbon dioxide. However plants such as orchids, succulents, snake plants and bromeliads do the opposite and emit oxygen, making them perfect plants for the bedroom (and getting better sleep). Beware of too much sun. Most indoor plants don’t like direct midday sun, so please be wary of this when placing plants in your home. There are very obvious warning signs to look out for, such as leaf burn, spotting or sudden leaf-fall. Most plants can be easily rescued, so don’t panic! Often it is a case of not watering them too much, or letting the soil dry out a bit if it is feeling too soggy. Check if your plant is sitting by a cold draft as this can case the leaves to curl and eventually drop off. Organic fertilizers are a great way to revive your plants.',
   },
   {
-    id: 5,
+    id: uuidv4(),
     title: 'Good Lighting Makes The Home More Light2',
     image: SOFA_GREY,
     imageAlt: 'Picture of furniture dest office2',
@@ -353,7 +353,7 @@ export const ArticlesMock = [
       '2Houseplants are good for your health — and not just for their visual beauty. Why? They essentially do the opposite of what we do when we breathe: release oxygen and absorb carbon dioxide. This not only freshens up the air, but also eliminates harmful toxins. Extensive research by NASA has revealed that houseplants can remove up to 87 per cent of air toxin in 24 hours. Studies have also proven that indoor plants improve concentration and productivity (by up to 15 percent!), reduce stress levels and boost your mood — making them perfect for not just your home but your work space, too. At work, place plants, especially those with broad leaves, on your desk; they will help regulate humidity and increase levels of positivity — seeing greenery and nature help us feel more relaxed and calm, which in turn benefits your every day mood. Indoor plants serve a practical and aesthetic purpose, and will enhance your life. How to Create your Personal Plant Sanctuary. An indoor garden can be your refuge from the outside world, and for many people it is a source of great joy. Whether you live in a small apartment, or a large house, by introducing certain plants into your home, you will start to notice improvements to your health, and overall happiness. As well as enhancing your mood and creating a living space that is soothing to be in, plants can also help with loneliness and depression: caring for a living thing gives us a purpose and is rewarding — especially when you see that living thing bloom and thrive. choose the right plants for the an optimal nights sleep. Although plants release oxygen during the day, it is worth remembering that, at night, when photosynthesis stops, most plants switch things up and release carbon dioxide. However plants such as orchids, succulents, snake plants and bromeliads do the opposite and emit oxygen, making them perfect plants for the bedroom (and getting better sleep). Beware of too much sun. Most indoor plants don’t like direct midday sun, so please be wary of this when placing plants in your home. There are very obvious warning signs to look out for, such as leaf burn, spotting or sudden leaf-fall. Most plants can be easily rescued, so don’t panic! Often it is a case of not watering them too much, or letting the soil dry out a bit if it is feeling too soggy. Check if your plant is sitting by a cold draft as this can case the leaves to curl and eventually drop off.',
   },
   {
-    id: 6,
+    id: uuidv4(),
     title: 'Classic Style Makes Houses Look More Expensive2',
     image: CHAIR_YELLOW,
     imageAlt: 'Picture of furniture sofa2',
@@ -361,7 +361,7 @@ export const ArticlesMock = [
       '2Houseplants are good for your health — and not just for their visual beauty. Why? They essentially do the opposite of what we do when we breathe: release oxygen and absorb carbon dioxide. This not only freshens up the air, but also eliminates harmful toxins. Extensive research by NASA has revealed that houseplants can remove up to 87 per cent of air toxin in 24 hours. Studies have also proven that indoor plants improve concentration and productivity (by up to 15 percent!), reduce stress levels and boost your mood — making them perfect for not just your home but your work space, too. At work, place plants, especially those with broad leaves, on your desk; they will help regulate humidity and increase levels of positivity — seeing greenery and nature help us feel more relaxed and calm, which in turn benefits your every day mood. Indoor plants serve a practical and aesthetic purpose, and will enhance your life. How to Create your Personal Plant Sanctuary. An indoor garden can be your refuge from the outside world, and for many people it is a source of great joy. Whether you live in a small apartment, or a large house, by introducing certain plants into your home, you will start to notice improvements to your health, and overall happiness. As well as enhancing your mood and creating a living space that is soothing to be in, plants can also help with loneliness and depression: caring for a living thing gives us a purpose and is rewarding — especially when you see that living thing bloom and thrive. choose the right plants for the an optimal nights sleep. Although plants release oxygen during the day, it is worth remembering that, at night, when photosynthesis stops, most plants switch things up and release carbon dioxide. However plants such as orchids, succulents, snake plants and bromeliads do the opposite and emit oxygen, making them perfect plants for the bedroom (and getting better sleep). Beware of too much sun. Most indoor plants don’t like direct midday sun, so please be wary of this when placing plants in your home. There are very obvious warning signs to look out for, such as leaf burn, spotting or sudden leaf-fall. Most plants can be easily rescued, so don’t panic! Often it is a case of not watering them too much, or letting the soil dry out a bit if it is feeling too soggy. Check if your plant is sitting by a cold draft as this can case the leaves to curl and eventually drop off. Organic fertilizers are a great way to revive your plants.',
   },
   {
-    id: 7,
+    id: uuidv4(),
     title: 'Plants make the atmosphere of the house come alive3',
     image: SOFA_GREEN,
     imageAlt: 'Picture of furniture chair and table office3',
@@ -369,7 +369,7 @@ export const ArticlesMock = [
       '3Houseplants are good for your health — and not just for their visual beauty. Why? They essentially do the opposite of what we do when we breathe: release oxygen and absorb carbon dioxide. This not only freshens up the air, but also eliminates harmful toxins. Extensive research by NASA has revealed that houseplants can remove up to 87 per cent of air toxin in 24 hours. Studies have also proven that indoor plants improve concentration and productivity (by up to 15 percent!), reduce stress levels and boost your mood — making them perfect for not just your home but your work space, too. At work, place plants, especially those with broad leaves, on your desk; they will help regulate humidity and increase levels of positivity — seeing greenery and nature help us feel more relaxed and calm, which in turn benefits your every day mood. Indoor plants serve a practical and aesthetic purpose, and will enhance your life. How to Create your Personal Plant Sanctuary. An indoor garden can be your refuge from the outside world, and for many people it is a source of great joy. Whether you live in a small apartment, or a large house, by introducing certain plants into your home, you will start to notice improvements to your health, and overall happiness. As well as enhancing your mood and creating a living space that is soothing to be in, plants can also help with loneliness and depression: caring for a living thing gives us a purpose and is rewarding — especially when you see that living thing bloom and thrive. choose the right plants for the an optimal nights sleep. Although plants release oxygen during the day, it is worth remembering that, at night, when photosynthesis stops, most plants switch things up and release carbon dioxide. However plants such as orchids, succulents, snake plants and bromeliads do the opposite and emit oxygen, making them perfect plants for the bedroom (and getting better sleep). Beware of too much sun. Most indoor plants don’t like direct midday sun, so please be wary of this when placing plants in your home. There are very obvious warning signs to look out for, such as leaf burn, spotting or sudden leaf-fall. Most plants can be easily rescued, so don’t panic! Often it is a case of not watering them too much, or letting the soil dry out a bit if it is feeling too soggy. Check if your plant is sitting by a cold draft as this can case the leaves to curl and eventually drop off. Organic fertilizers are a great way to revive your plants.',
   },
   {
-    id: 8,
+    id: uuidv4(),
     title: 'Good Lighting Makes The Home More Light3',
     image: SOFA_GREY,
     imageAlt: 'Picture of furniture dest office3',
@@ -377,7 +377,7 @@ export const ArticlesMock = [
       '3Houseplants are good for your health — and not just for their visual beauty. Why? They essentially do the opposite of what we do when we breathe: release oxygen and absorb carbon dioxide. This not only freshens up the air, but also eliminates harmful toxins. Extensive research by NASA has revealed that houseplants can remove up to 87 per cent of air toxin in 24 hours. Studies have also proven that indoor plants improve concentration and productivity (by up to 15 percent!), reduce stress levels and boost your mood — making them perfect for not just your home but your work space, too. At work, place plants, especially those with broad leaves, on your desk; they will help regulate humidity and increase levels of positivity — seeing greenery and nature help us feel more relaxed and calm, which in turn benefits your every day mood. Indoor plants serve a practical and aesthetic purpose, and will enhance your life. How to Create your Personal Plant Sanctuary. An indoor garden can be your refuge from the outside world, and for many people it is a source of great joy. Whether you live in a small apartment, or a large house, by introducing certain plants into your home, you will start to notice improvements to your health, and overall happiness. As well as enhancing your mood and creating a living space that is soothing to be in, plants can also help with loneliness and depression: caring for a living thing gives us a purpose and is rewarding — especially when you see that living thing bloom and thrive. choose the right plants for the an optimal nights sleep. Although plants release oxygen during the day, it is worth remembering that, at night, when photosynthesis stops, most plants switch things up and release carbon dioxide. However plants such as orchids, succulents, snake plants and bromeliads do the opposite and emit oxygen, making them perfect plants for the bedroom (and getting better sleep). Beware of too much sun. Most indoor plants don’t like direct midday sun, so please be wary of this when placing plants in your home. There are very obvious warning signs to look out for, such as leaf burn, spotting or sudden leaf-fall. Most plants can be easily rescued, so don’t panic! Often it is a case of not watering them too much, or letting the soil dry out a bit if it is feeling too soggy. Check if your plant is sitting by a cold draft as this can case the leaves to curl and eventually drop off.',
   },
   {
-    id: 9,
+    id: uuidv4(),
     title: 'Classic Style Makes Houses Look More Expensive3',
     image: CHAIR_YELLOW,
     imageAlt: 'Picture of furniture sofa3',
@@ -385,7 +385,7 @@ export const ArticlesMock = [
       '3Houseplants are good for your health — and not just for their visual beauty. Why? They essentially do the opposite of what we do when we breathe: release oxygen and absorb carbon dioxide. This not only freshens up the air, but also eliminates harmful toxins. Extensive research by NASA has revealed that houseplants can remove up to 87 per cent of air toxin in 24 hours. Studies have also proven that indoor plants improve concentration and productivity (by up to 15 percent!), reduce stress levels and boost your mood — making them perfect for not just your home but your work space, too. At work, place plants, especially those with broad leaves, on your desk; they will help regulate humidity and increase levels of positivity — seeing greenery and nature help us feel more relaxed and calm, which in turn benefits your every day mood. Indoor plants serve a practical and aesthetic purpose, and will enhance your life. How to Create your Personal Plant Sanctuary. An indoor garden can be your refuge from the outside world, and for many people it is a source of great joy. Whether you live in a small apartment, or a large house, by introducing certain plants into your home, you will start to notice improvements to your health, and overall happiness. As well as enhancing your mood and creating a living space that is soothing to be in, plants can also help with loneliness and depression: caring for a living thing gives us a purpose and is rewarding — especially when you see that living thing bloom and thrive. choose the right plants for the an optimal nights sleep. Although plants release oxygen during the day, it is worth remembering that, at night, when photosynthesis stops, most plants switch things up and release carbon dioxide. However plants such as orchids, succulents, snake plants and bromeliads do the opposite and emit oxygen, making them perfect plants for the bedroom (and getting better sleep). Beware of too much sun. Most indoor plants don’t like direct midday sun, so please be wary of this when placing plants in your home. There are very obvious warning signs to look out for, such as leaf burn, spotting or sudden leaf-fall. Most plants can be easily rescued, so don’t panic! Often it is a case of not watering them too much, or letting the soil dry out a bit if it is feeling too soggy. Check if your plant is sitting by a cold draft as this can case the leaves to curl and eventually drop off. Organic fertilizers are a great way to revive your plants.',
   },
   {
-    id: 10,
+    id: uuidv4(),
     title: 'Plants make the atmosphere of the house come alive4',
     image: SOFA_GREEN,
     imageAlt: 'Picture of furniture chair and table office4',
@@ -393,7 +393,7 @@ export const ArticlesMock = [
       '4Houseplants are good for your health — and not just for their visual beauty. Why? They essentially do the opposite of what we do when we breathe: release oxygen and absorb carbon dioxide. This not only freshens up the air, but also eliminates harmful toxins. Extensive research by NASA has revealed that houseplants can remove up to 87 per cent of air toxin in 24 hours. Studies have also proven that indoor plants improve concentration and productivity (by up to 15 percent!), reduce stress levels and boost your mood — making them perfect for not just your home but your work space, too. At work, place plants, especially those with broad leaves, on your desk; they will help regulate humidity and increase levels of positivity — seeing greenery and nature help us feel more relaxed and calm, which in turn benefits your every day mood. Indoor plants serve a practical and aesthetic purpose, and will enhance your life. How to Create your Personal Plant Sanctuary. An indoor garden can be your refuge from the outside world, and for many people it is a source of great joy. Whether you live in a small apartment, or a large house, by introducing certain plants into your home, you will start to notice improvements to your health, and overall happiness. As well as enhancing your mood and creating a living space that is soothing to be in, plants can also help with loneliness and depression: caring for a living thing gives us a purpose and is rewarding — especially when you see that living thing bloom and thrive. choose the right plants for the an optimal nights sleep. Although plants release oxygen during the day, it is worth remembering that, at night, when photosynthesis stops, most plants switch things up and release carbon dioxide. However plants such as orchids, succulents, snake plants and bromeliads do the opposite and emit oxygen, making them perfect plants for the bedroom (and getting better sleep). Beware of too much sun. Most indoor plants don’t like direct midday sun, so please be wary of this when placing plants in your home. There are very obvious warning signs to look out for, such as leaf burn, spotting or sudden leaf-fall. Most plants can be easily rescued, so don’t panic! Often it is a case of not watering them too much, or letting the soil dry out a bit if it is feeling too soggy. Check if your plant is sitting by a cold draft as this can case the leaves to curl and eventually drop off. Organic fertilizers are a great way to revive your plants.',
   },
   {
-    id: 11,
+    id: uuidv4(),
     title: 'Good Lighting Makes The Home More Light4',
     image: SOFA_GREY,
     imageAlt: 'Picture of furniture dest office4',
@@ -401,7 +401,7 @@ export const ArticlesMock = [
       '4Houseplants are good for your health — and not just for their visual beauty. Why? They essentially do the opposite of what we do when we breathe: release oxygen and absorb carbon dioxide. This not only freshens up the air, but also eliminates harmful toxins. Extensive research by NASA has revealed that houseplants can remove up to 87 per cent of air toxin in 24 hours. Studies have also proven that indoor plants improve concentration and productivity (by up to 15 percent!), reduce stress levels and boost your mood — making them perfect for not just your home but your work space, too. At work, place plants, especially those with broad leaves, on your desk; they will help regulate humidity and increase levels of positivity — seeing greenery and nature help us feel more relaxed and calm, which in turn benefits your every day mood. Indoor plants serve a practical and aesthetic purpose, and will enhance your life. How to Create your Personal Plant Sanctuary. An indoor garden can be your refuge from the outside world, and for many people it is a source of great joy. Whether you live in a small apartment, or a large house, by introducing certain plants into your home, you will start to notice improvements to your health, and overall happiness. As well as enhancing your mood and creating a living space that is soothing to be in, plants can also help with loneliness and depression: caring for a living thing gives us a purpose and is rewarding — especially when you see that living thing bloom and thrive. choose the right plants for the an optimal nights sleep. Although plants release oxygen during the day, it is worth remembering that, at night, when photosynthesis stops, most plants switch things up and release carbon dioxide. However plants such as orchids, succulents, snake plants and bromeliads do the opposite and emit oxygen, making them perfect plants for the bedroom (and getting better sleep). Beware of too much sun. Most indoor plants don’t like direct midday sun, so please be wary of this when placing plants in your home. There are very obvious warning signs to look out for, such as leaf burn, spotting or sudden leaf-fall. Most plants can be easily rescued, so don’t panic! Often it is a case of not watering them too much, or letting the soil dry out a bit if it is feeling too soggy. Check if your plant is sitting by a cold draft as this can case the leaves to curl and eventually drop off.',
   },
   {
-    id: 12,
+    id: uuidv4(),
     title: 'Classic Style Makes Houses Look More Expensive4',
     image: CHAIR_YELLOW,
     imageAlt: 'Picture of furniture sofa4',
@@ -412,13 +412,13 @@ export const ArticlesMock = [
 
 export const MiniMarketMock = [
   {
-    id: 1,
+    id: uuidv4(),
     value: 'alfaMart',
     image: ALFA_MART,
     altImage: 'Logo brand of Alfa Mart',
   },
   {
-    id: 2,
+    id: uuidv4(),
     value: 'indoMaret',
     image: INDO_MART,
     altImage: 'Logo brand of Indo Maret',
@@ -427,19 +427,19 @@ export const MiniMarketMock = [
 
 export const DigitalWalletMock = [
   {
-    id: 1,
+    id: uuidv4(),
     value: 'goPay',
     image: GOPAY,
     altImage: 'Logo brand of Go Pay',
   },
   {
-    id: 2,
+    id: uuidv4(),
     value: 'ovo',
     image: OVO,
     altImage: 'Logo brand of Ovo',
   },
   {
-    id: 3,
+    id: uuidv4(),
     value: 'linkAja',
     image: LINK_AJA,
     altImage: 'Logo brand of Link Aja',
@@ -448,19 +448,19 @@ export const DigitalWalletMock = [
 
 export const BankMock = [
   {
-    id: 1,
+    id: uuidv4(),
     value: 'bca',
     image: BCA,
     altImage: 'Logo brand of Bca Bank',
   },
   {
-    id: 2,
+    id: uuidv4(),
     value: 'mandiri',
     image: MANDIRI,
     altImage: 'Logo brand of Mandiri Bank',
   },
   {
-    id: 3,
+    id: uuidv4(),
     value: 'bri',
     image: BRI,
     altImage: 'Logo brand of Bri Bank',
@@ -469,9 +469,18 @@ export const BankMock = [
 
 export const PaymentMock = [
   {
-    id: 1,
+    id: uuidv4(),
     value: 'payPal',
     image: PAYPAL,
     altImage: 'Logo brand of Paypal',
   },
+]
+
+export const ColorMock = [
+  { id: uuidv4(), value: 'blue', label: 'Blue' },
+  { id: uuidv4(), value: 'purple', label: 'Purple' },
+  { id: uuidv4(), value: 'red', label: 'Red' },
+  { id: uuidv4(), value: 'orange', label: 'Orange' },
+  { id: uuidv4(), value: 'yellow', label: 'Yellow' },
+  { id: uuidv4(), value: 'green', label: 'Green' },
 ]
