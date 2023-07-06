@@ -31,7 +31,7 @@ const GalleryPage = ({ articles }: IProps) => (
         <Fragment key={item.id}>
           {/** function helper render gird item props by index of array */}
           <GridItem {...switcherGridItemProps(index)}>
-            <NextLink href={`gallery/${item.id}`}>
+            <NextLink href={`gallery/${item.id}`} passHref>
               <Image alt={item.imageAlt} src={item.image} width='full' height='full' />
             </NextLink>
           </GridItem>
