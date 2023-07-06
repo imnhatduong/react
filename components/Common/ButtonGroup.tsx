@@ -1,5 +1,5 @@
 // Libs
-import { Button, ButtonGroup as ChakraButtonGroup, Text } from '@chakra-ui/react'
+import { Button, ButtonGroup as ChakraButtonGroup } from '@chakra-ui/react'
 import React from 'react'
 import NextLink from 'next/link'
 
@@ -18,17 +18,13 @@ const ButtonGroup = ({ firstName, lastName, firstPath, lastPath }: IProps) => (
     gap='15px'
   >
     <NextLink href={firstPath || ''} passHref>
-      <Button variant='baseStyle' size={['sm', 'md']}>
-        <Text size={['16', '20']} variant='small' px='35px'>
-          {firstName}
-        </Text>
+      <Button variant='baseStyle' size={['sm', 'md']} px={['16px', '35px']}>
+        {firstName}
       </Button>
     </NextLink>
     <NextLink href={lastPath || ''} passHref style={{ margin: 0 }}>
-      <Button variant='outline' size={['sm', 'md']}>
-        <Text size={['16', '20']} variant='small' px='35px'>
-          {lastName}
-        </Text>
+      <Button variant='outline' size={['sm', 'md']} px={['16px', '35px']}>
+        {lastName}
       </Button>
     </NextLink>
   </ChakraButtonGroup>

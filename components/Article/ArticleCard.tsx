@@ -63,18 +63,15 @@ const ArticleCard = ({ item, pathLink, nameLink }: IProps) => (
               }
               variant='ghost'
               color='black'
-              size={['sm', 'md']}
               justifyContent='start'
               height='fit-content'
               style={{
                 paddingInline: 0,
-                // height: '16px',
               }}
               pt='15px'
+              fontSize={['16px', '18px']}
             >
-              <Text size={['16', '18']} variant='small'>
-                {nameLink || 'Read More'}
-              </Text>
+              {nameLink || 'Read More'}
             </Button>
           </NextLink>
         )}

@@ -59,25 +59,25 @@ const Footer = () => (
           w={['full', '68%']}
           justifyItems='end'
         >
-          <Stack w='full'>
+          <Stack w='full' gap={0}>
             <Text pb={['15px', '30px']} size={['16', '18']} variant='large'>
               Community
             </Text>
             <ListLink items={CommunityLinks} />
           </Stack>
-          <Stack w='full'>
+          <Stack w='full' gap={0}>
             <Text pb={['15px', '30px']} size={['16', '18']} variant='large'>
               About Us
             </Text>
             <ListLink items={AboutUsLinks} />
           </Stack>
-          <Stack w='full'>
+          <Stack w='full' gap={0}>
             <Text pb={['15px', '30px']} size={['16', '18']} variant='large'>
               Help & Support
             </Text>
             <ListLink items={HelpAndSupportLinks} />
           </Stack>
-          <Stack w='full'>
+          <Stack w='full' gap={0}>
             <Box pl={[0, '55px']}>
               <Text pb={['15px', '30px']} size={['16', '18']} variant='large'>
                 Contact Us

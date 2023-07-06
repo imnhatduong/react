@@ -10,7 +10,7 @@ interface IProps {
 
 const Quantity = memo(
   ({ quantity, onHandleSubQuantity, onHandleSumQuantity, disableLabel = false }: IProps) => (
-    <VStack w='full' alignItems='flex-start' style={{ margin: 0 }}>
+    <VStack w='full' alignItems='flex-start'>
       <Text
         display={`${disableLabel ? 'none' : 'flex'}`}
         size={['16', '25']}
@@ -19,29 +19,27 @@ const Quantity = memo(
       >
         Quantity
       </Text>
-      <HStack style={{ margin: 0 }} gap='20px' height='36px'>
+      <HStack gap={['5px', 0]} height='36px'>
         <Button
           variant='ghost'
           minW='max-content'
-          style={{ margin: 0 }}
           onClick={onHandleSubQuantity}
+          fontSize={['20px', '25px']}
+          color='red'
+          height='inherit'
         >
-          <Text size={['20', '25']} variant='redScheme'>
-            -
-          </Text>
+          -
         </Button>
-        <Box style={{ margin: 0 }}>
-          <Text size={['20', '25']}>{quantity}</Text>
-        </Box>
+        <Box fontSize={['20px', '25px']}>{quantity}</Box>
         <Button
           variant='ghost'
           minW='max-content'
-          style={{ margin: 0 }}
           onClick={onHandleSumQuantity}
+          fontSize={['20px', '25px']}
+          color='green'
+          height='inherit'
         >
-          <Text size={['20', '25']} variant='greenScheme'>
-            +
-          </Text>
+          +
         </Button>
       </HStack>
     </VStack>

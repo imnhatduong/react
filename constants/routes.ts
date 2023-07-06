@@ -5,4 +5,5 @@ export const PAGE_URL = {
   PAYMENT: { TITLE: 'Payment', URL: '/payment' },
   CART: { TITLE: 'Cart', URL: '/cart' },
   SHIPPING: { TITLE: 'Shipping', URL: '/shipping' },
+  GALLERY: { TITLE: 'Gallery', URL: '/gallery' },
 }

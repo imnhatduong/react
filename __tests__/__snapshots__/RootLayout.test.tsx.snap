@@ -6,7 +6,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
 >
   <body>
     <header
-      className="chakra-container css-oprki"
+      className="chakra-container css-14a981i"
     >
       <div
         className="css-a7o3fc"
@@ -430,7 +430,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
       </div>
     </header>
     <main
-      className="chakra-container css-kv1l39"
+      className="chakra-container css-g00sia"
     >
       Test Content
     </main>
@@ -508,7 +508,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
             }
           >
             <div
-              className="chakra-stack css-ppmla1"
+              className="chakra-stack css-4a3jos"
             >
               <p
                 className="chakra-text css-liv8y5"
@@ -607,7 +607,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
               </ul>
             </div>
             <div
-              className="chakra-stack css-ppmla1"
+              className="chakra-stack css-4a3jos"
             >
               <p
                 className="chakra-text css-liv8y5"
@@ -706,7 +706,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
               </ul>
             </div>
             <div
-              className="chakra-stack css-ppmla1"
+              className="chakra-stack css-4a3jos"
             >
               <p
                 className="chakra-text css-liv8y5"
@@ -805,7 +805,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
               </ul>
             </div>
             <div
-              className="chakra-stack css-ppmla1"
+              className="chakra-stack css-4a3jos"
             >
               <div
                 className="css-1fwdkaw"

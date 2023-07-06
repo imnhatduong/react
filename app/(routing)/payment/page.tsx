@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   manifest: '/site.webmanifest',
   openGraph: {
     type: 'website',
-    url: `${BASE_URL}${PAGE_URL.PAYMENT}`,
+    url: `${BASE_URL}${PAGE_URL.PAYMENT.URL}`,
     title: 'Shop Bag | Payment',
     description: 'You can pay with options you want in here',
     siteName: 'Payment',
