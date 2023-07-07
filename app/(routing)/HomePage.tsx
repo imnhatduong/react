@@ -1,3 +1,4 @@
+import type { TArticles } from '@matched-types/articles'
 import dynamic from 'next/dynamic'
 import React from 'react'
 
@@ -10,7 +11,11 @@ const CategoriesDetail = dynamic(() => import('@components/Sections/CategoriesDe
 const Article = dynamic(() => import('@components/Sections/Article'))
 const ListArticles = dynamic(() => import('@components/Sections/ListArticles'))
 
-const HomePage = () => {
+interface IHomeProps {
+  articles: TArticles
+}
+
+const HomePage = ({ articles }: IHomeProps) => {
   return (
     <>
       <Hero />
@@ -19,7 +24,7 @@ const HomePage = () => {
       <Products />
       <CategoriesDetail />
       <Article />
-      <ListArticles />
+      <ListArticles articles={articles} />
     </>
   )
 }

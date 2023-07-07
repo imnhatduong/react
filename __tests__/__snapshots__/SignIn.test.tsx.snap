@@ -248,7 +248,7 @@ exports[`SignIn render Should SignIn match Snapshot 1`] = `
               >
                 <button
                   aria-label="Call Sage"
-                  class="chakra-button css-hd4yja"
+                  class="chakra-button css-1eam5b1"
                   type="button"
                 >
                   <svg

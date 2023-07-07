@@ -12,7 +12,7 @@ import { fetcherInstanceAPI } from '@services/requests'
 import { ARTICLES_ENDPOINT } from '@constants/endPoints'
 import { SERVER_ERROR } from '@constants/errorMessage'
 
-export default async function slidesHandler(req: NextApiRequest, res: NextApiResponse) {
+export default async function articlesHandler(req: NextApiRequest, res: NextApiResponse) {
   if (req.method === 'GET') {
     try {
       const data: TArticles = await fetcherInstanceAPI({

@@ -1,8 +1,11 @@
 import dynamic from 'next/dynamic'
 
 import type { Metadata } from 'next'
-import { BASE_URL } from '@constants/endPoints'
+import { ARTICLES_ENDPOINT, BASE_URL } from '@constants/endPoints'
 import { PAGE_URL } from '@constants/routes'
+import { fetcherInstance } from '@services/requests'
+import type { TArticles } from '@matched-types/articles'
+import { notFound } from 'next/navigation'
 
 const HomePage = dynamic(() => import('./HomePage'))
 
@@ -27,8 +30,29 @@ export const metadata: Metadata = {
   },
 }
 
-const Home = () => {
-  return <HomePage />
+async function getData() {
+  const articles: TArticles = await fetcherInstance({
+    endpoint: ARTICLES_ENDPOINT,
+    fetchingMethod: 'SSR',
+  })
+
+  return {
+    props: {
+      articles,
+    },
+  }
+}
+
+const Home = async () => {
+  const response = await getData()
+
+  const { articles } = response.props
+
+  if (!articles || articles.length <= 0) {
+    notFound()
+  }
+
+  return <HomePage articles={articles} />
 }
 
 export default Home

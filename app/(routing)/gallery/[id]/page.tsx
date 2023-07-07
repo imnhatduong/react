@@ -35,6 +35,7 @@ export const generateMetadata = async (props: Props): Promise<Metadata> => {
   const product: TArticle = await await fetcherInstanceAPI({
     endpoint: `${ARTICLES_ENDPOINT}/${params.id}`,
   })
+
   return {
     title: `Gallery Detail | ${product.title}`,
     description: product.title,
@@ -56,8 +57,6 @@ export const generateMetadata = async (props: Props): Promise<Metadata> => {
     },
   }
 }
-
-export const metadata: Metadata = {}
 
 const ArticleDetail = async ({ params }: Props) => {
   const article = await getArticle(params)

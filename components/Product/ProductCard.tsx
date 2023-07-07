@@ -52,19 +52,19 @@ const ProductCard = memo(
             w='full'
             display='flex'
             justifyContent='end'
-            p={['10px 15px', '15px 15px', '15px 15px']}
+            p={['10px 15px', '15px 15px']}
           >
             <IconButton
               aria-label='wishlist-button'
               borderRadius='50px'
               minW='30px'
-              w='30px'
-              height='30px'
+              width={['30px', '40px']}
+              height={['30px', '40px']}
               onClick={handleWishList}
             >
               <HeartIcon
-                width={['30px', '40px', '40px']}
-                height={['30px', '40px', '40px']}
+                width={['30px', '40px']}
+                height={['30px', '40px']}
                 viewBox='0 0 30 30'
                 fill={wishList ? 'red' : '#C0C0CD'}
                 stroke={wishList ? 'red' : '#C0C0CD'}

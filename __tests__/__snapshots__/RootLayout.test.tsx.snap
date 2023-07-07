@@ -113,7 +113,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
                   >
                     <button
                       aria-label="Search"
-                      className="chakra-button css-1yytlly"
+                      className="chakra-button css-1uw94t8"
                       type="submit"
                     >
                       <svg
@@ -184,7 +184,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
                   >
                     <button
                       aria-label="Search"
-                      className="chakra-button css-1yytlly"
+                      className="chakra-button css-1uw94t8"
                       type="submit"
                     >
                       <svg
@@ -217,7 +217,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
           >
             <button
               aria-label="Open Search Form"
-              className="chakra-button css-1t2u3pg"
+              className="chakra-button css-1gxx722"
               onClick={[Function]}
               type="button"
             >
@@ -234,7 +234,7 @@ exports[`Auth Layout render RootLayout should match snapshot 1`] = `
             </button>
             <button
               aria-label="Open Menu"
-              className="chakra-button css-1t2u3pg"
+              className="chakra-button css-1gxx722"
               data-testid="hamburgerMenu"
               onClick={[Function]}
               style={

@@ -6,6 +6,7 @@ export const Heading: ComponentStyleConfig = {
     fontWeight: 'ExtraBold',
     overflow: 'hidden',
     textOverflow: 'ellipsis',
+    lineHeight: 'inherit',
   },
   sizes: {
     xs: {
