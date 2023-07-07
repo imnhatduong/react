@@ -44,40 +44,43 @@ const SignInPage = () => {
   const [errorMsgs, setErrorMsgs] = useState<ErrorMessage>()
 
   // Function submit signIn form
-  const handleSubmit: SubmitHandler<SignInAccount> = useCallback(async (data) => {
-    const formatValidation = signInValidate(data)
+  const handleSubmit: SubmitHandler<SignInAccount> = useCallback(
+    async (data) => {
+      const formatValidation = signInValidate(data)
 
-    if (!formatValidation.isValid && formatValidation.error) {
-      setErrorMsgs(formatValidation.error)
-    } else {
-      try {
-        setLoading(true)
+      if (!formatValidation.isValid && formatValidation.error) {
+        setErrorMsgs(formatValidation.error)
+      } else {
+        try {
+          setLoading(true)
 
-        const response = await signIn(data)
+          const response = await signIn(data)
 
-        if (response.id) {
-          router.push(PAGE_URL.HOME.URL)
+          if (response.id) {
+            router.push(PAGE_URL.HOME.URL)
+          }
+
+          const responseError = response as unknown as {
+            error: ErrorMessage
+          }
+
+          setErrorMsgs((prev) => ({
+            ...prev,
+            ...responseError.error,
+          }))
+        } catch (error) {
+          toast({
+            title: 'Error',
+            description: SERVER_ERROR,
+            status: 'error',
+          })
+        } finally {
+          setLoading(false)
         }
-
-        const responseError = response as unknown as {
-          error: ErrorMessage
-        }
-
-        setErrorMsgs((prev) => ({
-          ...prev,
-          ...responseError.error,
-        }))
-      } catch (error) {
-        toast({
-          title: 'Error',
-          description: SERVER_ERROR,
-          status: 'error',
-        })
-      } finally {
-        setLoading(false)
       }
-    }
-  }, [])
+    },
+    [router, setLoading, signIn, toast],
+  )
 
   return (
     <Flex flexDirection={['column', 'row']} w='full' h='full'>

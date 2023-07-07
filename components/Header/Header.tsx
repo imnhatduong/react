@@ -7,6 +7,8 @@ import NextLink from 'next/link'
 
 // Components
 import type { SubmitHandler } from 'react-hook-form'
+import { useRouter, useSearchParams } from 'next/navigation'
+import { PAGE_URL } from '@constants/routes'
 import Brand from './Brand'
 import type { SearchValue } from './SearchForm'
 import SearchForm from './SearchForm'
@@ -15,6 +17,8 @@ import HamburgerMenu from './HamburgerMenu'
 import Navigation from './Navigation'
 
 const Header = () => {
+  const router = useRouter()
+  const searchParams = useSearchParams()!
   const [toggleMenu, setToggleMenu] = useState(false)
   const [toggleSearchForm, setToggleSearch] = useState(false)
 
@@ -29,10 +33,18 @@ const Header = () => {
   }, [toggleSearchForm])
 
   // Function submit search form
-  const handleSubmit: SubmitHandler<SearchValue> = useCallback((_) => {
-    setToggleMenu(false)
-    setToggleSearch(false)
-  }, [])
+  const handleSubmit: SubmitHandler<SearchValue> = useCallback(
+    (data) => {
+      const params = new URLSearchParams(searchParams.toString())
+      params.set('category', data.search)
+
+      router.push(`${PAGE_URL.PRODUCT.URL}?${params}`)
+
+      setToggleMenu(false)
+      setToggleSearch(false)
+    },
+    [router, searchParams],
+  )
 
   return (
     <Container

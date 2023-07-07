@@ -13,6 +13,14 @@ import ListArticles from '@components/Sections/ListArticles'
 import { ArticlesMock } from '@mock/dataMock'
 import HomePage from '../app/(routing)/HomePage'
 
+jest.mock('next/navigation', () => ({
+  useRouter: jest.fn(),
+}))
+
+jest.mock('next/navigation', () => ({
+  useSearchParams: jest.fn(),
+}))
+
 describe('Home', () => {
   global.fetch = jest.fn(() =>
     Promise.resolve({

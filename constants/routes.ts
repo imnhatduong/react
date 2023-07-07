@@ -6,4 +6,5 @@ export const PAGE_URL = {
   CART: { TITLE: 'Cart', URL: '/cart' },
   SHIPPING: { TITLE: 'Shipping', URL: '/shipping' },
   GALLERY: { TITLE: 'Gallery', URL: '/gallery' },
+  PRODUCT: { TITLE: 'Product', URL: '/product' },
 }
