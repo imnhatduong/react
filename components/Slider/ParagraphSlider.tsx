@@ -63,10 +63,9 @@ const ParagraphSlider: FunctionComponent<IProps> = memo(
               style={{
                 paddingInline: 0,
               }}
+              color='white'
             >
-              <Text size={['16', '20']} fontWeight='SemiBold' color='white'>
-                {nameLink || 'Read More'}
-              </Text>
+              {nameLink || 'Read More'}
             </Button>
           </NextLink>
         )}

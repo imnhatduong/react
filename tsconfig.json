@@ -41,7 +41,8 @@
       "@services/*": ["./services/*"],
       "@store/*": ["./store/*"],
       "@utils/*": ["./utils/*"],
-      "@hooks/*": ["./hooks/*"]
+      "@hooks/*": ["./hooks/*"],
+      "@helper/*": ["./helper/*"]
     },
     "plugins": [
       {

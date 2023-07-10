@@ -11,6 +11,7 @@ import BubblesIcon from '@components/Icons/BubblesIcon'
 
 // Images
 import BG_HERO from '@public/images/bg-hero.png'
+import { PAGE_URL } from '@constants/routes'
 
 const Hero = () => (
   <Container as='section' maxW='full' p={0} h={['629px', '780px']}>
@@ -42,8 +43,8 @@ const Hero = () => (
         height='full'
         justifyContent='end'
         alignItems='center'
-        pr='18px'
-        paddingBottom='14px'
+        pr='16px'
+        paddingBottom='12px'
         gap={0}
       >
         <BubblesIcon
@@ -86,6 +87,7 @@ const Hero = () => (
           pb={['5px', '20px']}
           noOfLines={[4, 3]}
           whiteSpace='pre-wrap'
+          lineHeight='32px'
         >
           We are the best furniture platform. We are already working on thousands of future home
           projects. Trust us, you will surely be satisfied
@@ -99,9 +101,10 @@ const Hero = () => (
           maxW={['full', '454px']}
           py='20px'
           gap={0}
+          zIndex={9}
         >
           <NextLink
-            href='/'
+            href={PAGE_URL.PRODUCT.URL}
             passHref
             style={{
               width: '100%',

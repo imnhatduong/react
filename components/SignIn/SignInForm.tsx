@@ -131,7 +131,7 @@ const SignInForm = memo(({ usernameError, passwordError, onSubmit }: SignInFormP
           <Text fontWeight='light' variant='medium' color='gray.400'>
             Didn’t Have Account?
           </Text>
-          <Link href='/auth/signin' style={{ marginTop: '0', paddingLeft: '4px' }}>
+          <Link href='/auth/signin' style={{ marginTop: '0', paddingLeft: '4px' }} passHref>
             <Text fontWeight='regular' variant='medium'>
               Register
             </Text>

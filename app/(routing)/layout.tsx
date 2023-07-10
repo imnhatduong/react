@@ -12,13 +12,7 @@ const RootLayout = ({ children }: { children: React.ReactNode }) => {
       <body>
         <MatchedProvider>
           <Header />
-          <Container
-            as='main'
-            minH='100vh'
-            maxW='100%'
-            px={['0', 'calc((100% - 90rem)/2)']}
-            marginTop={[77, 120]}
-          >
+          <Container as='main' minH='100vh' maxW='100%' px={['0', 'calc((100% - 90rem)/2)']}>
             {children}
           </Container>
           <Footer />

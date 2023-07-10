@@ -49,6 +49,9 @@ export const Button: ComponentStyleConfig = {
       _hover: {
         bgColor: 'transparent',
       },
+      _focus: {
+        bgColor: 'transparent',
+      },
     },
     primary: {
       bg: 'white',

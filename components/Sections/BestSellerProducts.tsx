@@ -4,6 +4,7 @@
 import React, { Fragment } from 'react'
 import { Container, Heading, SimpleGrid, Stack, Text } from '@chakra-ui/react'
 import NextLink from 'next/link'
+import { v4 as uuidv4 } from 'uuid'
 
 // Types
 import type { TProducts } from '@matched-types/product'
@@ -18,7 +19,7 @@ import CHAIR_YELLOW from '@public/images/chair-yellow.jpg'
 
 const CARD: TProducts = [
   {
-    id: 1,
+    id: uuidv4(),
     name: 'Green Slepper Sofa',
     category: 'Sofa',
     images: {
@@ -28,10 +29,10 @@ const CARD: TProducts = [
     imageAlt: 'Picture of Full set Grey Sofa With Pillows',
     description: 'Modern home in city center in the heart of historic Los Angele',
     details: [
-      { id: 1, content: 'High Quality Leathers' },
-      { id: 2, content: 'High Quality Paints' },
-      { id: 3, content: 'High Quality Woods' },
-      { id: 4, content: 'Cheaps Price' },
+      { id: uuidv4(), content: 'High Quality Leathers' },
+      { id: uuidv4(), content: 'High Quality Paints' },
+      { id: uuidv4(), content: 'High Quality Woods' },
+      { id: uuidv4(), content: 'Cheaps Price' },
     ],
     color: 'green',
     price: 120,
@@ -40,7 +41,7 @@ const CARD: TProducts = [
     rating: 5,
   },
   {
-    id: 2,
+    id: uuidv4(),
     name: 'Yellow Chair X Banana Kitty',
     category: 'Chair',
     images: {
@@ -51,10 +52,10 @@ const CARD: TProducts = [
     imageAlt: 'Picture of Full set Grey Sofa With Pillow',
     description: 'Modern home in city center in the heart of historic Los Angeles',
     details: [
-      { id: 1, content: 'High Quality Leathers2' },
-      { id: 2, content: 'High Quality Paints2' },
-      { id: 3, content: 'High Quality Woods2' },
-      { id: 4, content: 'Cheaps Price2' },
+      { id: uuidv4(), content: 'High Quality Leathers2' },
+      { id: uuidv4(), content: 'High Quality Paints2' },
+      { id: uuidv4(), content: 'High Quality Woods2' },
+      { id: uuidv4(), content: 'Cheaps Price2' },
     ],
     color: 'yellow',
     price: 699,
@@ -63,7 +64,7 @@ const CARD: TProducts = [
     rating: 5,
   },
   {
-    id: 3,
+    id: uuidv4(),
     name: 'Fullset Grey Sofa With Pillow',
     category: 'Sofa',
     images: {
@@ -73,10 +74,10 @@ const CARD: TProducts = [
     imageAlt: 'Picture of Full set Grey Sofa With Pillow',
     description: 'Modern home in city center in the heart of historic Los Angeles',
     details: [
-      { id: 1, content: 'High Quality Leathers2' },
-      { id: 2, content: 'High Quality Paints2' },
-      { id: 3, content: 'High Quality Woods2' },
-      { id: 4, content: 'Cheaps Price2' },
+      { id: uuidv4(), content: 'High Quality Leathers2' },
+      { id: uuidv4(), content: 'High Quality Paints2' },
+      { id: uuidv4(), content: 'High Quality Woods2' },
+      { id: uuidv4(), content: 'Cheaps Price2' },
     ],
     color: 'grey',
     price: 820,

@@ -4,7 +4,7 @@ import { List as ChakraList, ListItem as ChakraListItem, Text } from '@chakra-ui
 import NextLink from 'next/link'
 
 type TListLink = {
-  id: number
+  id: string
   name: string
 }
 

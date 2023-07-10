@@ -2,7 +2,7 @@
 import type { StaticImageData } from 'next/legacy/image'
 
 export type TProduct = {
-  id: number
+  id: string
   name: string
   category: string
   images: {
@@ -12,7 +12,7 @@ export type TProduct = {
   imageAlt: string
   description: string
   details: {
-    id: number
+    id: string
     content: string
   }[]
   color: string

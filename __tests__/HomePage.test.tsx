@@ -10,13 +10,30 @@ import CategoriesDetail from '@components/Sections/CategoriesDetail'
 import Products from '@components/Sections/Products'
 import Article from '@components/Sections/Article'
 import ListArticles from '@components/Sections/ListArticles'
-import Home from '../app/(routing)/page'
+import { ArticlesMock } from '@mock/dataMock'
+import HomePage from '../app/(routing)/HomePage'
+
+jest.mock('next/navigation', () => ({
+  useRouter: jest.fn(),
+}))
+
+jest.mock('next/navigation', () => ({
+  useSearchParams: jest.fn(),
+}))
 
 describe('Home', () => {
+  global.fetch = jest.fn(() =>
+    Promise.resolve({
+      json: () => Promise.resolve(),
+    }),
+  ) as jest.Mock
+
+  const props = { articles: ArticlesMock }
+
   let wrapper: RenderResult
 
   const setup = async () => {
-    const view = render(<Home />)
+    const view = render(<HomePage {...props} />)
 
     await waitFor(() => {
       wrapper = view
@@ -72,7 +89,7 @@ describe('Home', () => {
   })
 
   it('Should render section List Article', async () => {
-    const { container } = render(<ListArticles />)
+    const { container } = render(<ListArticles articles={ArticlesMock} />)
 
     expect(container).toMatchSnapshot()
   })

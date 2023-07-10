@@ -3,7 +3,7 @@
 exports[`Header Should Header match Snapshot 1`] = `
 <div>
   <header
-    class="chakra-container css-oprki"
+    class="chakra-container css-14a981i"
   >
     <div
       class="css-a7o3fc"
@@ -88,7 +88,7 @@ exports[`Header Should Header match Snapshot 1`] = `
                 >
                   <button
                     aria-label="Search"
-                    class="chakra-button css-1yytlly"
+                    class="chakra-button css-1uw94t8"
                     type="submit"
                   >
                     <svg
@@ -140,7 +140,7 @@ exports[`Header Should Header match Snapshot 1`] = `
                 >
                   <button
                     aria-label="Search"
-                    class="chakra-button css-1yytlly"
+                    class="chakra-button css-1uw94t8"
                     type="submit"
                   >
                     <svg
@@ -169,7 +169,7 @@ exports[`Header Should Header match Snapshot 1`] = `
         >
           <button
             aria-label="Open Search Form"
-            class="chakra-button css-1t2u3pg"
+            class="chakra-button css-1gxx722"
             type="button"
           >
             <svg
@@ -185,7 +185,7 @@ exports[`Header Should Header match Snapshot 1`] = `
           </button>
           <button
             aria-label="Open Menu"
-            class="chakra-button css-1t2u3pg"
+            class="chakra-button css-1gxx722"
             data-testid="hamburgerMenu"
             style="margin-left: 18px;"
             type="button"
