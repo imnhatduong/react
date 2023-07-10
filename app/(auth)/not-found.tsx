@@ -10,7 +10,7 @@ const NotFoundPage = () => (
     <Text paddingBottom='50px' variant='warning' size='extraLarge'>
       {API_ERROR_NOT_FOUND}
     </Text>
-    <Link href='/' prefetch={false} passHref>
+    <Link href='/'>
       <Text color='blue' size='common'>
         Back To Home
       </Text>

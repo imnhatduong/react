@@ -32,7 +32,7 @@ async function getArticle(params: { id: string }) {
 
 export const generateMetadata = async (props: Props): Promise<Metadata> => {
   const { params } = props
-  const product: TArticle = await await fetcherInstanceAPI({
+  const product: TArticle = await fetcherInstanceAPI({
     endpoint: `${ARTICLES_ENDPOINT}/${params.id}`,
   })
 

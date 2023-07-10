@@ -19,6 +19,7 @@ import Image from '@components/Common/Image'
 
 // Types
 import type { TProduct } from '@matched-types/product'
+import { PAGE_URL } from '@constants/routes'
 
 interface IProps {
   product: TProduct
@@ -71,7 +72,7 @@ const ProductCard = memo(
               />
             </IconButton>
           </Box>
-          <NextLink href={`product/${product.id}`} passHref>
+          <NextLink href={`${PAGE_URL.PRODUCT.URL}/${product.id}`} passHref>
             <Image
               width='full'
               alt={product.imageAlt}
@@ -83,7 +84,7 @@ const ProductCard = memo(
         </CardHeader>
         <CardBody p={['10px 0 5px 0', '15px 0 10px 0', '15px 0 10px 0']}>
           <Box>
-            <NextLink href={`product/${product.id}`} passHref>
+            <NextLink href={`${PAGE_URL.PRODUCT.URL}/${product.id}`} passHref>
               <Heading variant={['small', `${headingCard}`]} lineHeight='normal'>
                 {product.name}
               </Heading>

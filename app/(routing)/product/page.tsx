@@ -1,7 +1,7 @@
-import { BASE_URL, PRODUCTS_ENDPOINT } from '@constants/endPoints'
+import { BASE_URL } from '@constants/endPoints'
 import { PAGE_URL } from '@constants/routes'
 import type { TProducts } from '@matched-types/product'
-import { fetcherInstance } from '@services/requests'
+import { ProductsMock } from '@mock/dataMock'
 import type { Metadata } from 'next'
 import dynamic from 'next/dynamic'
 import { notFound } from 'next/navigation'
@@ -29,11 +29,8 @@ export const metadata: Metadata = {
   },
 }
 
-async function getProducts() {
-  const products: TProducts = await fetcherInstance({
-    endpoint: PRODUCTS_ENDPOINT,
-    fetchingMethod: 'SSR',
-  })
+function getProducts() {
+  const products: TProducts = ProductsMock
 
   return {
     props: {
@@ -42,8 +39,8 @@ async function getProducts() {
   }
 }
 
-const Products = async () => {
-  const response = await getProducts()
+const Products = () => {
+  const response = getProducts()
 
   const { products } = response.props
 
