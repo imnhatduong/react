@@ -242,6 +242,7 @@ export const ProductsMock = [
     discount: 0,
     sellCount: 400,
     rating: 5,
+    wish: true,
   },
   {
     id: uuidv4(),
@@ -264,6 +265,7 @@ export const ProductsMock = [
     discount: 41,
     sellCount: 400,
     rating: 5,
+    wish: true,
   },
   {
     id: uuidv4(),
@@ -286,6 +288,7 @@ export const ProductsMock = [
     discount: 3,
     sellCount: 400,
     rating: 5,
+    wish: true,
   },
   {
     id: uuidv4(),
@@ -308,6 +311,7 @@ export const ProductsMock = [
     discount: 3,
     sellCount: 400,
     rating: 5,
+    wish: true,
   },
 ]
 

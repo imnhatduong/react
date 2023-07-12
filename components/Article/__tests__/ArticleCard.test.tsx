@@ -9,7 +9,7 @@ import ArticleCard from '../ArticleCard'
 
 describe('ArticleCard render', () => {
   const propsMock = {
-    item: ArticlesMock[0] as TArticle,
+    item: ArticlesMock[0] ? ArticlesMock[0] : ({} as TArticle),
   }
 
   it('Should ArticleCard match Snapshot', () => {
