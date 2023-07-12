@@ -56,7 +56,7 @@ exports[`ProductCard render Should ProductCard match Snapshot 1`] = `
         </button>
       </div>
       <a
-        href="/product/d2a902da-fa48-4dac-befb-9b4b0ac0dd6c"
+        href="/product/00b6876b-1a45-4b99-acce-2092eb094f3f"
       >
         <div
           class="css-q53xaa"
@@ -84,7 +84,7 @@ exports[`ProductCard render Should ProductCard match Snapshot 1`] = `
         class="css-0"
       >
         <a
-          href="/product/d2a902da-fa48-4dac-befb-9b4b0ac0dd6c"
+          href="/product/00b6876b-1a45-4b99-acce-2092eb094f3f"
         >
           <h2
             class="chakra-heading css-10zd33"

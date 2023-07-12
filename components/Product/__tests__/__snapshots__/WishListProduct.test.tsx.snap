@@ -59,7 +59,7 @@ exports[`WishListProducts render Should WishListProducts match Snapshot 1`] = `
           </button>
         </div>
         <a
-          href="/product/24b5e2b0-cc01-435f-b208-68330063311d"
+          href="/product/cc75d882-f33a-463b-91dd-8a6b20393c9e"
         >
           <div
             class="css-q53xaa"
@@ -87,7 +87,7 @@ exports[`WishListProducts render Should WishListProducts match Snapshot 1`] = `
           class="css-0"
         >
           <a
-            href="/product/24b5e2b0-cc01-435f-b208-68330063311d"
+            href="/product/cc75d882-f33a-463b-91dd-8a6b20393c9e"
           >
             <h2
               class="chakra-heading css-10zd33"
@@ -223,7 +223,7 @@ exports[`WishListProducts render Should WishListProducts match Snapshot 1`] = `
           </button>
         </div>
         <a
-          href="/product/f00d8c1b-6b6f-4fab-8c65-4ee9b6c0a80c"
+          href="/product/1f6be5ee-9522-499e-af29-db20f1011974"
         >
           <div
             class="css-q53xaa"
@@ -251,7 +251,7 @@ exports[`WishListProducts render Should WishListProducts match Snapshot 1`] = `
           class="css-0"
         >
           <a
-            href="/product/f00d8c1b-6b6f-4fab-8c65-4ee9b6c0a80c"
+            href="/product/1f6be5ee-9522-499e-af29-db20f1011974"
           >
             <h2
               class="chakra-heading css-10zd33"
@@ -400,7 +400,7 @@ exports[`WishListProducts render Should WishListProducts match Snapshot 1`] = `
           </button>
         </div>
         <a
-          href="/product/8198e579-a1a7-466d-b526-79a1bbdd0d03"
+          href="/product/317d8688-d1d1-48d5-9a6a-c87995d19fcb"
         >
           <div
             class="css-q53xaa"
@@ -428,7 +428,7 @@ exports[`WishListProducts render Should WishListProducts match Snapshot 1`] = `
           class="css-0"
         >
           <a
-            href="/product/8198e579-a1a7-466d-b526-79a1bbdd0d03"
+            href="/product/317d8688-d1d1-48d5-9a6a-c87995d19fcb"
           >
             <h2
               class="chakra-heading css-10zd33"
@@ -577,7 +577,7 @@ exports[`WishListProducts render Should WishListProducts match Snapshot 1`] = `
           </button>
         </div>
         <a
-          href="/product/29d1b51e-99ed-4699-8ee4-8026abf5ff10"
+          href="/product/24cc60d8-66c9-4ae3-bccc-2f9ed8f5593a"
         >
           <div
             class="css-q53xaa"
@@ -605,7 +605,7 @@ exports[`WishListProducts render Should WishListProducts match Snapshot 1`] = `
           class="css-0"
         >
           <a
-            href="/product/29d1b51e-99ed-4699-8ee4-8026abf5ff10"
+            href="/product/24cc60d8-66c9-4ae3-bccc-2f9ed8f5593a"
           >
             <h2
               class="chakra-heading css-10zd33"
