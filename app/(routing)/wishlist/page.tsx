@@ -1,7 +1,10 @@
 import { BASE_URL } from '@constants/endPoints'
 import { PAGE_URL } from '@constants/routes'
+import type { TProducts } from '@matched-types/product'
+import { ProductsMock } from '@mock/dataMock'
 import type { Metadata } from 'next'
 import dynamic from 'next/dynamic'
+import { notFound } from 'next/navigation'
 
 const WishListPage = dynamic(() => import('./WishListPage'))
 
@@ -26,8 +29,27 @@ export const metadata: Metadata = {
   },
 }
 
+function getWishListProducts() {
+  const products: TProducts = ProductsMock
+  const wishListProducts = products.filter((product) => product.wish)
+
+  return {
+    props: {
+      wishListProducts,
+    },
+  }
+}
+
 const WishList = () => {
-  return <WishListPage />
+  const response = getWishListProducts()
+
+  const { wishListProducts } = response.props
+
+  if (!wishListProducts || Object.keys(wishListProducts).length === 0) {
+    notFound()
+  }
+
+  return <WishListPage products={wishListProducts} />
 }
 
 export default WishList

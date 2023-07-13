@@ -18,7 +18,7 @@ const TableColumn = ({ label, width = 'full', height = '40px' }: IProps) => (
     alignItems='center'
     lineHeight='normal'
   >
-    <Text size='25' variant='medium' color='#29293E'>
+    <Text size='25' variant='medium' color='#29293E' title='columnLabel'>
       {label}
     </Text>
   </Th>

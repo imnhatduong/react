@@ -20,6 +20,7 @@ export type TProduct = {
   discount: number
   sellCount: number
   rating: number
+  wish?: boolean
 }
 
 export type TProducts = TProduct[]

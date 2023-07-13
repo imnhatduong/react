@@ -16,7 +16,7 @@ type ListProductsProps = {
 }
 
 const ListProducts = memo(({ products, productsNotFound }: ListProductsProps): JSX.Element => {
-  const searchParams = useSearchParams()!
+  const searchParams = useSearchParams()! || ''
 
   const search = useMemo(() => {
     const current = new URLSearchParams(searchParams.toString())

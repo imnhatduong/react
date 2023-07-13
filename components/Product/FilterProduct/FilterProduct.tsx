@@ -55,7 +55,7 @@ interface IFilterProduct {
 const FilterProduct = memo(({ products }: IFilterProduct): JSX.Element => {
   const searchParams = useSearchParams()!
 
-  const search = searchParams.get('category')?.toString()
+  const search = searchParams && searchParams.get('category')?.toString()
 
   const productCategories = useMemo(() => products.map((product) => product.category), [products])
 
