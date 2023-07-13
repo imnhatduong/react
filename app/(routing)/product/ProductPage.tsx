@@ -25,7 +25,7 @@ interface IProductPageProps {
 }
 
 const ProductPage = memo(({ products }: IProductPageProps): JSX.Element => {
-  const searchParams = useSearchParams()!
+  const searchParams = useSearchParams()! || ''
 
   const [openFilter, setOpenFilter] = useState(false)
 
