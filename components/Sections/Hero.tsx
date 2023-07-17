@@ -31,6 +31,11 @@ const Hero = () => (
           layout='fill'
           objectFit='cover'
           priority
+          style={{
+            width: '100%',
+            height: 'auto',
+          }}
+          placeholder='blur'
         />
       </Stack>
       <Stack
@@ -89,7 +94,7 @@ const Hero = () => (
           whiteSpace='pre-wrap'
           lineHeight='32px'
         >
-          We are the best furniture platform. We are already working on thousands of future home
+          We are the bed furniture platform. We are already working on thousands of future home
           projects. Trust us, you will surely be satisfied
         </Text>
         <Stack
