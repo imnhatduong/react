@@ -27,10 +27,9 @@ type TArticle = {
 interface IProps {
   item: TArticle
   pathLink?: string
-  nameLink?: string
 }
 
-const ArticleCard = ({ item, pathLink, nameLink }: IProps) => (
+const ArticleCard = ({ item, pathLink }: IProps) => (
   <ChakraCard boxShadow='none'>
     <CardHeader p={0} flexDir='row'>
       <Image
@@ -71,7 +70,10 @@ const ArticleCard = ({ item, pathLink, nameLink }: IProps) => (
               pt='15px'
               fontSize={['16px', '18px']}
             >
-              {nameLink || 'Read More'}
+              Read more
+              <Text as='span' fontSize={['16px', '18px']} noOfLines={1} display='none'>
+                {item.title}
+              </Text>
             </Button>
           </NextLink>
         )}
