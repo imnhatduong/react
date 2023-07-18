@@ -4,6 +4,7 @@ import { Box, Flex } from '@chakra-ui/react'
 import type { ReactNode } from 'react'
 import React from 'react'
 import Image from 'next/legacy/image'
+import { imageDataUrl } from '@utils/convertToBase64'
 
 interface IProps {
   sxContainer?: SystemStyleObject
@@ -30,6 +31,8 @@ const ContainerCardCategory = ({
         sizes='(max-width: 1440px) 100vw, (max-width: 1536px) 50vw, 33vw'
         layout='fill'
         objectFit='cover'
+        placeholder='blur'
+        blurDataURL={imageDataUrl(400, 500)}
         priority
         style={{
           width: '100%',
